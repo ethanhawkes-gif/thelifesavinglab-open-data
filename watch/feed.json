@@ -1,6 +1,6 @@
 {
  "schema": "lifesavinglab.watch.feed.v1",
- "generated": "2026-12-05T19:24:46.957Z",
+ "generated": "2026-12-06T01:47:29.736Z",
  "note": "Reports found by the watch and not yet read by a person, newest first. A report is not a count. No headline text and no names are stored; follow the link to read it.",
  "counts": {
   "reported": 2639,
@@ -14,8 +14,8 @@
  "sources": {
   "rnli-news": "failed",
   "uscg-d7-govdelivery": "ok",
-  "gnews-us": "ok",
-  "gnews-world": "ok",
+  "gnews-us": "failed",
+  "gnews-world": "failed",
   "bing-news": "ok"
  },
  "items": [
