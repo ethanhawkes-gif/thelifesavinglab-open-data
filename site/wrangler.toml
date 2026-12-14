@@ -11,7 +11,7 @@ workers_dev = false
 directory = "./dist"
 # Old addresses (/chart, /bring, /sources) are real pages that forward; everything else that is missing gets the site's 404 page.
 not_found_handling = "404-page"
-html_handling = "auto-trailing-slash"
+html_handling = "none"
 
 [[routes]]
 pattern = "thelifesavinglab.org"
