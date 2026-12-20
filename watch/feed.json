@@ -1,9 +1,9 @@
 {
  "schema": "lifesavinglab.watch.feed.v1",
- "generated": "2026-12-20T18:38:57.363Z",
+ "generated": "2026-12-20T22:35:24.659Z",
  "note": "Reports found by the watch and not yet read by a person, newest first. A report is not a count. No headline text and no names are stored; follow the link to read it.",
  "counts": {
-  "reported": 3085,
+  "reported": 3091,
   "read": 0,
   "row-written": 0,
   "matched": 0,
@@ -19,6 +19,39 @@
   "bing-news": "ok"
  },
  "items": [
+  {
+   "id": "e02801388d4ac99c",
+   "kind": "drowning-reported",
+   "source": "gnews-us",
+   "source_kind": "press",
+   "region": "United States",
+   "published": "2026-12-20T21:45:00.000Z",
+   "first_seen": "2026-12-20T22:35:24.659Z",
+   "stage": "reported",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOc2lkZzVvMlRCNEVqSUtfcmhXRGVISThIY1FnbnJqdDgtMkM5dUE3RjR4Ri1fNTBSMkRqdjNjQ1lqRXFtdExoVzNKOXNTMEk4cnFITEVwM0EzLWpIbmFWYWE3clZCWkc0VnZzWkRmYV9QVmcwYV9wRXBtRXc5bDVMYnRDbmlKQ2JiZ2s4ZElaX0ZmbG1mQTZGOHVvMVZkdDhUUk9VTDBTRklfNUhIc01rMUx1X05LMGpkUjB0VA?oc=5"
+  },
+  {
+   "id": "a137418b7f6bd3d7",
+   "kind": "drowning-reported",
+   "source": "gnews-us",
+   "source_kind": "press",
+   "region": "United States",
+   "published": "2026-12-20T21:00:06.000Z",
+   "first_seen": "2026-12-20T22:35:24.659Z",
+   "stage": "reported",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBBNWxaaWxnWDNYLXZlYTVMbi0yVmEwMXlXb0d0ajlaeGl3alE1S1RzTTQ4TEViRWo4VlBZZEhpaXNKU21XdXdLZ1hJQVV0RFJJNXc?oc=5"
+  },
+  {
+   "id": "d3e3238881dd9a70",
+   "kind": "search-underway",
+   "source": "gnews-us",
+   "source_kind": "press",
+   "region": "United States",
+   "published": "2026-12-20T19:25:00.000Z",
+   "first_seen": "2026-12-20T22:35:24.659Z",
+   "stage": "reported",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNa3pMdDh6QUN4TEI4SzQ4enJNaWRiZmx3QlRDVTBOVGdiZ2Q1Y1hjYklpSVZGX0NBVWZpZlBNcGdKOUQ5TjdySzZ0dWZEQmhuZHJwcjZWbFYybUtFMTZ5azltZDFJYWFYN1Q5ZWVLa0l3NVROc19UM1kwTlhwclViQW9yaXNXd1Y3R2ZFRmZUN3hraW5vNWFTN1YxNTJpZU1PNWhFOTdTNkgtSGQwYmoxbmRkUkVHZ1g0MzFZTzllMVBqc3FMNEpYQXhuVGx0VEJwdURWQXVGTQ?oc=5"
+  },
   {
    "id": "19cdb9fa51b85a6b",
    "kind": "search-underway",
@@ -97,6 +130,28 @@
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTko3TENOU1F0dUc4YkQwSlhyUDc1aFd2R1NCQXg4YWZlNm1mYjNrQm0wN2psY3hab3hiQlJLU0Y3R0piT3JMbHFfWmdWVnpYeXhkdHV4TEZJbmo5M0JPVGtjMlhJaUF0bkRsSHVRRUZKdG1oV2w3bUVEbm10b2xOTDdIazhjdlVHd2J1VWFIaVViNXV3Zm9EcDVGTTVITWNjd0FBNHk0aFdlQ1RDRlJZT2tnSFZOQQ?oc=5"
   },
   {
+   "id": "7ce70dd74d51fe9b",
+   "kind": "drowning-reported",
+   "source": "gnews-us",
+   "source_kind": "press",
+   "region": "United States",
+   "published": "2026-12-20T11:32:00.000Z",
+   "first_seen": "2026-12-20T22:35:24.659Z",
+   "stage": "reported",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWVQ3YjJmZmpsWmlkN1FPRGpNSk9NMDZKbmNPNjVFUXRoN1FoZEtaX0FpRHZNMkpVUmxvaGJQVXFUMU1PWDczSHBtR2F6MDJ4cmFlNmg4UnhTSmFiUlZGdXB4aGZxdktGSkN0ekZXb0FPZjFyV25XYXFzbjFIRGtXRDNScDN3aTRtekp5dGgtYnBWbUk4LUlJRm5fSFZIaUhXVXJaY0hHZUduNXMxMndoUnBPT25BVHM?oc=5"
+  },
+  {
+   "id": "4eac2d7902281367",
+   "kind": "search-underway",
+   "source": "bing-news",
+   "source_kind": "press",
+   "region": "World",
+   "published": "2026-12-20T11:25:00.000Z",
+   "first_seen": "2026-12-20T22:35:24.659Z",
+   "stage": "reported",
+   "link": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b28583461364b97b68f8556135a0527&url=https%3A%2F%2Fwww.yahoo.com%2Fnews%2Fweather-news%2Farticles%2Fcoast-guard-searching-missing-swimmer-192552319.html&c=345662083291999616&mkt=en-us"
+  },
+  {
    "id": "7330e861c75d38fc",
    "kind": "drowning-reported",
    "source": "gnews-us",
@@ -106,6 +161,17 @@
    "first_seen": "2026-12-20T13:34:33.003Z",
    "stage": "reported",
    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5hV0VJSk9FeXJkcTlyTERqR3k0b1ZidzlZLUhlaTdueEVfQ1pKcHRPMUVwcDRwRW83clh2X1FtZjVtXzNBTTdPcmxXcmhzanhOaUZzTGt6S0xGam9PQ1R5ZHZ3?oc=5"
+  },
+  {
+   "id": "60e703bb4610838f",
+   "kind": "search-underway",
+   "source": "bing-news",
+   "source_kind": "press",
+   "region": "World",
+   "published": "2026-12-20T08:35:00.000Z",
+   "first_seen": "2026-12-20T22:35:24.659Z",
+   "stage": "reported",
+   "link": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b28583461364b97b68f8556135a0527&url=https%3A%2F%2Fnypost.com%2F2026%2F12%2F20%2Fus-news%2Fswimmer-missing-after-being-pulled-into-pacific-at-sunset-cliffs%2F&c=3101585909834965906&mkt=en-us"
   },
   {
    "id": "fc11ad0340a0cbce",
@@ -612,72 +678,6 @@
    "first_seen": "2026-12-19T00:43:40.022Z",
    "stage": "reported",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPc2dGRFlrelhBclJZQnZDUjFGLUhQelNIajE3MHBlSjFUajFVMjRuZ2h3VUQ0WXhSd29uY1VMYVFDQ2tfQzVBMkcxRU42OFhTclBNVzNXaFJtTXpaVjYyMWROekZhVF8xMEplclAxeTlFRjJ2ekZMM3lCc0JNaDFCRnNaaXh3UEtfVEVzQS0xMlJPMHlPa0FsbV8zMNIBoAFBVV95cUxNbU1iVklKbTVwSXhFWl9VYkZmemJZTDFXcnM0Vkpseld6WXVFeExkaTdKc0I5NFFWbDVuMV9DT1pXRGxSajdmTE9OQUhNWDVRRjNDc1FNUTBlVzJjUVNhUUFtUjRpTGVXMzhYWFlqajI1V3lMdEtVYUxyVnREVWFIMU5YN3V5eDRyMGV0ZnRzNEtrVkpwMVVHMzRGam5kZXdJ?oc=5"
-  },
-  {
-   "id": "483c4a4a6313a2fe",
-   "kind": "drowning-reported",
-   "source": "gnews-us",
-   "source_kind": "press",
-   "region": "United States",
-   "published": "2026-12-18T13:08:01.000Z",
-   "first_seen": "2026-12-18T16:23:12.162Z",
-   "stage": "reported",
-   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPQlFMVGJKZWY3VjhDamx5bk51U0FrcHZSc202LTktaFNJUGVvWlM1MmNtTXNNOXRyRmRCM3I3c013N3JwaldEUnl5OHpKd0tZQ0xuZGw4U3F1dDVnY1BfT2VnOUdEVnExM1B4UGg4NkVnS2ZQNDQtUjRGNlJuNnJtUXA0MFNqUVRuUGNiZVE2cDR3TmJLUXFoTEY5NVk1bmxDOHVkX2NxNURCQlpEYi16RGFqME5SNkhmUU1ycU1fbHlIX3FOdkJfU0E1YnJ3UTRRZy1DeUJ3Z2xjbExrRFpYV2lDR0RKTXYxaDBDZ1otNTJ4QQ?oc=5"
-  },
-  {
-   "id": "686802c5843b6a81",
-   "kind": "migrant-crossing",
-   "source": "gnews-us",
-   "source_kind": "press",
-   "region": "United States",
-   "published": "2026-12-18T12:05:11.000Z",
-   "first_seen": "2026-12-18T16:23:12.162Z",
-   "stage": "reported",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORkdNTVFzNGF0dkprdE5oUElDLVlFQ0VUQXBXQmI1M19ZQUQyUG9vck41c292UFdPNEl1d1lRRkpkeHJsYkxxN3NOVXBpOC02ZUFVOElxQnNrN3NvWDE5STJZT29yRk1aeUFHQm1iRzJEdXlaZ3hYeTVnRXI3d0dBcGZQSG50NU9EbGpnRm9XdUhYTW8?oc=5"
-  },
-  {
-   "id": "d66c0a99c49f6c8e",
-   "kind": "migrant-crossing",
-   "source": "gnews-us",
-   "source_kind": "press",
-   "region": "United States",
-   "published": "2026-12-18T11:35:33.000Z",
-   "first_seen": "2026-12-18T16:23:12.162Z",
-   "stage": "reported",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOazk1YzlYVUpXcVVfdXZpcHFxT3ZJVFNUaEp4djJRcThwSVdKOEY5Sjd5MUdSVEI1LUpqLTR6MGZkaGxzVG5odklMd0oxSC1LMnZka01OQ1NZNWNfWFBkRDExMXBtU1Vnd243V3MwS1FSUXUtUzQxcWVHVUo4YXRnalJyblRRazBrU21yZG92ZGFVamMtb3NzN3VjSnZYQWhKTnh2RS1aMlpXaWtWYjZPUHVZalo?oc=5"
-  },
-  {
-   "id": "1c109ff1dcbb1c5a",
-   "kind": "drowning-reported",
-   "source": "gnews-us",
-   "source_kind": "press",
-   "region": "United States",
-   "published": "2026-12-18T09:39:15.000Z",
-   "first_seen": "2026-12-18T09:52:14.087Z",
-   "stage": "reported",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYUZtcmpSMThwMlVsTEo4LUU1dUk4RW9MeG5QQUUydXMwV29zal9DTVE3ODlTLXVwQnZjeE8yY2o3ODZGMEhTc0dOWGRfaXBQckx6QTA3ekJNMTdWSGZsRnMtbU9iMU9jdGV4cDRyOFpIQmlWemFidjdRZGpIT2M5V2x2ODB6OE9tODZwd0dkTllUUjVhLW9iVjFyYw?oc=5"
-  },
-  {
-   "id": "1d078851eacfb74c",
-   "kind": "drowning-reported",
-   "source": "gnews-us",
-   "source_kind": "press",
-   "region": "United States",
-   "published": "2026-12-18T09:04:11.000Z",
-   "first_seen": "2026-12-18T09:52:14.087Z",
-   "stage": "reported",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNG9UTVN2aDVDdHZQYzZNMjUyRmc0TzNhcmRLdEI2aVN0STRwRi1VT2V1NnVlQ25uVkhISFhleXNQWU5XVmhoTVlwVGVENEl4S1cwYWdhSkFqM2s3a2tLMWYzUXgyMm4zVHZibV9PZEFrV0dGMzZVUDRCbUpmUDZXbldNb19QcVFrRHRfaXNVUEdmUUtGeTBQX2gtM1VaQQ?oc=5"
-  },
-  {
-   "id": "f637ec4ebb1cf669",
-   "kind": "migrant-crossing",
-   "source": "bing-news",
-   "source_kind": "press",
-   "region": "World",
-   "published": "2026-12-18T08:34:00.000Z",
-   "first_seen": "2026-12-20T01:14:21.895Z",
-   "stage": "reported",
-   "link": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b272bf6a59d482494fd28be983a6f60&url=https%3A%2F%2Fwww.cbsnews.com%2Fnews%2Fmigrants-dead-shipwreck-italy-lampedusa-island%2F&c=10378954832624209008&mkt=en-us"
   }
  ]
 }
