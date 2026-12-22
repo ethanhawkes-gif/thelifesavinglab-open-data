@@ -1,0 +1,107 @@
+{
+ "schema": "lifesavinglab.hypothesis.v1",
+ "id": "lmic-barriers",
+ "branch": "g1-barrier",
+ "order": 2,
+ "title": "Pond fences and door gates in poor rural homes",
+ "hypothesis": "If the pond nearest each home is fenced with local materials and doorways are gated, toddlers stop reaching water even where no crèche runs.",
+ "why": "The physics is the same as a pool fence. The use is not. A household pond is a kitchen, a bath and a workplace, and a gate that must open thirty times a day is a gate left open.",
+ "for": [
+  {
+   "t": "The first pilot of pond fencing in a low-income region, the Sundarbans of India, found it acceptable and practical, and called for a test of its effect on drowning.",
+   "basis": "source",
+   "src": [
+    "sundarbans-2026"
+   ]
+  },
+  {
+   "t": "The nearest pond is the right target. In one Bangladesh survey, 83.1% of 136 drowning deaths were in ponds and ditches.",
+   "basis": "source",
+   "src": [
+    "wcdp-2025"
+   ],
+   "at": "p. 124"
+  }
+ ],
+ "against": [
+  {
+   "t": "Families there said gates would be hard to keep closed because people pass through all day, and raised the work of fencing and maintaining every pond.",
+   "basis": "source",
+   "src": [
+    "sundarbans-2020"
+   ]
+  },
+  {
+   "t": "In Bangladesh, families given a door barrier were far less likely to be using it than families given a playpen.",
+   "basis": "source",
+   "src": [
+    "playpen-2010"
+   ]
+  },
+  {
+   "t": "The one-year pilot covered 100 households and saw no drownings. That is too few homes to show an effect.",
+   "basis": "source",
+   "src": [
+    "wcdp-2025"
+   ],
+   "at": "p. 111"
+  }
+ ],
+ "practice": [
+  {
+   "t": "The pilot fence was designed with the families who use the pond.",
+   "basis": "source",
+   "src": [
+    "sundarbans-2026"
+   ]
+  }
+ ],
+ "watch": [
+  {
+   "name": "Living fence",
+   "stage": "idea",
+   "what": "A dense hedge on the house side of the pond, with one latch at adult height.",
+   "basis": "proposed"
+  },
+  {
+   "name": "Nearest-pond map",
+   "stage": "idea",
+   "what": "Open building outlines and satellite water maps rank homes by distance to the nearest pond.",
+   "basis": "proposed"
+  }
+ ],
+ "kill": "A year after fitting, fewer than half the gates are found closed on unannounced visits.",
+ "next": {
+  "move": "Fund the step after the pilot: a controlled study that counts closed gates first, children at the water’s edge second, and deaths last.",
+  "who": "An Indian or Bangladeshi research group with a district government",
+  "when": "Two to three years",
+  "window": "multi",
+  "cost": {
+   "low": null,
+   "high": null
+  },
+  "stop": "Under half of gates stay closed at six months."
+ },
+ "evidence": {
+  "level": 1,
+  "direction": "for",
+  "note": "One pilot shows people will accept it. Its effect on drowning is untested."
+ },
+ "reach": {
+  "band": 4,
+  "basis": "The same children as crèches: under 5, near water at home."
+ },
+ "lane": "prove",
+ "lab": "watch",
+ "ages": [
+  "0-4"
+ ],
+ "protect": [
+  "P"
+ ],
+ "review": {
+  "state": "draft",
+  "by": null,
+  "on": null
+ }
+}

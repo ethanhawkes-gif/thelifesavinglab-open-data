@@ -1,0 +1,89 @@
+{
+ "schema": "lifesavinglab.hypothesis.v1",
+ "id": "drift-search",
+ "branch": "g4-reach",
+ "order": 3,
+ "title": "Smaller search boxes",
+ "hypothesis": "If a search starts from measured currents and a box that grows honestly with time, crews find people while they are still afloat.",
+ "why": "Search area grows with the square of the drift error. Halve the error and the box shrinks to a quarter.",
+ "for": [
+  {
+   "t": "Radar-measured currents were six times more accurate than modeled ones and cut the search area by about two thirds, by one university’s summary.",
+   "basis": "ledger",
+   "ledger": [
+    "hf-radar-search-area"
+   ]
+  }
+ ],
+ "against": [
+  {
+   "t": "That is a technical claim, not a count of people found alive.",
+   "basis": "ledger",
+   "ledger": [
+    "hf-radar-search-area"
+   ]
+  },
+  {
+   "t": "It helps only people who are still floating.",
+   "basis": "reasoned"
+  }
+ ],
+ "practice": [
+  {
+   "t": "The Coast Guard’s own planning tool, fed with live currents.",
+   "basis": "lead"
+  }
+ ],
+ "watch": [
+  {
+   "name": "One-page drift sheet",
+   "stage": "idea",
+   "what": "Paper, no signal needed, with an error that widens by the minute.",
+   "basis": "source",
+   "src": [
+    "lab-tree"
+   ]
+  },
+  {
+   "name": "Open drift models",
+   "stage": "in use",
+   "what": "Free software that runs thousands of possible drifts at once.",
+   "basis": "lead"
+  }
+ ],
+ "kill": "Scored against real drifters, the sheet’s 90% box holds the target fewer than 8 times in 10.",
+ "next": {
+  "move": "Release ten tracked floats on the June ebb. Score the Lab’s drift sheet against where they go.",
+  "who": "The June 2027 students with a harbormaster",
+  "when": "June 2027",
+  "window": "june",
+  "cost": {
+   "low": 100,
+   "high": 500
+  },
+  "stop": "Fewer than seven floats are recovered."
+ },
+ "evidence": {
+  "level": 1,
+  "direction": "for",
+  "note": "Better boxes, no survival data read."
+ },
+ "reach": {
+  "band": null,
+  "basis": "Only people still afloat and out of sight. Not counted."
+ },
+ "lane": "prove",
+ "lab": "lead",
+ "ages": [
+  "15-29",
+  "30+"
+ ],
+ "protect": [
+  "R"
+ ],
+ "review": {
+  "state": "draft",
+  "by": null,
+  "on": null
+ }
+}

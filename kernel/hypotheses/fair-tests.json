@@ -1,0 +1,90 @@
+{
+ "schema": "lifesavinglab.hypothesis.v1",
+ "id": "fair-tests",
+ "branch": "s-learn",
+ "order": 1,
+ "title": "Build the test into the rollout",
+ "hypothesis": "If programs start in random order, every expansion becomes a fair test at almost no extra cost.",
+ "why": "Nobody can be everywhere on day one, so somebody waits. Draw lots for who waits, and the wait becomes evidence.",
+ "for": [
+  {
+   "t": "The largest program in this field had no comparison group at the same time, so its result can still be argued with.",
+   "basis": "source",
+   "src": [
+    "solid-2020"
+   ]
+  },
+  {
+   "t": "After 33 studies, the best review of swim lessons still cannot say more than that they may work.",
+   "basis": "source",
+   "src": [
+    "criel-2025"
+   ]
+  }
+ ],
+ "against": [
+  {
+   "t": "It is wrong to withhold a measure you could give. Lots are fair only when places really are short.",
+   "basis": "reasoned"
+  }
+ ],
+ "practice": [
+  {
+   "t": "Uganda drew lots among 14 fish landing sites and ran a proper trial. If a landing site can do it, a district can.",
+   "basis": "source",
+   "src": [
+    "uganda-rct-2023"
+   ]
+  }
+ ],
+ "watch": [
+  {
+   "name": "Results due, whatever they show",
+   "stage": "idea",
+   "what": "An open register of drowning pilots. File the plan first. The result is due on a date.",
+   "basis": "proposed"
+  }
+ ],
+ "kill": "Programs offered a ready kit still will not draw lots: fewer than one in ten agree.",
+ "next": {
+  "move": "Write a four-page kit for crèche and swimming programs: how to draw lots, what to count, when to stop.",
+  "who": "The Lab with a university statistician",
+  "when": "90 days",
+  "window": "90d",
+  "cost": {
+   "low": 0,
+   "high": 0
+  },
+  "stop": "Two programs look at it and decline."
+ },
+ "evidence": {
+  "level": 0,
+  "direction": "for",
+  "note": "A method, not a measure. It earns its place by raising the level of the others."
+ },
+ "reach": {
+  "band": null,
+  "basis": "Makes every gate’s evidence stronger."
+ },
+ "multiplies": [
+  "g1",
+  "g2",
+  "g3",
+  "g4",
+  "g5"
+ ],
+ "lane": "invent",
+ "lab": "lead",
+ "ages": [
+  "0-4",
+  "5-14",
+  "15-29",
+  "30+"
+ ],
+ "protect": [],
+ "review": {
+  "state": "draft",
+  "by": null,
+  "on": null
+ }
+}

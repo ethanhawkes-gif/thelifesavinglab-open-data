@@ -1,0 +1,137 @@
+{
+ "schema": "lifesavinglab.hypothesis.v1",
+ "id": "creches",
+ "branch": "g1-care",
+ "order": 1,
+ "title": "Village crèches through the busy hours",
+ "hypothesis": "If children aged 1 to 4 in high-burden rural districts spend the busy morning hours in a supervised village crèche, drowning deaths in that age group fall by more than half.",
+ "why": "A toddler drowns quietly, close to home, while the adult is cooking or working. Nothing about the child can be trained yet. What works is a second pair of eyes during the hours when the first pair is busy.",
+ "for": [
+  {
+   "t": "In the largest program so far, drowning among all children under 4 in the program areas fell to 0.40 of its earlier level (95% CI 0.28–0.57). Among children who used only the crèche, the adjusted figure was 0.12 (0.05–0.29).",
+   "basis": "source",
+   "src": [
+    "solid-2020"
+   ]
+  },
+  {
+   "t": "An earlier program that included crèches kept a comparison area. Its drowning rate fell from 120.8 to 53.7 per 100,000 while the comparison area did not change.",
+   "basis": "source",
+   "src": [
+    "ki-thesis"
+   ]
+  },
+  {
+   "t": "Children in crèches drowned 82% less often than matched children who were not enrolled (Bangladesh, 2006–2010).",
+   "basis": "ledger",
+   "ledger": [
+    "rahman-anchal-2012"
+   ]
+  }
+ ],
+ "against": [
+  {
+   "t": "The largest program had no comparison group running at the same time, dropped its planned cross-over design, and let families choose.",
+   "basis": "source",
+   "src": [
+    "solid-2020"
+   ]
+  },
+  {
+   "t": "Infant deaths in the same data rose from 2 to 19. The authors call this unexplained and suspect the earlier count missed some.",
+   "basis": "source",
+   "src": [
+    "solid-2020"
+   ]
+  },
+  {
+   "t": "Counting drowning alone, it cost about $17,000 per life saved (95% CI $8,817–$24,619), or $16 per child a year.",
+   "basis": "source",
+   "src": [
+    "solid-cost-2021"
+   ]
+  },
+  {
+   "t": "Coverage is patchy. A 2026 study in two districts of northern Bangladesh found no organized drowning prevention at all.",
+   "basis": "source",
+   "src": [
+    "rangpur-2026"
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "t": "Bangladesh: one village caregiver, about 20 children, 9 am to 1 pm, six days a week. Of the children offered a place, 58% ever came.",
+   "basis": "source",
+   "src": [
+    "solid-2020"
+   ]
+  },
+  {
+   "t": "Crèches and survival swimming entered a national program in Bangladesh in 2022.",
+   "basis": "source",
+   "src": [
+    "jhu-2025"
+   ]
+  },
+  {
+   "t": "A 2025 panel on national programs in Viet Nam, Bangladesh and Uganda cites more than 8,000 childcare centers.",
+   "basis": "source",
+   "src": [
+    "wcdp-2025"
+   ],
+   "at": "p. 90"
+  }
+ ],
+ "watch": [
+  {
+   "name": "Crèches paid for as childcare",
+   "stage": "in use",
+   "what": "Mothers gain earning hours, so a childcare budget can carry the drowning benefit.",
+   "basis": "source",
+   "src": [
+    "jhu-2025"
+   ]
+  },
+  {
+   "name": "Hours that follow the monsoon",
+   "stage": "idea",
+   "what": "Longer sessions in the wet months and at harvest, when adults are busiest.",
+   "basis": "proposed"
+  }
+ ],
+ "kill": "A rollout with a comparison group running at the same time finds deaths at ages 1 to 4 fall by less than a third.",
+ "next": {
+  "move": "Attach a staggered start to the next district rollout: draw lots for which villages open first, then compare.",
+  "who": "A national program with a university evaluator",
+  "when": "Design in 2027, first result about two years after villages open",
+  "window": "multi",
+  "cost": {
+   "low": null,
+   "high": null
+  },
+  "stop": "Attendance among 1 to 3 year olds stays under 40%."
+ },
+ "evidence": {
+  "level": 3,
+  "direction": "for",
+  "note": "Two programs in rural Bangladesh, compared with before or with neighbors. No randomized comparison."
+ },
+ "reach": {
+  "band": 4,
+  "basis": "Nearly a quarter of drowning deaths are under 5 (WHO 2021). The share a crèche could reach is not published."
+ },
+ "lane": "scale",
+ "lab": "watch",
+ "ages": [
+  "0-4"
+ ],
+ "protect": [
+  "C"
+ ],
+ "review": {
+  "state": "draft",
+  "by": null,
+  "on": null
+ }
+}

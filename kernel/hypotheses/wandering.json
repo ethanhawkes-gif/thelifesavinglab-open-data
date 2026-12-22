@@ -1,0 +1,101 @@
+{
+ "schema": "lifesavinglab.hypothesis.v1",
+ "id": "wandering",
+ "branch": "g1-care",
+ "order": 3,
+ "title": "People who wander toward water",
+ "hypothesis": "If families of people who wander, such as children with autism and adults with dementia, get door alarms, a water plan and a neighborhood alert at diagnosis, fewer reach water alone.",
+ "why": "Some people are drawn to water, or lose their way beside it, and leave home without a sound. The pattern is known in advance, family by family, which makes it one of the few drowning risks that can be planned for by name.",
+ "for": [
+  {
+   "t": "Children and teenagers with autism are about three times as likely to drown as others. The risk is highest under age 5.",
+   "basis": "source",
+   "src": [
+    "aap-2026"
+   ]
+  },
+  {
+   "t": "Dementia matters too. Among people with dementia who died after going missing, the share who drowned starts at 11.3% in the studies one review found.",
+   "basis": "source",
+   "src": [
+    "medical-review-2022"
+   ]
+  },
+  {
+   "t": "Wandering led to 73.9% of fatal drownings among children with autism in one US study.",
+   "basis": "source",
+   "src": [
+    "autism-ed-2025"
+   ]
+  }
+ ],
+ "against": [
+  {
+   "t": "No test of alarms, lessons or alert plans with drowning as the outcome turned up in this build.",
+   "basis": "gap"
+  }
+ ],
+ "practice": [
+  {
+   "t": "Search teams that check nearby water first when a person who wanders is missing.",
+   "basis": "lead"
+  },
+  {
+   "t": "US pediatricians now advise families of children who wander to find the nearest water and block the way to it.",
+   "basis": "source",
+   "src": [
+    "aap-2026"
+   ]
+  }
+ ],
+ "watch": [
+  {
+   "name": "Water-first search rule",
+   "stage": "in use",
+   "what": "Dispatchers send the first unit to the nearest water, not the last known address.",
+   "basis": "lead"
+  },
+  {
+   "name": "Lessons built for sensory needs",
+   "stage": "in use",
+   "what": "One-to-one water-safety lessons in quiet pools.",
+   "basis": "lead"
+  }
+ ],
+ "kill": "Families with a full plan report as many unwatched arrivals at water as families without one.",
+ "next": {
+  "move": "Ask two family groups, one for autism and one for dementia, what they already do when someone goes missing near water. Write it up on one page.",
+  "who": "The Lab writes, the groups decide what is right",
+  "when": "Six weeks",
+  "window": "90d",
+  "cost": {
+   "low": 0,
+   "high": 0
+  },
+  "stop": "Both groups already have a page that works. Then share theirs."
+ },
+ "evidence": {
+  "level": 1,
+  "direction": "for",
+  "note": "The risk is measured. No remedy was tested in what was read."
+ },
+ "reach": {
+  "band": null,
+  "basis": "No count for either group was read in this build."
+ },
+ "lane": "prove",
+ "lab": "support",
+ "ages": [
+  "0-4",
+  "5-14",
+  "30+"
+ ],
+ "protect": [
+  "C"
+ ],
+ "review": {
+  "state": "draft",
+  "by": null,
+  "on": null
+ }
+}

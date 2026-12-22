@@ -1,0 +1,79 @@
+{
+ "schema": "lifesavinglab.hypothesis.v1",
+ "id": "toddler-lessons",
+ "branch": "g3-skill",
+ "order": 2,
+ "title": "Lessons from age 1 where pools are common",
+ "hypothesis": "Formal lessons between ages 1 and 4 lower drowning risk, on top of fences and supervision.",
+ "why": "A toddler who can turn, float and reach a wall has a few more seconds. Those seconds count only if somebody is coming.",
+ "for": [
+  {
+   "t": "A US case-control study reported an odds ratio of 0.12 for children aged 1 to 4 who had formal lessons.",
+   "basis": "source",
+   "src": [
+    "scoping-2024"
+   ]
+  }
+ ],
+ "against": [
+  {
+   "t": "The interval is so wide that a 2024 review calls the result not statistically significant.",
+   "basis": "source",
+   "src": [
+    "scoping-2024"
+   ]
+  },
+  {
+   "t": "Parents may watch less closely once lessons start.",
+   "basis": "reasoned"
+  }
+ ],
+ "practice": [
+  {
+   "t": "Pediatric advice in the United States supports early lessons for many children, never in place of a fence.",
+   "basis": "lead"
+  }
+ ],
+ "watch": [
+  {
+   "name": "Infant self-rescue courses",
+   "stage": "in use",
+   "what": "Popular and expensive. Ask for independent outcome data first.",
+   "basis": "lead"
+  }
+ ],
+ "kill": "A second case-control study, in a different state, finds little or no difference.",
+ "next": {
+  "move": "Open the original case-control study and record its interval as printed. Reviews describe it differently.",
+  "who": "Anyone with an assistant and an hour",
+  "when": "Now",
+  "window": "now",
+  "cost": {
+   "low": 0,
+   "high": 0
+  },
+  "stop": "The paper is behind a wall for everyone who tries."
+ },
+ "evidence": {
+  "level": 2,
+  "direction": "mixed",
+  "note": "One comparison study, and reviews disagree on how to read it."
+ },
+ "reach": {
+  "band": 1,
+  "basis": "Mainly homes with pools in high-income countries. At least 297 US deaths under 5 in 2023."
+ },
+ "lane": "prove",
+ "lab": "support",
+ "ages": [
+  "0-4"
+ ],
+ "protect": [
+  "E"
+ ],
+ "review": {
+  "state": "draft",
+  "by": null,
+  "on": null
+ }
+}

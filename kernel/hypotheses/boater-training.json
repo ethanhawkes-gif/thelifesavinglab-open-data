@@ -1,0 +1,81 @@
+{
+ "schema": "lifesavinglab.hypothesis.v1",
+ "id": "boater-training",
+ "branch": "g2-craft",
+ "order": 5,
+ "title": "Boater education and licensing",
+ "hypothesis": "If every operator learns the basics before the first trip, fewer boats capsize, swamp or collide.",
+ "why": "Many small-boat deaths start with a choice about load, speed, weather or drink. Teaching works on choices.",
+ "for": [
+  {
+   "t": "About 70% of US recreational boating deaths involve an operator with no safety instruction.",
+   "basis": "ledger",
+   "ledger": [
+    "uscg-boating-2024"
+   ]
+  },
+  {
+   "t": "What you paddle matters. On human-powered boats, 13 people die per 100 million person-hours, about twice the national figure.",
+   "basis": "source",
+   "src": [
+    "boatus-2020"
+   ]
+  }
+ ],
+ "against": [
+  {
+   "t": "That 70% has no denominator. If 70% of all operators have had no instruction, this says nothing about training.",
+   "basis": "reasoned"
+  }
+ ],
+ "practice": [
+  {
+   "t": "States that require a card before anyone takes the helm.",
+   "basis": "lead"
+  }
+ ],
+ "watch": [
+  {
+   "name": "Two minutes at the ramp",
+   "stage": "idea",
+   "what": "A dockside check in place of a class: jackets on, weather seen, someone ashore knows the plan.",
+   "basis": "proposed"
+  }
+ ],
+ "kill": "States that require instruction show no fall in deaths per registered boat against neighbors that do not.",
+ "next": {
+  "move": "Look in the Coast Guard’s 2018 boating survey for the missing denominator: what share of all operators have had instruction?",
+  "who": "Anyone with an assistant and an hour",
+  "when": "Now",
+  "window": "now",
+  "cost": {
+   "low": 0,
+   "high": 0
+  },
+  "stop": "The survey did not ask."
+ },
+ "evidence": {
+  "level": 1,
+  "direction": "for",
+  "note": "A share of deaths without a share of boaters."
+ },
+ "reach": {
+  "band": 1,
+  "basis": "365 drownings in US recreational boating in 2024 (ledger row us-location-boating-2024)."
+ },
+ "lane": "prove",
+ "lab": "support",
+ "ages": [
+  "15-29",
+  "30+"
+ ],
+ "protect": [
+  "T1",
+  "E"
+ ],
+ "review": {
+  "state": "draft",
+  "by": null,
+  "on": null
+ }
+}

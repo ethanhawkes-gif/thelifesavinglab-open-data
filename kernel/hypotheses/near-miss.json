@@ -1,0 +1,106 @@
+{
+ "schema": "lifesavinglab.hypothesis.v1",
+ "id": "near-miss",
+ "branch": "s-learn",
+ "order": 2,
+ "title": "Learn from the ones who lived",
+ "hypothesis": "If near-misses are reported without blame, we learn which gate held, many times faster than from deaths alone.",
+ "why": "Deaths are rare in any one harbor. Near-misses are not, and the witness can still talk.",
+ "for": [
+  {
+   "t": "Australia admitted 2.7 people to hospital for non-fatal drowning for each one who died, not counting anyone who never reached a hospital.",
+   "basis": "ledger",
+   "ledger": [
+    "australia-nonfatal-hospitalisation-ratio-2002-2015"
+   ]
+  },
+  {
+   "t": "Aviation’s blame-free reporting system is the model.",
+   "basis": "lead"
+  },
+  {
+   "t": "Close calls are common. In a Swiss phone survey of 1,003 people, 17.2% reported a non-fatal drowning.",
+   "basis": "source",
+   "src": [
+    "wcdp-2025"
+   ],
+   "at": "p. 178"
+  },
+  {
+   "t": "In Danish harbors, 99% of people in 326 incidents were alive 30 days later. They can still be asked.",
+   "basis": "source",
+   "src": [
+    "wcdp-2025"
+   ],
+   "at": "p. 182"
+  }
+ ],
+ "against": [
+  {
+   "t": "People under-report what embarrasses them, and a close call is not always a small version of a death.",
+   "basis": "reasoned"
+  }
+ ],
+ "practice": [
+  {
+   "t": "The Lab already publishes a register template with fields for activity, flotation and minutes from alarm to reaching the person.",
+   "basis": "source",
+   "src": [
+    "lab-repo"
+   ]
+  }
+ ],
+ "watch": [
+  {
+   "name": "Two-minute voice note",
+   "stage": "idea",
+   "what": "Say what happened. An assistant fills the form, strips names and reads it back before anything is saved.",
+   "basis": "proposed"
+  }
+ ],
+ "kill": "200 reports from one harbor show nothing that ten years of deaths did not.",
+ "next": {
+  "move": "Open the register to one harbor and aim for 200 honest rows.",
+  "who": "The Lab with a harbormaster",
+  "when": "Twelve months from spring 2027",
+  "window": "year",
+  "cost": {
+   "low": 0,
+   "high": 1000
+  },
+  "stop": "Fewer than 20 rows by August."
+ },
+ "evidence": {
+  "level": 0,
+  "direction": "for",
+  "note": "Borrowed from another field. Untested in this one, as far as this build found."
+ },
+ "reach": {
+  "band": null,
+  "basis": "Works through all five gates."
+ },
+ "multiplies": [
+  "g1",
+  "g2",
+  "g3",
+  "g4",
+  "g5"
+ ],
+ "lane": "invent",
+ "lab": "lead",
+ "ages": [
+  "0-4",
+  "5-14",
+  "15-29",
+  "30+"
+ ],
+ "protect": [
+  "O",
+  "R"
+ ],
+ "review": {
+  "state": "draft",
+  "by": null,
+  "on": null
+ }
+}

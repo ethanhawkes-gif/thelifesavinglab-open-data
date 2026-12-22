@@ -1,0 +1,92 @@
+{
+ "schema": "lifesavinglab.hypothesis.v1",
+ "id": "call-location",
+ "branch": "g4-notice",
+ "order": 5,
+ "title": "A place name the dispatcher can find",
+ "hypothesis": "If every beach path, ramp, quay and trailhead carries a short code that dispatchers can look up, crews go to the right place the first time.",
+ "why": "The call comes from somebody frightened, often a visitor, who may not know the name of the water in front of them. The first minutes go on the question “Where are you?”",
+ "for": [
+  {
+   "t": "Some coasts post numbered signs at every beach path and share the map with police, fire and coast guard.",
+   "basis": "lead"
+  }
+ ],
+ "against": [
+  {
+   "t": "In many places phones now send their own location with the call, which may make the signs unnecessary.",
+   "basis": "lead"
+  },
+  {
+   "t": "No study of location codes with rescue time or drowning as the outcome turned up in this build.",
+   "basis": "gap"
+  }
+ ],
+ "practice": [
+  {
+   "t": "One numbering scheme for a whole coast, painted large enough to read from the water.",
+   "basis": "lead"
+  }
+ ],
+ "watch": [
+  {
+   "name": "A whole coast in one app",
+   "stage": "in use",
+   "what": "The UK’s MyCoast app gathers coast information in one place. More than 500 users were surveyed in 2024.",
+   "basis": "source",
+   "src": [
+    "wcdp-2025"
+   ],
+   "at": "p. 165"
+  },
+  {
+   "name": "One post, three jobs",
+   "stage": "idea",
+   "what": "The ring, the code and the depth of the water on the same post.",
+   "basis": "proposed"
+  },
+  {
+   "name": "Location sent with the call",
+   "stage": "in use",
+   "what": "The phone sends its position when an emergency number is dialed.",
+   "basis": "lead"
+  }
+ ],
+ "kill": "On timed test calls, strangers beside a coded post are placed no faster than strangers without one.",
+ "next": {
+  "move": "Ask ten visitors on a public pier to describe where they are. Time how long somebody else needs to find the spot on a map, with a code and without.",
+  "who": "A town’s dispatch center, with the Lab’s June map of public edges",
+  "when": "Summer 2027",
+  "window": "season",
+  "cost": {
+   "low": 0,
+   "high": 100
+  },
+  "stop": "Phone location alone gets it right ten times out of ten."
+ },
+ "evidence": {
+  "level": 0,
+  "direction": "for",
+  "note": "Common sense and a few leads. Nothing read here tested it."
+ },
+ "reach": {
+  "band": null,
+  "basis": "How many rescues first went to the wrong place is not counted anywhere we read."
+ },
+ "lane": "prove",
+ "lab": "support",
+ "ages": [
+  "0-4",
+  "5-14",
+  "15-29",
+  "30+"
+ ],
+ "protect": [
+  "R"
+ ],
+ "review": {
+  "state": "draft",
+  "by": null,
+  "on": null
+ }
+}

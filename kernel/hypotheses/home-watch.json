@@ -1,0 +1,86 @@
+{
+ "schema": "lifesavinglab.hypothesis.v1",
+ "id": "home-watch",
+ "branch": "g1-care",
+ "order": 2,
+ "title": "A named watcher in the home at the risky hour",
+ "hypothesis": "If each household names one person to watch the toddler during cooking, washing and harvest, gaps in supervision shorten and fewer children reach water alone.",
+ "why": "Supervision fails at handovers, when two adults each believe the other is watching. Naming one person closes that gap. It costs nothing, but it runs on attention, and attention tires.",
+ "for": [
+  {
+   "t": "In a nine-month pilot in rural Bangladesh, homes given a supervision tool had fewer visits where the child was found alone and unprotected.",
+   "basis": "source",
+   "src": [
+    "playpen-2010"
+   ]
+  }
+ ],
+ "against": [
+  {
+   "t": "The person told to watch is usually the one who must also cook, fetch and mind other children. Advice does not add hands.",
+   "basis": "reasoned"
+  },
+  {
+   "t": "No study of a named-watcher routine with drowning as the outcome turned up in this build.",
+   "basis": "gap"
+  }
+ ],
+ "practice": [
+  {
+   "t": "Water-watcher tags handed from adult to adult at gatherings near water.",
+   "basis": "lead"
+  }
+ ],
+ "watch": [
+  {
+   "name": "Harvest rota",
+   "stage": "idea",
+   "what": "Three households share one watcher on a fixed rota for the two busiest weeks of the year.",
+   "basis": "proposed"
+  },
+  {
+   "name": "A bell that means water",
+   "stage": "idea",
+   "what": "Some families already tie a bell to the child. A cheap tag that sounds only near the pond would say when it matters.",
+   "basis": "source",
+   "src": [
+    "playpen-2022"
+   ]
+  }
+ ],
+ "kill": "Homes coached to name a watcher show the same unwatched minutes as other homes on unannounced visits.",
+ "next": {
+  "move": "Measure unwatched minutes in 100 homes with short random phone prompts before claiming any effect.",
+  "who": "A university partner in a high-burden district",
+  "when": "Six months",
+  "window": "year",
+  "cost": {
+   "low": 10000,
+   "high": 50000
+  },
+  "stop": "Families find the prompts intrusive and stop answering."
+ },
+ "evidence": {
+  "level": 1,
+  "direction": "for",
+  "note": "A supervision gap is a known setting for toddler drowning. Whether naming a watcher closes it is untested here."
+ },
+ "reach": {
+  "band": 4,
+  "basis": "The same children as crèches: under 5, near water at home."
+ },
+ "lane": "prove",
+ "lab": "watch",
+ "ages": [
+  "0-4"
+ ],
+ "protect": [
+  "C",
+  "E"
+ ],
+ "review": {
+  "state": "draft",
+  "by": null,
+  "on": null
+ }
+}

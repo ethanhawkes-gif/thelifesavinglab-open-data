@@ -1,0 +1,106 @@
+{
+ "schema": "lifesavinglab.hypothesis.v1",
+ "id": "signs",
+ "branch": "g1-warn",
+ "order": 4,
+ "title": "Signs and awareness campaigns on their own",
+ "hypothesis": "If authorities post warning signs and run awareness campaigns, people change what they do and fewer drown.",
+ "why": "A message has to be noticed, understood, believed and obeyed, in that order, by someone who came to swim. Each step loses people.",
+ "for": [
+  {
+   "t": "Cheap, quick and sometimes required by law. Useful when it points to something that exists, such as a staffed zone.",
+   "basis": "reasoned"
+  },
+  {
+   "t": "Design helps people understand. Adding pictograms to Dutch beach flags doubled understanding across four surveys.",
+   "basis": "source",
+   "src": [
+    "wcdp-2025"
+   ],
+   "at": "p. 172"
+  },
+  {
+   "t": "In São Paulo, firefighters taught 354,564 pupils, and the drownings they attended fell 18% from 2018 to 2024. No area was compared.",
+   "basis": "source",
+   "src": [
+    "wcdp-2025"
+   ],
+   "at": "p. 184"
+  }
+ ],
+ "against": [
+  {
+   "t": "Many beachgoers do not notice signs, and some who know what the flags mean still swim outside them.",
+   "basis": "source",
+   "src": [
+    "rip-framework-2026"
+   ]
+  },
+  {
+   "t": "A life jacket campaign in California moved wear from 8.5% to 12.1% in its first year. It then slid back to 9–10%.",
+   "basis": "source",
+   "src": [
+    "law-scoping-2026"
+   ]
+  },
+  {
+   "t": "A national Swiss campaign took life jacket wear on boats from 13% in 2018 to 17% in 2022.",
+   "basis": "source",
+   "src": [
+    "wcdp-2025"
+   ],
+   "at": "p. 256"
+  }
+ ],
+ "practice": [
+  {
+   "t": "Use messages to announce a rule, a patrol or a closure, not to replace one.",
+   "basis": "reasoned"
+  }
+ ],
+ "watch": [
+  {
+   "name": "Message tests before money",
+   "stage": "idea",
+   "what": "Show two versions to people at the water, then watch where they swim.",
+   "basis": "proposed"
+  }
+ ],
+ "kill": "A controlled campaign with nothing else attached cuts drownings, or holds a change in behavior for three years.",
+ "next": {
+  "move": "Before paying for any campaign, write down the behavior it should change, and count that behavior before and after.",
+  "who": "Any agency about to fund one",
+  "when": "Every time",
+  "window": "now",
+  "cost": {
+   "low": 0,
+   "high": 0
+  },
+  "stop": "Nothing moves after one season."
+ },
+ "evidence": {
+  "level": 2,
+  "direction": "mixed",
+  "note": "Better design is understood better. Behavior moves a little, and often slides back."
+ },
+ "reach": {
+  "band": null,
+  "basis": "Used almost everywhere. No count of deaths it could touch."
+ },
+ "lane": "rethink",
+ "lab": "support",
+ "ages": [
+  "0-4",
+  "5-14",
+  "15-29",
+  "30+"
+ ],
+ "protect": [
+  "E"
+ ],
+ "review": {
+  "state": "draft",
+  "by": null,
+  "on": null
+ }
+}

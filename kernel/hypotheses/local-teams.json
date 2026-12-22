@@ -1,0 +1,110 @@
+{
+ "schema": "lifesavinglab.hypothesis.v1",
+ "id": "local-teams",
+ "branch": "s-deliver",
+ "order": 3,
+ "title": "Local teams with a public grade",
+ "hypothesis": "If every district has a drowning team that must cover ten elements and is graded in public each year, measures reach places no single program would.",
+ "why": "People drown in particular ponds, piers and bends, and local people know which. A list says what has to be in place. A public grade makes a mayor care.",
+ "for": [
+  {
+   "t": "Thailand’s child drowning rate fell from 11.5 to 6.8 per 100,000 between 2005 and 2014, under a national push for survival swimming, education and fencing.",
+   "basis": "source",
+   "src": [
+    "thai-eval"
+   ]
+  },
+  {
+   "t": "Graded teams began in 2015. With 6,594 teams at work, child drowning was 24.3% lower than in 2014.",
+   "basis": "source",
+   "src": [
+    "wcdp-2025"
+   ],
+   "at": "p. 89"
+  }
+ ],
+ "against": [
+  {
+   "t": "Most of the fall came before the teams. In their first years the rate went from 6.8 to 6.1.",
+   "basis": "source",
+   "src": [
+    "thai-eval"
+   ]
+  },
+  {
+   "t": "There is no comparison group, and Thailand also grew richer over those years.",
+   "basis": "reasoned"
+  }
+ ],
+ "practice": [
+  {
+   "t": "Thailand: teams across 74 provinces, with prevention work at 7,862 child centers, by WHO’s account.",
+   "basis": "source",
+   "src": [
+    "who-thailand-merit"
+   ]
+  },
+  {
+   "t": "Teams are judged on a common list of ten elements. It includes data, risky waters, child centers, survival swimming and CPR.",
+   "basis": "source",
+   "src": [
+    "merit-maker-2018"
+   ]
+  }
+ ],
+ "watch": [
+  {
+   "name": "A ten-point harbor card",
+   "stage": "idea",
+   "what": "The same idea for one harbor town: ten things to have in place, each with proof, scored once a year.",
+   "basis": "proposed"
+  }
+ ],
+ "kill": "Districts with a top grade lose as many children per head as districts with none.",
+ "next": {
+  "move": "Write a ten-point card for a harbor town, then score Kittery and Portsmouth with the towns. Publish the card, the scores and the proof.",
+  "who": "The Lab with both towns",
+  "when": "Ten weeks",
+  "window": "90d",
+  "cost": {
+   "low": 0,
+   "high": 0
+  },
+  "stop": "Neither town wants to be scored."
+ },
+ "evidence": {
+  "level": 2,
+  "direction": "for",
+  "note": "A national before-and-after change. Most of it came before the graded teams."
+ },
+ "reach": {
+  "band": null,
+  "basis": "Works through all five gates."
+ },
+ "multiplies": [
+  "g1",
+  "g2",
+  "g3",
+  "g4",
+  "g5"
+ ],
+ "lane": "prove",
+ "lab": "lead",
+ "ages": [
+  "0-4",
+  "5-14",
+  "15-29",
+  "30+"
+ ],
+ "protect": [
+  "C",
+  "E",
+  "P",
+  "R"
+ ],
+ "review": {
+  "state": "draft",
+  "by": null,
+  "on": null
+ }
+}

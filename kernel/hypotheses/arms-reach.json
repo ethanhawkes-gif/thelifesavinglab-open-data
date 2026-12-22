@@ -1,0 +1,74 @@
+{
+ "schema": "lifesavinglab.hypothesis.v1",
+ "id": "arms-reach",
+ "branch": "g4-notice",
+ "order": 1,
+ "title": "One named adult within arm’s reach",
+ "hypothesis": "If one sober, named adult is within arm’s reach of each young child in or beside water, going under becomes a grab and not a search.",
+ "why": "Drowning is quiet. The struggle can be over before anyone across the yard looks up.",
+ "for": [
+  {
+   "t": "A 2024 review reports adult supervision among the most effective measures for children under 5.",
+   "basis": "source",
+   "src": [
+    "scoping-2024"
+   ]
+  }
+ ],
+ "against": [
+  {
+   "t": "It needs unbroken attention. Phones, siblings and drink break it.",
+   "basis": "reasoned"
+  }
+ ],
+ "practice": [
+  {
+   "t": "A tag or wristband passed from hand to hand, so there is no doubt about whose turn it is.",
+   "basis": "lead"
+  }
+ ],
+ "watch": [
+  {
+   "name": "Fifteen-minute watch",
+   "stage": "idea",
+   "what": "The watcher’s phone locks itself for fifteen minutes and then prompts a handover.",
+   "basis": "proposed"
+  }
+ ],
+ "kill": "At family beaches, children spend as many minutes out of reach with a named watcher as without.",
+ "next": {
+  "move": "Two observers, one public beach, one weekend with wristbands and one without. Count minutes out of reach.",
+  "who": "Students with a town recreation department",
+  "when": "Summer 2027",
+  "window": "season",
+  "cost": {
+   "low": 0,
+   "high": 500
+  },
+  "stop": "Observers disagree too often to trust the count."
+ },
+ "evidence": {
+  "level": 2,
+  "direction": "for",
+  "note": "Supervision is linked to fewer deaths. The named-adult routine is untested here."
+ },
+ "reach": {
+  "band": null,
+  "basis": "Young children in pools, lakes and beaches. No world count."
+ },
+ "lane": "prove",
+ "lab": "support",
+ "ages": [
+  "0-4",
+  "5-14"
+ ],
+ "protect": [
+  "C",
+  "E"
+ ],
+ "review": {
+  "state": "draft",
+  "by": null,
+  "on": null
+ }
+}

@@ -1,0 +1,635 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Drowning Prevention Kernel</title>
+<meta name="claude:search" content="An open, challengeable map of the ways to prevent drowning. A compass of hypotheses in five gates plus a system layer, each with evidence for and against, a test that would prove it wrong, and a next step. Includes starting points by role, an executive summary, an evidence gap map, study kits, stress tests, and a form that turns a challenge into a GitHub pull request. Also known as a hypothesis tree or evidence map.">
+<meta name="description" content="A first map of the ways to stop a drowning, how well each has been tested, and how to prove us wrong. An open draft from The Lifesaving Lab.">
+<meta property="og:type" content="website"><meta property="og:site_name" content="The Lifesaving Lab"><meta property="og:title" content="Drowning Prevention Kernel"><meta property="og:description" content="A first map of the ways to stop a drowning, how well each has been tested, and how to prove us wrong. An open draft from The Lifesaving Lab."><meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#061019">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=JetBrains+Mono:wght@500&family=Public+Sans:wght@400;600;700&display=swap">
+<style>
+/* The Lifesaving Lab: Night Watch by default, Chart Mode when the root says light. Same tokens as the live site. */
+:root{color-scheme:dark;--bg:#061019;--band:#08151f;--panel:#0c1c29;--panel2:#112635;--line:#22384a;--line2:#3a5468;--ink:#f3f7fa;--ink2:#c3d1db;--mute:#93a7b5;--brass:#e8c77d;--act:#c84210;--act-ink:#fff;--warm:#ff9a70;--link:#a9d6e5;--scale:#14a88a;--prove:#5a93ee;--rethink:#e8622f;--sustain:#6f8799;--track:#0f2231;--ring:#fff;--solid:#f3f7fa;--solid-ink:#061019;
+--head:'Barlow Condensed','Arial Narrow',sans-serif;--body:'Public Sans','Helvetica Neue',Arial,sans-serif;--mono:'JetBrains Mono',ui-monospace,Menlo,Consolas,monospace}
+:root[data-theme=light]{color-scheme:light;--bg:#edf2f5;--band:#e2eaf0;--panel:#f7fafc;--panel2:#dce9ef;--line:#b9c9d4;--line2:#8aa0af;--ink:#0b1926;--ink2:#22384a;--mute:#4b6172;--brass:#7d5200;--warm:#a5340a;--link:#0c5a72;--scale:#0a9178;--prove:#2563c9;--rethink:#c84210;--sustain:#6d8394;--track:#d7e1e8;--ring:#192636;--solid:#0b1926;--solid-ink:#f7fafc}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+html{scroll-padding-top:16px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.58 var(--body);overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4,p,ul,ol,dl,dd,figure{margin:0}ul,ol{padding:0;list-style:none}
+h1,h2,h3{font-family:var(--head);font-weight:700;line-height:1.06;letter-spacing:-.005em;text-wrap:balance}
+h1{font-size:clamp(39px,6.1vw,74px);line-height:1}h2{font-size:clamp(33px,4.4vw,52px)}h3{font-size:clamp(23px,2.4vw,29px);font-weight:600;line-height:1.14}
+h4{font:700 15px/1.4 var(--body)}
+p,li,dd{text-wrap:pretty;overflow-wrap:break-word}
+a{color:var(--link);text-underline-offset:.17em;text-decoration-thickness:1px}
+button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer}
+:focus-visible{outline:3px solid var(--brass);outline-offset:3px;border-radius:2px}
+.wrap{width:100%;max-width:1240px;margin:0 auto;padding-inline:clamp(16px,4vw,44px)}
+.sec{padding-block:clamp(52px,7vw,96px);border-top:1px solid var(--line)}.band{background:var(--band)}
+.eye{display:flex;align-items:center;gap:12px;font:500 13px/1.4 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--brass)}
+.eye::before{content:"";width:24px;height:1px;background:currentColor;flex:none}
+.lede{font-size:clamp(17px,1.6vw,20px);line-height:1.55;color:var(--ink2);max-width:40em}
+.stk{display:grid;gap:16px}.mute{color:var(--mute)}.small{font-size:14.5px;line-height:1.5}.two2{color:var(--ink2)}
+.num{font-variant-numeric:tabular-nums}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:10px 18px;border:1px solid var(--line2);border-radius:2px;background:transparent;color:var(--ink);font:500 14px/1.25 var(--mono);text-decoration:none;text-align:center}
+.btn:hover{border-color:var(--ink)}.btn.go{background:var(--act);border-color:var(--act);color:var(--act-ink)}.btn.go:hover{filter:brightness(1.1)}
+.btn[aria-pressed=true],.btn[aria-selected=true]{background:var(--solid);border-color:var(--solid);color:var(--solid-ink)}
+.row{display:flex;flex-wrap:wrap;gap:10px}
+.skip{position:absolute;left:12px;top:-90px;z-index:9;background:var(--act);color:#fff;padding:10px 14px}.skip:focus{top:10px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#summary">Skip to the summary</a>
+
+<style>
+.safe{background:var(--panel);border-bottom:1px solid var(--line);font-size:14px;line-height:1.45}.safe p{padding-block:9px}
+.top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px;padding-block:14px}
+.brand{display:flex;align-items:center;gap:11px;color:var(--ink);text-decoration:none}.brand svg{width:38px;height:38px;flex:none}
+.brand b{display:block;font:700 22px/1 var(--head);letter-spacing:.02em;text-transform:uppercase;color:var(--ink)}.brand .v{display:block;margin-top:4px;font:500 13px/1.2 var(--mono);color:var(--mute)}@media(max-width:560px){.wd{display:none}.brand b{font-size:20px}.top{flex-wrap:nowrap;gap:10px}.mode button{padding:6px 9px}}
+.mode{display:flex;border:1px solid var(--line);padding:2px}.mode button{min-height:40px;padding:6px 12px;border:0;background:none;font:500 13px/1.2 var(--mono);color:var(--ink2)}
+.mode button[aria-pressed=true]{background:var(--solid);color:var(--solid-ink)}
+.nav{border-block:1px solid var(--line);background:var(--bg)}.nav .wrap{display:flex;gap:26px;overflow-x:auto;scrollbar-width:none}
+.nav a{flex:none;display:flex;align-items:center;min-height:48px;color:var(--ink2);text-decoration:none;font-size:15.5px;border-bottom:2px solid transparent}.nav a:hover,.nav a.on{color:var(--ink);border-color:var(--brass)}
+@media(min-width:900px){.nav{position:sticky;top:0;z-index:5}html{scroll-padding-top:66px}}
+</style>
+<div class="safe"><div class="wrap"><p><b>Not an emergency service.</b> In distress on the water: VHF channel 16 or 911. In crisis: call or text 988.</p></div></div>
+<header class="wrap top">
+  <a class="brand" href="https://thelifesavinglab.org/" target="_blank" rel="noopener"><svg viewBox="0 0 700 700" aria-hidden="true"><circle cx="350" cy="350" r="290" fill="none" stroke="var(--ring)" stroke-width="112"/><circle cx="350" cy="350" r="290" fill="none" stroke="#ff5a00" stroke-width="112" stroke-dasharray="170 285" transform="rotate(45 350 350)"/><circle cx="350" cy="350" r="234" fill="#f7f1e8"/><path d="M286 454L306 248 394 248 414 454ZM298 200L350 146 402 200Z" fill="#192636"/><rect x="312" y="190" width="76" height="58" fill="#192636"/><rect x="324" y="196" width="52" height="40" fill="#f7f1e8"/><rect x="307" y="236" width="86" height="16" fill="#192636"/><path d="M394 220L510 180 510 270 394 240ZM305 335L405 300 410 345 300 382Z" fill="#ff5a00"/><path d="M178 418C225 460 278 466 328 438 379 408 432 409 483 446M178 475C225 517 278 523 328 495 379 465 432 466 483 503" fill="none" stroke="#192636" stroke-width="28" stroke-linecap="round"/></svg><span><b>The Lifesaving Lab</b><span class="v" id="ver">Kernel draft</span></span></a>
+  <div class="mode" role="group" aria-label="Display mode"><button type="button" id="mode-night" aria-pressed="true">Night<span class="wd"> Watch</span></button><button type="button" id="mode-chart" aria-pressed="false">Chart<span class="wd"> Mode</span></button></div>
+</header>
+<nav class="nav" aria-label="On this page"><div class="wrap"><a href="#map">Map</a><a href="#start">Start here</a><a href="#summary">Summary</a><a href="#gates">Five gates</a><a href="#tree">The tree</a><a href="#evidence">Evidence</a><a href="#portfolio">Portfolio</a><a href="#kits">Study kits</a><a href="#tests">Break it</a><a href="#take-part">Take part</a><a href="#method">Method</a></div></nav>
+
+<main id="main">
+<style>
+.hero{padding-block:clamp(26px,4vw,60px) clamp(44px,6vw,80px)}
+.hero .g{display:grid;gap:26px 56px}
+.compass{width:100%;max-width:640px;margin-inline:auto;display:block;touch-action:manipulation;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.compass .trk{fill:var(--track)}.compass .rg{fill:none;stroke:var(--line);stroke-width:1.5}.compass .rg.out{stroke:var(--brass);stroke-dasharray:3 9;stroke-width:2.5}
+.compass .scale{fill:var(--scale)}.compass .prove{fill:var(--prove)}.compass .rethink{fill:var(--rethink)}.compass .sustain{fill:var(--sustain)}
+.compass .invent{fill:var(--bg);stroke:var(--prove);stroke-width:4}
+.compass .dim{opacity:.42}.compass text{fill:var(--ink);font-family:var(--head);font-weight:700;text-anchor:middle}.compass .ax{fill:var(--brass);font-size:29px;font-weight:600}.compass .gd{font-size:34px}
+.compass .needle{stroke:var(--ink);stroke-width:4;stroke-linecap:round}.compass .sel{fill:none;stroke:var(--ink);stroke-width:4}
+.compass .hub{fill:var(--bg)}.compass .big{font-size:88px;line-height:1}.compass .sub{font:500 25px var(--mono);fill:var(--ink2)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}.chips .btn{min-height:44px;padding:8px 13px;font-size:13.5px}
+.leg{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:14px;color:var(--ink2)}.leg span{display:inline-flex;align-items:center;gap:8px}
+.sw{width:13px;height:13px;flex:none;border-radius:2px;display:inline-block;background:var(--c)}.sw.invent{background:transparent;border:2.5px solid var(--prove)}
+.lane-scale{--c:var(--scale)}.lane-prove{--c:var(--prove)}.lane-rethink{--c:var(--rethink)}.lane-sustain{--c:var(--sustain)}.lane-invent{--c:transparent}
+.pick{border:1px solid var(--line);background:var(--panel);padding:20px clamp(16px,2.4vw,26px);display:grid;gap:13px;align-content:start}
+.pick .btn{font-size:13.5px}.pick h2{font-size:clamp(27px,2.7vw,35px);font-weight:600}
+.facts3{display:flex;flex-wrap:wrap;gap:6px 20px;font-size:14.5px;color:var(--ink2)}.facts3 span{display:inline-flex;align-items:center;gap:8px}
+.meter{display:inline-flex;gap:3px;flex:none}.meter i{width:6px;height:15px;background:var(--track);outline:1px solid var(--line2);outline-offset:-1px}.meter i.f{background:var(--ink);outline-color:var(--ink)}
+.pick .hd{display:flex;justify-content:space-between;align-items:center;gap:10px}.pick .hd .row{flex:none;gap:6px}.pick .hd .btn{min-width:46px;padding:8px}
+@media(min-width:1000px){.hero .g{grid-template:"intro dial" auto "pick dial" auto "pick tools" 1fr/minmax(0,1fr) minmax(0,1.12fr)}.hero .intro{grid-area:intro}.hero .pick{grid-area:pick;align-self:start}.hero .compass{grid-area:dial;align-self:start}.hero .tools{grid-area:tools}}
+</style>
+<section class="hero" id="map"><div class="wrap g">
+  <div class="intro stk"><h1 id="headline">Every way to stop a drowning, and how well each has been tested</h1><p class="lede" id="dek"></p><noscript><p>This page needs JavaScript to draw the map. The same data is in <code>kernel.json</code> and <code>kernel.csv</code> in the Lab’s public repository.</p></noscript></div>
+  <svg class="compass" id="compass" viewBox="0 0 720 720" role="group" tabindex="0" aria-label="Evidence compass. One petal per hypothesis, longer when better tested. Use the left and right arrow keys, or the buttons below, to move between petals."></svg>
+  <article class="pick" id="pick" aria-live="polite"></article>
+  <div class="tools stk">
+    <div class="chips" id="gatechips" role="group" aria-label="Zoom to a gate"></div>
+    <div class="leg" id="legend"></div>
+    <p class="small mute">Longer petal, better tested. Rings: 1 mechanism, 2 signal, 3 compared, 4 settled. The outer ring is empty.</p>
+    <div class="chips" role="group" aria-label="Petal width"><button class="btn" type="button" id="w-eq" aria-pressed="true">Equal petals</button><button class="btn" type="button" id="w-re" aria-pressed="false">Width by deaths in reach</button></div>
+    <p class="small mute" id="w-note" hidden>Wide petals touch the most deaths. Thin, dim slivers are measures whose reach nobody has sized. Bands are judgments and overlap, so they never add up.</p>
+  </div>
+</div></section>
+
+<style>
+.roles{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(165px,100%),1fr));gap:8px}.roles .btn{justify-content:flex-start;text-align:left;font:600 15.5px/1.3 var(--body);padding:11px 13px;min-height:58px}
+.r3{display:grid;gap:0}.r3 li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 16px;padding:14px 0;border-top:1px solid var(--line)}.r3 li p{grid-column:2}
+@media(min-width:900px){.startg{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:56px;align-items:start}}
+</style>
+<section class="sec band" id="start"><div class="wrap stk" style="gap:26px">
+  <div class="stk"><p class="eye">Start here</p><h2>What could you do this week?</h2><p class="lede">Pick the line that sounds like you.</p></div>
+  <div class="startg stk" style="gap:26px"><div class="roles" id="roles" role="group" aria-label="Who are you?"></div><div class="stk" id="roleout" aria-live="polite" style="gap:16px"></div></div>
+</div></section>
+
+<style>
+.kf{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(250px,100%),1fr));gap:0;border-block:1px solid var(--line)}
+.kf div{padding:20px 22px 20px 0}.kf div+div{border-top:1px solid var(--line)}.kf b{display:block;font:700 clamp(46px,5vw,64px)/1 var(--head)}.kf p{margin-top:8px;color:var(--ink2);font-size:15.5px}
+@media(min-width:800px){.kf div+div{border-top:0;border-left:1px solid var(--line);padding-left:22px}}
+.find{display:grid;gap:0}.find>article{display:grid;gap:14px 48px;padding-block:28px;border-top:1px solid var(--line)}
+@media(min-width:900px){.find>article{grid-template-columns:minmax(0,5fr) minmax(0,6fr);align-items:start}}
+.bars{display:grid;gap:12px}.bars .lab{display:flex;justify-content:space-between;gap:12px;font-size:14.5px;color:var(--ink2)}.bars .lab b{color:var(--ink)}
+.bar{height:16px;background:var(--track);position:relative}.bar i{position:absolute;inset:0 auto 0 0;background:var(--c,var(--prove));border-radius:0 3px 3px 0}
+.seg{display:flex;gap:2px;height:52px}.seg div{display:flex;align-items:center;justify-content:center;font:700 21px/1 var(--head)}
+.span{position:relative;height:30px;font-size:14px}.span i{position:absolute;top:4px;bottom:4px;background:var(--scale);border-radius:3px}.span.s i{background:var(--sustain)}
+.clock{display:grid;gap:14px}.clock .t{position:relative;height:18px;background:var(--track)}.clock .t i{position:absolute;top:0;bottom:0}.clock .dot{position:absolute;top:50%;width:14px;height:14px;margin:-7px 0 0 -7px;border-radius:50%;background:var(--prove);box-shadow:0 0 0 2px var(--bg)}
+.axis{position:relative;height:22px;font-size:13px;color:var(--mute)}.axis span{position:absolute;transform:translateX(-50%);white-space:nowrap}.axis span:first-child{transform:none}
+.recs{display:grid;gap:34px 56px}@media(min-width:900px){.recs{grid-template-columns:1fr 1fr}}
+.recs ol{counter-reset:r;display:grid}.recs ol>li{counter-increment:r;padding:18px 0 18px 46px;border-top:1px solid var(--line);position:relative;display:grid;gap:6px}.recs ol>li::before{content:counter(r);position:absolute;left:0;top:14px;font:700 34px/1 var(--head);color:var(--brass)}
+.links{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:14.5px}
+.dash li{padding:10px 0 10px 24px;position:relative;border-top:1px solid var(--line)}.dash li::before{content:"";position:absolute;left:0;top:21px;width:12px;height:2px;background:var(--rethink)}
+.src{font-size:14px;color:var(--mute)}
+</style>
+<style>
+.gt{display:grid;gap:14px}.gt label{display:grid;gap:2px;font-size:15px}.gt label span{display:flex;justify-content:space-between;gap:10px}.gt input{width:100%;height:30px;accent-color:var(--scale);background:transparent}
+.gt .tot{position:relative;height:34px;background:var(--track);margin:26px 0 4px}.gt .tot i{display:block;height:100%;background:var(--scale);transition:width .25s}.gt .tot b{position:absolute;top:-24px;bottom:-4px;width:2px;background:var(--brass)}.gt .tot b::before{content:"goal 35%";position:absolute;left:7px;top:0;white-space:nowrap;font:600 14px/1.2 var(--body);color:var(--brass)}
+.dots{display:flex;flex-wrap:wrap;gap:4px}.dots i{width:11px;height:11px;border:2px solid var(--rethink)}.dots.bt i{width:20px;height:9px;border-radius:0 0 9px 9px}
+.duo{display:grid;gap:3px}.duo .bar{height:9px}
+</style>
+<section class="sec" id="summary"><div class="wrap stk" style="gap:44px">
+  <div class="stk"><p class="eye">Executive summary</p><h2>What the map says</h2><p class="lede" id="bottom" style="color:var(--ink);max-width:44em"></p></div>
+  <div class="kf" id="kf"></div>
+  <div class="stk"><h3>The situation</h3><ul class="stk" id="situation" style="max-width:52em"></ul></div>
+  <div class="stk"><h3>What the map shows</h3><div class="find" id="findings"></div></div>
+  <div class="recs">
+    <div class="stk"><h3>For governments and funders</h3><ol id="rec-world"></ol></div>
+    <div class="stk"><h3>For the Lab, before the June weekend ends</h3><ol id="rec-lab"></ol><p class="small two2" id="labcost"></p></div>
+  </div>
+  <div class="recs">
+    <div class="stk"><h3>Stop, or stop until tested</h3><ul class="dash" id="stop"></ul></div>
+    <div class="stk"><h3>What would change our mind</h3><ul class="dash" id="cmom"></ul></div>
+  </div>
+</div></section>
+
+<style>
+.gates{display:grid;gap:0}.gate{display:grid;gap:10px 40px;padding-block:24px;border-top:1px solid var(--line)}
+.gate .n{font:700 58px/.9 var(--head);color:var(--brass)}@media(max-width:899px){.gate{position:relative;padding-left:52px}.gate .n{position:absolute;left:0;top:22px;font-size:50px}}
+.gate ul{display:grid;gap:6px}.gate li{font-size:15.5px;color:var(--ink2)}.gate li b{color:var(--ink)}
+@media(min-width:900px){.gate{grid-template-columns:70px minmax(0,5fr) minmax(0,6fr)}}
+</style>
+<section class="sec band" id="gates"><div class="wrap stk" style="gap:34px">
+  <div class="stk"><p class="eye">First principles</p><h2>Every drowning passes five gates</h2><p class="lede" id="chain"></p></div>
+  <div class="gates" id="gatelist"></div>
+  <div class="stk" style="max-width:52em"><h3>Where the tree creaks</h3><p class="two2">No split is perfect. These are the places where ours strains, and how we file them for now.</p><ul class="stk" id="strains"></ul></div>
+</div></section>
+
+<style>
+.filt{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(170px,100%),1fr));gap:12px}
+.f{display:grid;gap:6px;font-size:14px;font-weight:600;color:var(--ink2)}.f input,.f select,.f textarea{width:100%;min-height:46px;padding:10px 12px;border:1px solid var(--line2);border-radius:2px;background:var(--panel);color:var(--ink);font:400 16px/1.45 var(--body)}
+.f textarea{min-height:96px;resize:vertical}
+.gh{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 16px;padding-top:34px}.gh h3{font-size:clamp(28px,3vw,38px);font-weight:700}
+.bh{padding:22px 0 8px;font:500 13.5px/1.4 var(--mono);color:var(--brass)}
+.hy{border-top:1px solid var(--line)}.hy>summary{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:14px;align-items:center;padding:14px 0;cursor:pointer;list-style:none;min-height:56px}.hy>summary::-webkit-details-marker{display:none}
+.hy>summary .ti{font-weight:600;line-height:1.35}.hy>summary:hover .ti{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.2em}.hy>summary .ln{display:inline-flex;align-items:center;gap:8px;font-size:14px;color:var(--ink2)}
+.hb{padding:6px 0 34px;display:grid;gap:22px}.hb .q{font:600 clamp(21px,2.2vw,26px)/1.28 var(--head)}
+.hb .pair{display:grid;gap:22px 44px}@media(min-width:820px){.hb .pair{grid-template-columns:1fr 1fr}}
+.cl{display:grid;gap:12px;margin-top:8px}.cl li{padding-left:16px;border-left:2px solid var(--line2);font-size:15.5px;line-height:1.5}.cl.no li{border-color:var(--rethink)}.cl.yes li{border-color:var(--scale)}
+.bs{display:block;margin-top:3px;font-size:14px;color:var(--mute)}.bs b{font-weight:600;color:var(--ink2)}.lead b{color:var(--warm)}
+.box{background:var(--panel);border:1px solid var(--line);padding:18px clamp(14px,2vw,22px);display:grid;gap:8px;align-content:start}
+.stage{font:500 13px/1.3 var(--mono);color:var(--brass)}
+.dl{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:5px 16px;font-size:15px}.dl dt{color:var(--mute)}
+@media(max-width:560px){.hy>summary{grid-template-columns:auto minmax(0,1fr)}.hy>summary .ln{grid-column:2}}
+</style>
+<section class="sec" id="tree"><div class="wrap stk" style="gap:22px">
+  <div class="stk"><p class="eye">The full tree</p><h2>Open any hypothesis and argue with it</h2><p class="lede">Each one carries the case for it, the case against, who does it best, what is new, and what would prove it wrong.</p></div>
+  <div class="filt"><label class="f" for="q">Search<input id="q" type="search" placeholder="jacket, crèche, drone"></label>
+    <label class="f" for="f-gate">Gate<select id="f-gate"></select></label><label class="f" for="f-lane">What to do<select id="f-lane"></select></label>
+    <label class="f" for="f-level">Evidence<select id="f-level"></select></label><label class="f" for="f-age">Age<select id="f-age"></select></label><label class="f" for="f-lab">The Lab’s part<select id="f-lab"></select></label></div>
+  <p class="small mute" id="count" role="status"></p>
+  <div id="tree-list"></div>
+</div></section>
+
+<style>
+.eg{display:grid;grid-template-columns:minmax(0,1fr);gap:40px}@media(min-width:1020px){.eg{grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:56px;align-items:start}}
+.em{display:grid;grid-template-columns:minmax(74px,1.7fr) repeat(7,minmax(0,1fr));gap:2px}.em .vh{writing-mode:vertical-rl;transform:rotate(180deg);justify-self:center;font-size:14px;line-height:1.1;color:var(--ink2);padding:4px 0}
+.em .gl{grid-column:1/-1;padding:12px 0 3px;font:600 17px/1.2 var(--head);color:var(--ink)}.em .bl{font-size:14px;line-height:1.2;color:var(--ink2);align-self:center;padding-right:6px}
+.em .ce{min-height:36px;background:var(--panel);display:grid;place-items:center;border:0;padding:0;color:var(--solid-ink);font:600 13px/1 var(--body)}.em .ce.no{background:repeating-linear-gradient(135deg,transparent 0 5px,var(--line) 5px 6px)}
+.em button.ce{cursor:pointer}.em .ce.no:hover{background-color:var(--panel2)}.em .ce i{display:grid;place-items:center;border-radius:50%;background:var(--solid);font-style:normal}.em .ce.tr i{background:var(--scale);color:#04120f}.em .ce[aria-pressed=true]{box-shadow:inset 0 0 0 2px var(--brass)}
+.at{border-top:1px solid var(--line);padding:14px 0;display:grid;gap:4px}.at h3{font:600 16.5px/1.35 var(--body)}
+.ppl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:26px 40px}.ppl>div{border-top:1px solid var(--line);padding-top:14px;display:grid;gap:8px;align-content:start}
+</style>
+<section class="sec band" id="evidence"><div class="wrap stk" style="gap:34px">
+  <div class="stk"><p class="eye">Evidence</p><h2 id="ev-h">The evidence, mapped</h2><p class="lede">Every source we used, and what the field showed at its 2025 world conference. Tap a number to see what is behind it.</p><p class="two2" id="ev-gap"></p></div>
+  <div class="eg">
+    <div class="em" id="em" role="group" aria-label="Number of sources by branch and kind"></div>
+    <div class="stk" style="gap:16px">
+      <div class="g2"><label class="f" for="a-q">Search the evidence<input id="a-q" type="search" placeholder="Bangladesh, drone, jacket"></label><label class="f" for="a-kind">Kind<select id="a-kind"></select></label></div>
+      <p class="small mute" id="a-count" role="status"></p><div id="atlas"></div><div class="row"><button class="btn" type="button" id="a-more">Show more</button><button class="btn" type="button" id="a-all">Show everything</button></div>
+    </div>
+  </div>
+  <div class="stk"><h3>Who to talk to, and when they meet</h3><div class="ppl" id="people"></div></div>
+</div></section>
+
+<style>
+.mx{display:grid;grid-template-columns:128px repeat(5,minmax(0,1fr));gap:2px}.mx>div{background:var(--panel);padding:8px 6px;min-height:52px}.mx .hd{background:none;min-height:0;font-size:13.5px;line-height:1.25;color:var(--ink2);align-self:end;padding:0 4px 6px}.mx .rh{background:none;font-size:13.5px;line-height:1.25;color:var(--ink2);display:flex;align-items:center;padding:4px 8px 4px 0}
+.mx .c{display:flex;flex-wrap:wrap;align-content:flex-start;gap:1px}.mx .emp{background:repeating-linear-gradient(135deg,transparent 0 7px,var(--line) 7px 8px)}
+.mx .c{min-height:44px}@media(max-width:700px){.mx{grid-template-columns:repeat(5,minmax(0,1fr))}.mx .hd:first-child{display:none}.mx .hd{font-size:13px;padding:0 0 6px 2px;letter-spacing:-.01em}.mx .rh{grid-column:1/-1;padding:12px 0 3px;color:var(--ink)}}
+.pt{width:26px;height:26px;border:0;background:none;padding:0;display:grid;place-items:center;border-radius:50%}.pt i{width:15px;height:15px;border-radius:50%;background:var(--c)}.pt.lane-invent i{background:transparent;border:3px solid var(--prove)}.pt[aria-pressed=true]{box-shadow:inset 0 0 0 2px var(--ink)}
+.lanes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:30px 40px}.lanes ul{display:grid;gap:9px;margin-top:12px}.lanes summary{cursor:pointer;min-height:46px;display:flex;align-items:center;gap:10px;font:600 clamp(23px,2.4vw,29px)/1.14 var(--head);list-style:none}.lanes summary::after{content:"+";margin-left:auto;color:var(--mute);font-size:26px}.lanes details[open] summary::after{content:"–"}.lanes details{border-top:1px solid var(--line);padding-block:8px}.lanes summary::-webkit-details-marker{display:none}
+.tl{display:grid}.tl>details{border-top:1px solid var(--line);padding-block:10px}.tl summary{cursor:pointer;list-style:none;min-height:40px;display:flex;align-items:center;justify-content:space-between}.tl summary::-webkit-details-marker{display:none}.tl summary::after{content:"+";color:var(--mute);font:600 24px/1 var(--head)}.tl details[open]>summary::after{content:"–"}@media(min-width:800px){.tl ul{padding-left:200px}}.tl h4{color:var(--brass);font:500 14px/1.5 var(--mono)}.tl li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 18px;padding:9px 0}.tl li p{max-width:44em}.tl li .num{color:var(--ink2);font-size:14.5px;padding-top:2px}.tl li .small{grid-column:1/-1}
+</style>
+<section class="sec" id="portfolio"><div class="wrap stk" style="gap:40px">
+  <div class="stk"><p class="eye">Portfolio</p><h2 id="pf-h">Where the deaths are and where the evidence is</h2><p class="lede">Each dot is one hypothesis. Up means it could touch more deaths. Right means it has been better tested. The top left is where a fair test is worth the most.</p></div>
+  <div class="stk"><div class="mx" id="matrix"></div><p id="mx-out" role="status" class="two2" style="min-height:3.2em">Tap a dot to see which one it is.</p><p class="small mute">Reach is the size of the group a measure could touch, not deaths it would prevent. Every band is a judgment. The system layer has no reach of its own, so it is not on this grid.</p></div>
+  <div class="lanes" id="lanes"></div>
+  <div class="stk"><h3>What the Lab would do, in order</h3><p class="two2" style="max-width:46em">These are the moves the Lab could lead itself. Costs are planning guesses, not quotes.</p><div class="tl" id="timeline"></div></div>
+  <div class="stk"><h3>Proposed corrections to the Lab’s own records</h3><p class="two2" style="max-width:46em">None of these is applied. A named reviewer decides.</p><div class="find" id="fixes"></div></div>
+</div></section>
+
+<style>
+.kit{border-top:1px solid var(--line)}.kit>summary{cursor:pointer;list-style:none;padding:16px 0;display:grid;gap:4px;min-height:56px}.kit>summary::-webkit-details-marker{display:none}.kit>summary h3{font:600 clamp(22px,2.2vw,27px)/1.15 var(--head)}.kit>summary:hover h3{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.18em}
+.kb{display:grid;gap:18px;padding:4px 0 30px;max-width:46em}.md{display:grid;gap:10px}.md h4{margin-top:10px}.md ul,.md ol{display:grid;gap:7px;padding-left:22px}.md ul{list-style:disc}.md ol{list-style:decimal}
+</style>
+<section class="sec band" id="kits"><div class="wrap stk" style="gap:26px">
+  <div class="stk"><p class="eye">Study kits</p><h2>Eight small studies, ready to run</h2><p class="lede">Each comes with steps, a data sheet and a stopping rule. The sample sizes are calculated, and each kit says what it is too small to show.</p></div>
+  <div id="kitlist"></div><p class="small mute" id="kmsg" role="status"></p>
+</div></section>
+
+<style>
+.path{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:3px}.path div{padding:12px 6px;background:var(--panel);text-align:center;font:600 17px/1.15 var(--head);color:var(--mute);border-top:4px solid var(--line)}.path div.on{color:var(--ink);border-color:var(--scale);background:var(--panel2)}.path b{display:block;font-size:27px}
+.cs{display:grid;gap:26px 48px}@media(min-width:900px){.cs{grid-template-columns:minmax(0,5fr) minmax(0,6fr);align-items:start}}
+.cs .list{max-height:470px;overflow-y:auto;border:1px solid var(--line)}.cs .list button{width:100%;display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px;text-align:left;padding:12px 14px;border:0;border-bottom:1px solid var(--line);background:none;font-size:15.5px;line-height:1.42;min-height:50px}.cs .list button[aria-pressed=true]{background:var(--panel2)}
+.st{font:500 13px/1.6 var(--mono);width:66px;color:var(--ink2)}.st.open{color:var(--warm)}.st.strain{color:var(--brass)}
+</style>
+<section class="sec" id="tests"><div class="wrap stk" style="gap:30px">
+  <div class="stk"><p class="eye">Break it</p><h2>We test the tree with real kinds of drowning</h2><p class="lede" id="casecount"></p></div>
+  <div class="cs"><div class="list" id="cases" role="group" aria-label="Stress tests"></div><div class="stk" id="caseout" aria-live="polite"></div></div>
+  <div class="row"><button class="btn go" type="button" id="newcase">Bring a drowning that does not fit</button></div>
+</div></section>
+
+<style>
+.form{display:grid;gap:18px}.g2{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(250px,100%),1fr))}
+.types{display:grid;gap:8px;grid-template-columns:repeat(auto-fit,minmax(min(210px,100%),1fr))}.types label{display:grid;grid-template-columns:auto 1fr;gap:10px;align-items:start;padding:12px;border:1px solid var(--line2);cursor:pointer;font-size:15px;line-height:1.4}.types input{width:20px;height:20px;margin:1px 0 0;accent-color:var(--act)}.types label:has(:checked){background:var(--panel2);border-color:var(--ink)}
+.types b{display:block}fieldset{border:0;padding:0;margin:0;display:grid;gap:10px}legend{padding:0 0 8px;font-weight:700}
+.msg{border:1px solid var(--line);border-left:4px solid var(--c,var(--line2));background:var(--panel);padding:16px 18px;display:grid;gap:10px}.msg li{padding-left:16px;position:relative}.msg li::before{content:"";position:absolute;left:0;top:.65em;width:7px;height:2px;background:currentColor}
+.ways{display:grid;gap:34px 56px}@media(min-width:980px){.ways{grid-template-columns:minmax(0,7fr) minmax(0,5fr);align-items:start}}
+.more>summary{cursor:pointer;min-height:44px;display:flex;align-items:center;gap:10px;font-weight:600;color:var(--link);list-style:none}.more>summary::before{content:"+";font:700 24px/1 var(--head)}.more[open]>summary::before{content:"–"}.more>summary::-webkit-details-marker{display:none}
+.qi{border-top:1px solid var(--line);padding:14px 0;display:grid;gap:8px}.qi .row{gap:8px}.qi .btn{min-height:42px;padding:7px 12px;font-size:13px}
+pre{margin:0;overflow-x:auto;background:var(--panel);border:1px solid var(--line);padding:14px;font:500 13px/1.55 var(--mono);white-space:pre-wrap;overflow-wrap:anywhere;max-height:340px}
+</style>
+<section class="sec band" id="take-part"><div class="wrap stk" style="gap:36px">
+  <div class="stk"><p class="eye">Take part</p><h2>Ten minutes, one move, on the record</h2><p class="lede">Lifeguard, fisher, parent, researcher or AI model: the same form, the same checks, the same public trail. A named person rules on every move and gives the reason.</p></div>
+  <div class="ways">
+    <form class="form" id="form" novalidate>
+      <fieldset><legend>What are you bringing?</legend><div class="types" id="types"></div></fieldset>
+      <label class="f" for="m-target">Which entry is it about?<select id="m-target"></select></label>
+      <label class="f" for="m-claim"><span id="claim-label">What is wrong, in one or two plain sentences?</span><textarea id="m-claim" maxlength="600"></textarea></label>
+      <label class="f" for="m-url">Link to a source you opened, if you have one<input id="m-url" type="url" inputmode="url" placeholder="https://"></label>
+      <div class="g2"><label class="f" for="m-handle">Your handle, never your real name<input id="m-handle" maxlength="40" autocomplete="off" placeholder="harbor-rat"></label><label class="f" for="m-agent">Who is speaking?<input id="m-agent" maxlength="80" value="A person" list="agents"></label></div>
+      <datalist id="agents"><option value="A person"></option><option value="An AI model: name and version"></option></datalist>
+      <details class="more"><summary>Add your reasoning, a quote or a proposed change</summary><div class="form" style="padding-top:14px">
+      <label class="f" for="m-why">Why do you think so?<textarea id="m-why" maxlength="2000"></textarea></label>
+      <div class="g2"><label class="f" for="m-quote">Key words from the source, 25 at most<input id="m-quote" maxlength="300"></label><label class="f" for="m-where">Page, table or section<input id="m-where" maxlength="300"></label></div>
+      <div class="g2"><label class="f" for="m-field">Should the entry change?<select id="m-field"><option value="none">No, just note this</option><option value="level">Its evidence level</option><option value="lane">What to do about it</option><option value="reach">How many deaths it could touch</option><option value="wording">Its wording</option><option value="next">Its next step</option><option value="kill">Its kill test</option><option value="filing">Where it is filed</option></select></label><label class="f" for="m-to">To what?<input id="m-to" maxlength="400"></label></div>
+      <label class="f" for="m-settles">What would settle it?<input id="m-settles" maxlength="500"></label>
+      <div class="g2"><label class="f" for="m-role">What do you do?<input id="m-role" maxlength="80" placeholder="lifeguard, twelve summers"></label><label class="f" for="m-ties">Any stake in the answer?<input id="m-ties" maxlength="200" value="none"></label></div>
+      </div></details>
+      <div class="row"><button class="btn go" type="submit">Check my move</button><button class="btn" type="button" id="m-clear">Clear</button></div>
+      <div id="m-out" role="status"></div>
+      <p class="small mute">Checking happens in your browser. Nothing is sent until you press submit on GitHub or send the email yourself. Leave out names, contact details and exact positions.</p>
+      <details class="more"><summary>I have a file that my assistant wrote</summary><div class="form" style="padding-top:12px"><label class="f" for="m-paste">Paste the whole JSON object<textarea id="m-paste" spellcheck="false"></textarea></label><div class="row"><button class="btn" type="button" id="m-load">Check this file</button></div></div></details>
+    </form>
+    <div class="stk" style="gap:30px">
+      <div class="stk"><h3>Or lend your assistant</h3><p class="two2" id="qintro"></p><div class="chips" id="qkinds" role="group" aria-label="Kind of work"></div><div id="queue"></div></div>
+      <div class="stk"><h3>Rulings</h3><div id="rulings"></div></div>
+    </div>
+  </div>
+  <div class="stk"><h3>The rules of the kernel</h3><ol class="kf" id="rules" style="border:0"></ol></div>
+</div></section>
+
+<section class="sec" id="method"><div class="wrap stk" style="gap:30px">
+  <div class="stk"><p class="eye">Method and limits</p><h2>How far to trust this draft</h2><p class="lede" id="mtext"></p></div>
+  <div class="stk" id="changes-box"><h3 id="changes">What changed in this version</h3><ul class="stk" id="changelist" style="gap:12px;max-width:52em"></ul></div>
+  <div class="ways"><div class="stk"><h3>What each statement rests on</h3><div class="bars" id="basis"></div></div>
+  <div class="stk"><h3>The evidence scale</h3><ol class="stk" id="levels" style="gap:12px"></ol><p class="small two2" id="lrule"></p></div></div>
+  <div class="stk"><h3>Take the files</h3><p class="two2" style="max-width:46em">Plain JSON and CSV, free to reuse with credit. Fork it, run it, prove it wrong.</p><div class="row" id="files"></div><p class="small mute" id="fmsg" role="status"></p></div>
+  <details><summary style="cursor:pointer;min-height:44px;font-weight:600">All sources</summary><ol class="stk" id="sources" style="gap:10px;padding-top:14px"></ol></details>
+</div></section>
+</main>
+<footer class="sec" style="padding-block:34px"><div class="wrap stk small two2"><p><b>Not an emergency or dispatch service.</b> In an active water emergency, call the US Coast Guard on VHF channel 16, or 911. In crisis, call or text 988. Outside the United States, call your local emergency number.</p><p id="colo"></p></div></footer>
+
+<script type="application/json" id="kernel-data">"KERNEL_DATA"</script>
+<script>
+{
+/*KERNEL_LIB*/
+
+/* ---------- the page ---------- */
+const { kernel: K, moveSchema: MOVE } = JSON.parse(document.getElementById('kernel-data').textContent);
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const H = activeOf(K), GONE = K.hypotheses.filter((h) => !H.includes(h)), byId = Object.fromEntries(H.map((h) => [h.id, h])), T = tally(K), Q = buildQueue(K);
+const gate = (id) => K.gates.find((g) => g.id === id), laneOf = (id) => K.lanes.find((l) => l.id === id), bandOf = (b) => K.reach_bands.find((x) => x.band === b);
+const gName = (g) => g.n ? `${g.n} ${g.name}` : g.name;
+const MAIL = 'hello@thelifesavinglab.org', inClaude = !!window.claude;
+const store = (k, v) => { try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch { return null; } };
+const today = () => { const d = new Date(); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`; };
+const usd = (n) => '$' + Math.round(n).toLocaleString('en-US');
+const still = matchMedia('(prefers-reduced-motion:reduce)').matches;
+const words = (n) => { const a = ['none', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve', 'thirteen', 'fourteen', 'fifteen', 'sixteen', 'seventeen', 'eighteen', 'nineteen'], t = ['', '', 'twenty', 'thirty', 'forty', 'fifty', 'sixty', 'seventy', 'eighty', 'ninety']; return n < 20 ? a[n] : n < 100 ? t[Math.floor(n / 10)] + (n % 10 ? '-' + a[n % 10] : '') : String(n); };
+const cap = (s) => s[0].toUpperCase() + s.slice(1);
+const list = (a, f) => a.map(f).join('');
+const meter = (l) => `<span class="meter" role="img" aria-label="Evidence level ${l} of 4, ${K.levels[l].name}">${[1, 2, 3, 4].map((i) => `<i${i <= l ? ' class="f"' : ''}></i>`).join('')}</span>`;
+const laneTag = (id) => `<span class="ln"><span class="sw ${id === 'invent' ? 'invent' : ''} lane-${id}"></span>${esc(laneOf(id).name)}</span>`;
+const topN = H.filter((h) => h.evidence.level >= 3), childN = topN.filter((h) => !h.ages.includes('30+'));
+const hLink = (id) => `<a href="#h-${esc(id)}">${esc(byId[id].title)}</a>`;
+async function saveFile(name, text, type, out) {
+  out.textContent = '';
+  if (inClaude) { try { const d = await window.claude.use('downloads'); if (!d) throw 0; await d.save({ filename: name, data: new Blob([text], { type }) }); out.textContent = `Saved ${name}.`; } catch { out.textContent = 'Saving is not available in this view. Use a Copy button.'; } return; }
+  const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([text], { type })); a.download = name; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 4000);
+}
+/* The kits are plain Markdown: headings, lists, bold, code. */
+function md(t) {
+  const inl = (s) => esc(s).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/`(.+?)`/g, '<code>$1</code>'); let html = '', list = '';
+  const end = () => { if (list) html += `</${list}>`; list = ''; };
+  for (const l of t.split('\n')) { const m = l.match(/^(#+|-|\d+\.) (.*)$/); if (!m) { end(); if (l.trim()) html += `<p>${inl(l)}</p>`; continue; } if (m[1][0] === '#') { end(); if (m[1].length > 1) html += `<h4>${inl(m[2])}</h4>`; continue; } const tag = m[1] === '-' ? 'ul' : 'ol'; if (list !== tag) { end(); html += `<${tag}>`; list = tag; } html += `<li>${inl(m[2])}</li>`; }
+  end(); return html;
+}
+async function copyText(text, out) { try { await navigator.clipboard.writeText(text); out.textContent = 'Copied.'; } catch { out.textContent = 'Your browser blocked copying. Select the text and copy it by hand.'; } }
+
+/* Where a statement comes from, in words. */
+function cite(c) {
+  const parts = [];
+  (c.src || []).forEach((s) => { const x = K.sources[s]; parts.push(`<b>${x.how === 'read' ? 'Page read' : 'Search extract'}</b> <a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.by)}${x.year ? ', ' + x.year : ''}${c.at ? ', ' + esc(c.at) : ''}</a>`); });
+  (c.ledger || []).forEach((r) => { const x = K.ledger_rows[r]; parts.push(`<b>Lab ledger, grade ${esc(x.grade)}</b> ${x.url ? `<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(r)}</a>` : esc(r)}`); });
+  if (c.basis === 'reasoned') parts.push('<b>Reasoned</b>, not evidence');
+  if (c.basis === 'lead') parts.push('<b>Lead</b>, not checked yet');
+  if (c.basis === 'gap') parts.push('<b>Not found</b> in this build');
+  if (c.basis === 'proposed') parts.push('<b>Proposed here</b>, novelty not checked');
+  return `<span class="bs${c.basis === 'lead' ? ' lead' : ''}">${parts.join(' · ')}</span>`;
+}
+const cites = (o) => (o.src?.length || o.ledger?.length) ? `<p class="src">${cite({ ...o, basis: 'x' }).replace(/^<span class="bs">|<\/span>$/g, '')}</p>` : '';
+
+/* ---------- display mode ---------- */
+const root = document.documentElement;
+function mode(m, save) { root.dataset.theme = m; $('mode-night').setAttribute('aria-pressed', m === 'dark'); $('mode-chart').setAttribute('aria-pressed', m === 'light'); if (save) store('kernel-mode', m); }
+mode(store('kernel-mode') || root.dataset.theme || 'dark');
+$('mode-night').onclick = () => mode('dark', 1); $('mode-chart').onclick = () => mode('light', 1);
+
+/* ---------- headline ---------- */
+$('ver').textContent = `Kernel v${K.version} draft`;
+$('headline').textContent = K.summary.headline.replace('{n}', cap(words(T.hypotheses))).replace('{compared}', cap(words((T.level[3] || 0) + (T.level[4] || 0)))).replace('{settled}', cap(words(T.level[4] || 0)));
+$('dek').textContent = K.summary.dek;
+
+/* ---------- compass ---------- */
+const NS = 'http://www.w3.org/2000/svg', svg = $('compass'), C = 360, R0 = 122, R1 = 344, STEP = (R1 - R0) / 4;
+const el = (n, a, p = svg) => { const e = document.createElementNS(NS, n); for (const k in a) e.setAttribute(k, a[k]); p.append(e); return e; };
+const petals = H.map((h, i) => ({ h, i, g: gateOf(h, K) })), WIDTH = { 1: 1, 2: 1.9, 3: 3.4, 4: 5.2 };
+let focus = null, wide = false, sel = Math.max(0, H.findIndex((h) => h.id === 'creches')), shape = [];
+const pt = (r, a) => { const t = (a - 90) * Math.PI / 180; return `${(C + r * Math.cos(t)).toFixed(2)} ${(C + r * Math.sin(t)).toFixed(2)}`; };
+const wedge = (r0, r1, a0, a1) => a1 - a0 < .02 ? '' : `M${pt(r0, a0)}A${r0} ${r0} 0 ${a1 - a0 > 180 ? 1 : 0} 1 ${pt(r0, a1)}L${pt(r1, a1)}A${r1} ${r1} 0 ${a1 - a0 > 180 ? 1 : 0} 0 ${pt(r1, a0)}Z`;
+function angles() {
+  const w = petals.map((p) => focus && p.g !== focus ? 0 : wide ? (WIDTH[p.h.reach.band] || .62) : 1), top = 13, gap = focus ? 0 : 4.5;
+  const free = 360 - top - gap * (focus ? 0 : K.gates.length - 1), unit = free / w.reduce((a, b) => a + b, 0);
+  let a = top / 2, last = petals[0].g; const out = [];
+  petals.forEach((p, i) => { if (p.g !== last) { if (!focus) a += gap; last = p.g; } out.push([a, a + w[i] * unit]); a += w[i] * unit; });
+  return out;
+}
+const layerT = el('g', {}), layerP = el('g', {}), layerR = el('g', {}), layerS = el('g', {});
+petals.forEach((p) => { p.t = el('path', { class: 'trk' }, layerT); p.f = el('path', { class: p.h.lane }, layerP); });
+[1, 2, 3, 4].forEach((l) => { el('circle', { cx: C, cy: C, r: R0 + l * STEP, class: 'rg' + (l === 4 ? ' out' : '') }, layerR); el('text', { x: C, y: C - (R0 + l * STEP) + (l === 4 ? 31 : 10), class: 'ax' }, layerR).textContent = l; });
+const outline = el('path', { class: 'sel' }, layerS), needle = el('line', { class: 'needle' }, layerS);
+el('circle', { cx: C, cy: C, r: R0 - 4, class: 'hub' });
+const digits = K.gates.map((g) => { const t = el('text', { class: 'gd' }); t.textContent = g.n || 'S'; return t; });
+const big = el('text', { x: C, y: C + 16, class: 'big' }), sub = el('text', { x: C, y: C + 50, class: 'sub' });
+function paint(A, grow = 1) {
+  shape = A;
+  petals.forEach((p, i) => {
+    const [a0, a1] = A[i], w = a1 - a0, pad = Math.min(.55, w * .14), l = p.h.evidence.level, len = (l ? l * STEP - 3 : 9) * grow;
+    p.t.setAttribute('d', wedge(R0, R1, a0 + pad, a1 - pad)); p.f.setAttribute('d', wedge(R0, R0 + Math.max(2, len), a0 + pad, a1 - pad));
+    p.t.classList.toggle('dim', wide && p.h.reach.band == null);
+  });
+  K.gates.forEach((g, i) => { const m = petals.filter((p) => p.g === g.id && A[p.i][1] - A[p.i][0] > .05), t = digits[i]; if (!m.length) { t.style.display = 'none'; return; } t.style.display = ''; const a = (A[m[0].i][0] + A[m[m.length - 1].i][1]) / 2, [x, y] = pt(R0 - 27, a).split(' '); t.setAttribute('x', x); t.setAttribute('y', +y + 12); });
+  const [a0, a1] = A[sel], on = a1 - a0 > .05; outline.setAttribute('d', on ? wedge(R0, R1, a0, a1) : '');
+  const m = (a0 + a1) / 2, [x1, y1] = pt(R0 - 4, m).split(' '), [x2, y2] = pt(R0 - 48, m).split(' '); for (const [k, v] of [['x1', x1], ['y1', y1], ['x2', x2], ['y2', y2]]) needle.setAttribute(k, v); needle.style.display = 'none';
+}
+let anim = 0;
+function move(grow) {
+  const from = shape.length ? shape : angles(), to = angles(), t0 = performance.now(), dur = still ? 0 : grow ? 1000 : 520; cancelAnimationFrame(anim);
+  const step = (t) => { const x = dur ? Math.min(1, (t - t0) / dur) : 1, e = 1 - (1 - x) ** 3; paint(to.map(([b0, b1], i) => [from[i][0] + (b0 - from[i][0]) * e, from[i][1] + (b1 - from[i][1]) * e]), grow ? e : 1); if (x < 1) anim = requestAnimationFrame(step); };
+  if (!dur) paint(to); else anim = requestAnimationFrame(step);
+}
+function hub() { const n = focus ? T.gate[focus] : T.hypotheses; big.textContent = n; sub.textContent = focus ? gate(focus).name.toLowerCase() : 'ways'; }
+function choose(i, quiet) {
+  sel = i; const h = H[i], p = petals[i], g = gate(p.g); if (focus && p.g !== focus) { focus = p.g; chips(); hub(); move(); } else paint(shape.length ? shape : angles());
+  $('pick').innerHTML = `<div class="hd"><p class="eye">${esc(gName(g))} · ${esc(K.branches.find((b) => b.id === h.branch).name)}</p><div class="row"><button class="btn" type="button" data-st="-1" aria-label="Previous hypothesis">←</button><button class="btn" type="button" data-st="1" aria-label="Next hypothesis">→</button></div></div><h2>${esc(h.title)}</h2><p>${esc(h.hypothesis)}</p>
+  <div class="facts3"><span>${meter(h.evidence.level)}${esc(K.levels[h.evidence.level].name)}</span>${laneTag(h.lane).replace('class="ln"', '')}<span>${h.reach.band ? 'Reach: ' + esc(bandOf(h.reach.band).name.toLowerCase()) : p.g === 's' ? 'Works through the gates' : 'Reach: nobody has sized it'}</span></div>
+  <p class="two2"><b style="color:var(--ink)">Would prove it wrong:</b> ${esc(h.kill)}</p>
+  <div class="row"><a class="btn go" href="#h-${esc(h.id)}">Open the full case</a><button class="btn" type="button" data-ch="${esc(h.id)}">Challenge it</button></div>`;
+  if (quiet) return;
+}
+const stepBy = (d) => { let i = sel; do i = (i + d + H.length) % H.length; while (focus && petals[i].g !== focus); choose(i); };
+function chips() { $('gatechips').innerHTML = `<button class="btn" type="button" data-g="" aria-pressed="${!focus}">All ${T.hypotheses}</button>` + list(K.gates, (g) => `<button class="btn" type="button" data-g="${g.id}" aria-pressed="${focus === g.id}">${esc(gName(g))} · ${T.gate[g.id]}</button>`); }
+$('gatechips').onclick = (e) => { const b = e.target.closest('[data-g]'); if (!b) return; focus = b.dataset.g || null; chips(); hub(); if (focus && petals[sel].g !== focus) sel = petals.findIndex((p) => p.g === focus); move(); choose(sel); };
+$('legend').innerHTML = list(K.lanes, (l) => `<span><span class="sw ${l.id === 'invent' ? 'invent' : ''} lane-${l.id}"></span>${esc(l.name)} · ${T.lane[l.id] || 0}</span>`);
+svg.addEventListener('click', (e) => {
+  const b = svg.getBoundingClientRect(), x = (e.clientX - b.left) / b.width * 720 - C, y = (e.clientY - b.top) / b.height * 720 - C, r = Math.hypot(x, y);
+  if (r < R0 - 6) { if (focus) { focus = null; chips(); hub(); move(); } return; } if (r > R1 + 18) return;
+  const a = (Math.atan2(y, x) * 180 / Math.PI + 450) % 360; let best = -1, d = 9; shape.forEach(([a0, a1], i) => { if (a1 - a0 < .05) return; const q = a >= a0 && a <= a1 ? 0 : Math.min(Math.abs(a - a0), Math.abs(a - a1)); if (q < d) { d = q; best = i; } }); if (best >= 0) choose(best);
+});
+svg.addEventListener('keydown', (e) => { if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') { e.preventDefault(); stepBy(e.key === 'ArrowRight' ? 1 : -1); } else if (e.key === 'Enter') location.hash = 'h-' + H[sel].id; });
+const setWide = (v) => { wide = v; $('w-eq').setAttribute('aria-pressed', !v); $('w-re').setAttribute('aria-pressed', v); $('w-note').hidden = !v; move(); };
+$('w-eq').onclick = () => setWide(false); $('w-re').onclick = () => setWide(true);
+chips(); hub(); choose(sel, 1); move(1);
+
+/* ---------- starting points ---------- */
+$('roles').innerHTML = list(K.roles, (r) => `<button class="btn" type="button" data-r="${r.id}" aria-pressed="false">${esc(r.name)}</button>`);
+function role(id) {
+  const r = K.roles.find((x) => x.id === id); $('roles').querySelectorAll('button').forEach((b) => b.setAttribute('aria-pressed', b.dataset.r === id));
+  $('roleout').innerHTML = `<h3>Start with this</h3><p style="font-size:19px;line-height:1.5">${esc(r.first)}</p><h3 style="margin-top:12px">Then look at these three</h3><ol class="r3">${list(r.ids, (i) => `<li>${meter(byId[i].evidence.level)}<b>${hLink(i)}</b><p class="small two2">${esc(byId[i].hypothesis)}</p></li>`)}</ol><p class="small mute">Suggestions from a draft. They do not replace local advice, a doctor or a certified instructor.</p>`;
+}
+$('roles').onclick = (e) => { const b = e.target.closest('[data-r]'); if (b) role(b.dataset.r); }; role('harbor');
+
+/* ---------- summary ---------- */
+const S = K.summary;
+$('bottom').textContent = S.bottom_line;
+$('kf').innerHTML = `<div><b>57%</b><p>of people who drown are 15 or older. ${cap(words(childN.length))} of the ${words(topN.length)} best-tested measures are only for children.</p></div><div><b>−35%</b><p>is the world’s goal by 2035. The last fall that size, 38%, took 21 years.</p></div><div><b>${T.level[4] || 0} of ${T.hypotheses}</b><p>hypotheses have been settled by fair comparisons in more than one place, in what we read.</p></div>`;
+$('situation').innerHTML = list(S.situation, (x) => `<li><p>${esc(x.t)}</p>${cites(x)}</li>`);
+const pctBar = (label, v, c, txt) => `<div><div class="lab"><span>${esc(label)}</span><b class="num">${esc(txt || v + '%')}</b></div><div class="bar" style="--c:var(--${c})"><i style="width:${v}%"></i></div></div>`;
+const lx = (s) => (Math.log10(s) - 1) / (Math.log10(7200) - 1) * 100;
+const VIS = {
+  goal: () => `<div class="gt"><p class="small two2">Slide to set how far deaths fall in each age group.</p>${K.goal.ages.map((a) => `<label for="g-${a.id}"><span><span>${esc(a.name)} <span class="mute">${a.share}% of deaths</span></span><b class="num" id="gv-${a.id}"></b></span><input type="range" min="0" max="100" step="1" value="${a.start}" id="g-${a.id}" data-goal="${a.id}"></label>`).join('')}<div class="tot" aria-hidden="true"><i id="gbar"></i><b style="left:${K.goal.target}%"></b></div><p id="gout" role="status"></p><div class="row"><button class="btn" type="button" data-set="60,60,0,0">Children only</button><button class="btn" type="button" data-set="60,60,60,0">Everyone under 30</button><button class="btn" type="button" data-set="60,60,17,17">Children and adults</button></div><p class="src">Arithmetic on WHO’s age shares, not a forecast. It ignores population growth, which makes the goal harder.</p></div>`,
+  crew: () => `<div class="stk" style="gap:12px"><p class="small two2">114 fishers died. How many had taken the course?</p><div class="dots" aria-hidden="true">${'<i></i>'.repeat(114)}</div><p style="font:700 34px/1 var(--head)">None</p><p class="small two2" style="margin-top:8px">64 boats lost someone. How many had a trained person aboard?</p><div class="dots bt" aria-hidden="true">${'<i></i>'.repeat(64)}</div><p style="font:700 34px/1 var(--head)">None</p><p class="src">Alaska, 1991 to 1994. In the same years 1,518 people took the course.</p></div>`,
+  said: () => `<div class="bars"><div class="small two2">Fishing communities, Lake Albert</div>${pctBar('Said they wear a jacket', 31.9, 'sustain')}${pctBar('Were seen in one', 0.7, 'rethink')}<div class="small two2" style="margin-top:10px">The trial: boaters who said they wear one</div>${pctBar('Trained by other boaters, before', 30.8, 'sustain')}${pctBar('After six months', 65.1, 'scale')}${pctBar('Not trained, before', 29.9, 'sustain')}${pctBar('After six months', 43.2, 'sustain')}<p class="src">The two studies asked different people at different times.</p></div>`,
+  clock: () => `<figure class="clock"><div><div class="small two2">Head up, in cold water</div><div class="t" style="height:26px"><i style="left:0;width:${lx(60)}%;background:var(--rethink)"></i><i style="left:${lx(60) + .5}%;width:${lx(600) - lx(60) - .5}%;background:var(--sustain)"></i><i style="left:${lx(600) + .5}%;width:${lx(3600) - lx(600) - .5}%;background:var(--scale)"></i></div><div class="small">About 1 minute of gasping, 10 of useful movement, an hour of consciousness</div></div>
+  <div><div class="small two2">Head under</div><div class="t" style="height:26px"><i style="left:0;width:${lx(600)}%;background:linear-gradient(90deg,var(--ink) 0 45%,transparent)"></i></div><div class="small">Minutes. The exact curve is not filed here yet, so we draw it fading.</div></div>
+  ${[[30, '0:30', 'a drone drops a float 100 m out'], [47, '0:47', 'a drone finds a manikin on the bottom'], [65, '1:05', 'a rescue swimmer covers 100 m'], [274, '4:34', '14 lifeguards in a search party find that manikin']].map(([s, t, n]) => `<div><div class="small"><b class="num">${t}</b> ${n}</div><div class="t"><span class="dot" style="left:${lx(s)}%"></span></div></div>`).join('')}
+  <div class="axis" aria-hidden="true"><span style="left:0">10 s</span><span style="left:${lx(60)}%">1 min</span><span style="left:${lx(600)}%">10 min</span><span style="left:${lx(3600)}%">1 h</span></div><figcaption class="src">Each step right is ten times longer. Rescue times come from simulations in Sweden, in good conditions. The cold-water rule is a teaching rule, grade C in the Lab’s ledger. A boat from shore is not drawn. We have no recorded time for one yet.</figcaption></figure>`,
+  rules: () => `<figure class="bars"><div class="small two2">Adults wearing a life jacket, where a rule came in</div>${pctBar('Before', 13.7, 'scale')}${pctBar('First year', 75.6, 'scale')}${pctBar('Third year', 68.1, 'scale')}<div class="small two2" style="margin-top:10px">Wear in California, where a campaign ran</div>${pctBar('Before', 8.5, 'sustain')}${pctBar('First year', 12.1, 'sustain')}${pctBar('Later years', 9.5, 'sustain', '9–10%')}<figcaption class="src">Different places, years and boaters. A contrast, not an experiment.</figcaption></figure>`,
+  popular: () => `<div class="stk">${list(H.filter((h) => h.lane === 'rethink'), (h) => `<div class="box"><b>${hLink(h.id)}</b><p class="small two2">${esc(h.against[0].t)}</p></div>`)}</div>`,
+  indoors: () => `<div class="bars"><div class="small two2">Deaths of people 65 and older in Japan, 2023</div>${`<div><div class="lab"><span>Drowned in a bathtub</span><b class="num">6,073</b></div><div class="bar" style="--c:var(--rethink)"><i style="width:100%"></i></div></div><div><div class="lab"><span>Died in traffic</span><b class="num">2,116</b></div><div class="bar" style="--c:var(--sustain)"><i style="width:34.8%"></i></div></div>`}</div>`,
+  fall: () => `<div class="stk" style="gap:12px"><div class="small two2">Fall in the drowning death rate, by region and by model</div><div class="row small" style="gap:6px 18px"><span><span class="sw" style="background:var(--scale)"></span> WHO, 2000 to 2021</span><span><span class="sw" style="background:var(--sustain)"></span> Global Burden of Disease, 1990 to 2019</span></div>${[['Europe', 68, 55.5], ['South-East Asia', 48, 61.3], ['Americas', 38, 52], ['Western Pacific', 38, 65], ['Eastern Mediterranean', 21, 57.8], ['Africa', 3, 49.6]].map(([n, a, b]) => `<div class="duo"><div class="lab" style="display:flex;justify-content:space-between"><span class="small">${n}</span><b class="num small">${a}% · ${b}%</b></div><div class="bar" style="--c:var(--scale)"><i style="width:${a}%"></i></div><div class="bar" style="--c:var(--sustain)"><i style="width:${b}%"></i></div></div>`).join('')}<p class="src">The years differ too, so the bars are not meant to match. Both are modeled. The gap in Africa is by far the largest.</p></div>`,
+};
+$('findings').innerHTML = list(S.findings, (f) => `<article><div class="stk" style="gap:12px"><h4 style="font:600 clamp(23px,2.3vw,28px)/1.16 var(--head)">${esc(f.h)}</h4><p class="two2">${esc(f.t)}</p>${cites(f)}</div><div>${VIS[f.id]()}</div></article>`);
+const goalNow = () => { const f = {}; document.querySelectorAll('[data-goal]').forEach((e) => { f[e.dataset.goal] = +e.value; $('gv-' + e.dataset.goal).textContent = +e.value ? `−${e.value}%` : '0%'; }); const t = goalFall(K.goal.ages, f), r = Math.round(t), hit = r >= K.goal.target; $('gbar').style.width = Math.min(100, t) + '%'; $('gout').innerHTML = `The world total falls <b>${r}%</b>. ${hit ? 'That reaches the goal of 35%.' : `That is ${K.goal.target - r} points short of the goal.`}`; };
+$('findings').addEventListener('input', (e) => { if (e.target.dataset.goal) goalNow(); });
+$('findings').addEventListener('click', (e) => { const b = e.target.closest('[data-set]'); if (!b) return; b.dataset.set.split(',').forEach((v, i) => { $('g-' + K.goal.ages[i].id).value = v; }); goalNow(); }); goalNow();
+const rec = (r) => `<li><b>${esc(r.h)}</b><p class="two2">${esc(r.t)}</p><p class="links">${list(r.ids, (i) => hLink(i))}</p></li>`;
+$('rec-world').innerHTML = list(S.world, rec); $('rec-lab').innerHTML = list(S.lab, rec);
+const FIRST = ['this-kernel', 'crew-training', 'fisher-jackets'].map((i) => byId[i]);
+const soon = H.filter((h) => h.lab === 'lead' && ['now', '30d', '90d', 'june'].includes(h.next.window)), sum = (a, k) => a.reduce((t, h) => t + (h.next.cost[k] || 0), 0);
+$('labcost').textContent = `All ${words(soon.length)} Lab-led moves through June add up to ${usd(sum(soon, 'low'))} to ${usd(sum(soon, 'high'))} in planning guesses. That sits inside the $25,000 ceiling in the Lab’s proposed manifesto. It is also a lot for a small lab. If you do only ${words(FIRST.length)}, have this draft attacked, bring a survival course to local crews, and count jackets from the pier: ${usd(sum(FIRST, 'low'))} to ${usd(sum(FIRST, 'high'))}.`;
+$('stop').innerHTML = list(S.stop, (t) => `<li>${esc(t)}</li>`); $('cmom').innerHTML = list(S.change_our_mind, (t) => `<li>${esc(t)}</li>`);
+
+/* ---------- gates ---------- */
+$('chain').textContent = K.chain;
+$('gatelist').innerHTML = list(K.gates, (g) => `<div class="gate"><div class="n" aria-hidden="true">${g.n || 'S'}</div><div class="stk" style="gap:8px"><h3>${esc(g.name)}</h3><p>${esc(g.question)}</p><p class="small mute">${esc(g.split)}</p></div><ul>${list(K.branches.filter((b) => b.gate === g.id), (b) => `<li><b>${esc(b.name)}.</b> ${esc(b.says)} · ${H.filter((h) => h.branch === b.id).length}</li>`)}</ul></div>`);
+$('strains').innerHTML = list(K.strains, ([a, b]) => `<li><b>${esc(a)}.</b> <span class="two2">${esc(b)}</span></li>`);
+
+/* ---------- tree ---------- */
+const opts = (id, first, arr) => { $(id).innerHTML = `<option value="">${first}</option>` + arr.map(([v, t]) => `<option value="${esc(v)}">${esc(t)}</option>`).join(''); };
+opts('f-gate', 'All gates', K.gates.map((g) => [g.id, gName(g)])); opts('f-lane', 'Anything', K.lanes.map((l) => [l.id, l.name])); opts('f-level', 'Any level', K.levels.map((l) => [l.level, `${l.level} ${l.name}`]));
+opts('f-age', 'All ages', [['0-4', 'Under 5'], ['5-14', '5 to 14'], ['15-29', '15 to 29'], ['30+', '30 and older']]); opts('f-lab', 'Any', [['lead', 'Lab could lead'], ['support', 'Lab could help'], ['watch', 'Others lead']]);
+const LABROLE = { lead: 'The Lab could lead this', support: 'The Lab could help', watch: 'Others lead, the Lab watches' }, AGE = { '0-4': 'under 5', '5-14': '5 to 14', '15-29': '15 to 29', '30+': '30 and older' };
+const claimLi = (c) => `<li>${esc(c.t)}${cite(c)}</li>`;
+const ASK = [['Claude', 'https://claude.ai/new?q='], ['ChatGPT', 'https://chatgpt.com/?q='], ['Grok', 'https://grok.com/?q='], ['Perplexity', 'https://www.perplexity.ai/search?q=']];
+const askRow = (kind, id) => `<div class="row"><button class="btn" type="button" data-cp="${kind}:${esc(id)}">Copy the prompt</button>${ASK.map(([n, u]) => `<a class="btn" data-ask="${n}" href="${esc(u + encodeURIComponent(promptFor(kind, id)))}" target="_blank" rel="noopener">${n}</a>`).join('')}</div>`;
+const promptFor = (kind, id) => kind === 'h' ? attackPrompt(byId[id], K) : kind === 'g' ? gapPrompt(...id.split('|'), K) : queuePrompt(Q.find((x) => x.id === id), K);
+function body(h) {
+  const g = gateOf(h, K), c = h.next.cost, cost = c.high == null ? 'not priced' : c.high === 0 ? 'no cash' : `${usd(c.low)} to ${usd(c.high)}, a planning guess`;
+  const ruled = K.rulings.filter((r) => r.target === h.id);
+  return `<div class="hb"><p class="q">${esc(h.hypothesis)}</p>
+  <dl class="dl"><dt>Evidence</dt><dd>${h.evidence.level} of 4, ${esc(K.levels[h.evidence.level].name.toLowerCase())}. ${esc(h.evidence.note)}</dd><dt>Reach</dt><dd>${h.reach.band ? esc(bandOf(h.reach.band).name) + '. ' : g === 's' ? '' : 'Unknown. '}${esc(h.reach.basis)}</dd><dt>What to do</dt><dd>${esc(laneOf(h.lane).name)}. ${esc(laneOf(h.lane).means)}</dd><dt>Ages</dt><dd>${h.ages.length === 4 ? 'all' : h.ages.map((a) => AGE[a]).join(', ')}</dd>${h.protect.length ? `<dt>WHO strategy</dt><dd>${h.protect.map((p) => esc(K.protect.find((x) => x.id === p).name)).join(', ')}</dd>` : ''}<dt>Who acts</dt><dd>${LABROLE[h.lab]}</dd></dl>
+  <div><h4>Why it should work</h4><p>${esc(h.why)}</p></div>
+  <div class="pair"><div><h4>The case for</h4><ul class="cl yes">${list(h.for, claimLi)}</ul></div><div><h4>The case against</h4><ul class="cl no">${list(h.against, claimLi)}</ul></div></div>
+  <div class="pair"><div><h4>Who does it best</h4><ul class="cl">${list(h.practice, claimLi)}</ul></div><div><h4>What is new</h4><ul class="cl">${list(h.watch, (w) => `<li><b>${esc(w.name)}</b> <span class="stage">${esc(w.stage)}</span><br>${esc(w.what)}${cite(w)}</li>`)}</ul></div></div>
+  <div class="pair"><div class="box"><h4>What would prove us wrong</h4><p>${esc(h.kill)}</p></div><div class="box"><h4>Next step</h4><p>${esc(h.next.move)}</p><dl class="dl"><dt>Who</dt><dd>${esc(h.next.who)}</dd><dt>When</dt><dd>${esc(h.next.when)}</dd><dt>Cost</dt><dd>${cost}</dd><dt>Stop if</dt><dd>${esc(h.next.stop)}</dd></dl></div></div>
+  <div class="stk" style="gap:10px"><div class="row"><button class="btn go" type="button" data-ch="${esc(h.id)}">Challenge this</button><button class="btn" type="button" data-ev="${esc(h.id)}">Add evidence</button></div><p class="small two2">Or have an assistant attack it:</p>${askRow('h', h.id)}<p class="small mute" data-msg role="status"></p></div>
+  <p class="small mute">${h.review.state === 'reviewed' ? `Reviewed by ${esc(h.review.by)}, ${esc(h.review.on)}. ` : ''}${ruled.length ? `${ruled.length} ruling${ruled.length > 1 ? 's' : ''} on record.` : h.review.state === 'reviewed' ? '' : 'Draft. No person has reviewed this entry yet.'}</p></div>`;
+}
+const row = (h) => `<details class="hy" id="h-${esc(h.id)}"><summary>${meter(h.evidence.level)}<span class="ti">${esc(h.title)}</span>${laneTag(h.lane)}</summary></details>`;
+$('tree-list').innerHTML = list(K.gates, (g) => `<div data-gate="${g.id}"><div class="gh"><h3>${esc(gName(g))}</h3><p class="two2">${esc(g.short)}</p></div>${list(K.branches.filter((b) => b.gate === g.id), (b) => `<div data-branch="${b.id}"><p class="bh">${esc(b.name)}. ${esc(b.says)}</p>${list(H.filter((h) => h.branch === b.id), row)}</div>`)}</div>`);
+$('tree-list').addEventListener('toggle', (e) => { const d = e.target; if (d.open && !d.querySelector('.hb')) d.insertAdjacentHTML('beforeend', body(byId[d.id.slice(2)])); }, true);
+const hay = Object.fromEntries(H.map((h) => [h.id, [h.title, h.hypothesis, h.why, ...claimsOf(h).map((c) => c.t), ...h.watch.map((w) => w.name + ' ' + w.what), h.next.move].join(' ').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '')]));
+function filter() {
+  const q = $('q').value.trim().toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').split(/\s+/).filter(Boolean), v = (i) => $(i).value; let n = 0;
+  H.forEach((h) => { const ok = q.every((w) => hay[h.id].includes(w)) && (!v('f-gate') || gateOf(h, K) === v('f-gate')) && (!v('f-lane') || h.lane === v('f-lane')) && (v('f-level') === '' || h.evidence.level === +v('f-level')) && (!v('f-age') || h.ages.includes(v('f-age'))) && (!v('f-lab') || h.lab === v('f-lab')); $('h-' + h.id).hidden = !ok; if (ok) n++; });
+  document.querySelectorAll('[data-branch]').forEach((b) => { b.hidden = !b.querySelector('.hy:not([hidden])'); }); document.querySelectorAll('[data-gate]').forEach((b) => { b.hidden = !b.querySelector('.hy:not([hidden])'); });
+  $('count').textContent = n === H.length ? `${n} hypotheses` : n ? `${n} of ${H.length} hypotheses` : 'Nothing matches. That may be a gap worth filling.';
+}
+['q', 'f-gate', 'f-lane', 'f-level', 'f-age', 'f-lab'].forEach((i) => $(i).addEventListener('input', filter)); filter();
+addEventListener('claude:export', (e) => e.detail.setRows('#tree-list', H.map((h) => ({ Gate: gName(gate(gateOf(h, K))), Title: h.title, Hypothesis: h.hypothesis, Evidence: `${h.evidence.level} ${K.levels[h.evidence.level].name}`, 'What to do': laneOf(h.lane).name, For: h.for.map((c) => c.t).join(' '), Against: h.against.map((c) => c.t).join(' '), 'Would prove it wrong': h.kill, 'Next step': h.next.move }))));
+
+/* ---------- evidence ---------- */
+const RANK = ['trial', 'compare', 'review', 'program', 'count', 'tool', 'guide'], AT = atlasOf(K).sort((a, b) => RANK.indexOf(a.design) - RANK.indexOf(b.design)), KD = Object.fromEntries(K.designs.map((x) => [x.id, x])), brOf = Object.fromEntries(H.map((h) => [h.id, h.branch])), brs = (a) => [...new Set(a.ids.map((i) => brOf[i]).filter(Boolean))];
+const trials = AT.filter((a) => a.design === 'trial').length; let cell = null, shown = 10;
+const deadly = AT.filter((a) => a.design === 'trial' && a.drownings).length;
+$('ev-h').textContent = `${AT.length} pieces of evidence. ${cap(words(trials))} are trials, and ${words(deadly)} of them counted drownings.`;
+const cellN = {}; AT.forEach((a) => brs(a).forEach((b) => { const k = b + '|' + a.design; cellN[k] = (cellN[k] || 0) + 1; }));
+$('em').innerHTML = '<span></span>' + list(K.designs, (x) => `<span class="vh">${esc(x.name)}</span>`) + list(K.gates, (g) => `<div class="gl">${esc(gName(g))}</div>${list(K.branches.filter((b) => b.gate === g.id), (b) => `<span class="bl">${esc(b.name)}</span>${list(K.designs, (x) => { const n = cellN[b.id + '|' + x.id] || 0, s = Math.min(34, 17 + Math.sqrt(n) * 4.6); return n ? `<button type="button" class="ce${x.id === 'trial' ? ' tr' : ''}" data-cell="${b.id}|${x.id}" aria-pressed="false" aria-label="${esc(b.name)}, ${esc(x.name)}: ${n}"><i style="width:${s}px;height:${s}px">${n}</i></button>` : `<button type="button" class="ce no" data-gap="${b.id}|${x.id}" aria-pressed="false" aria-label="${esc(b.name)}, ${esc(x.name)}: nothing found yet"></button>`; })}`)}`);
+const gaps = $('em').querySelectorAll('[data-gap]').length;
+$('ev-gap').textContent = `${cap(words(gaps))} squares are hatched. We found nothing there. Tap one to send somebody looking.`;
+opts('a-kind', 'Every kind', K.designs.map((x) => [x.id, x.name]));
+const link = (a) => { const s = K.sources[a.src] || K.ledger_rows[a.ledger] || {}; return { url: s.url, how: a.ledger ? `Lab ledger, grade ${s.grade}` : s.how === 'read' ? 'Page read' : 'Search extract', by: a.src === 'wcdp-2025' ? 'World Conference 2025' : s.by || '' }; };
+function atlas() {
+  const q = $('a-q').value.trim().toLowerCase().split(/\s+/).filter(Boolean), kind = $('a-kind').value, hayOf = (a) => [a.title, a.place, a.what, a.size, KD[a.design].name, ...a.ids.map((i) => byId[i]?.title)].join(' ').toLowerCase();
+  const m = AT.filter((a) => (!kind || a.design === kind) && (!cell || (a.design === cell[1] && brs(a).includes(cell[0]))) && q.every((w) => hayOf(a).includes(w)));
+  $('a-count').textContent = cell ? `${K.branches.find((b) => b.id === cell[0]).name}, ${KD[cell[1]].name.toLowerCase()}: ${m.length}` : m.length ? `${m.length} of ${AT.length}` : 'Nothing matches. If you know of something, bring it.';
+  $('atlas').innerHTML = list(m.slice(0, shown), (a) => { const l = link(a); return `<article class="at"><p class="stage">${esc(KD[a.design].name)}${a.place ? ' · ' + esc(a.place) : ''}</p><h3>${l.url ? `<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(a.title)}</a>` : esc(a.title)}</h3><p>${esc(a.what)}</p><p class="small mute">${[a.size, l.by, a.at, l.how].filter(Boolean).map(esc).join(' · ')}</p><p class="small">${a.ids.slice(0, 3).map(hLink).join(' · ')}</p></article>`; });
+  $('a-more').hidden = m.length <= shown; $('a-all').hidden = !cell && !q.length && !kind;
+}
+function gapCard(key) {
+  const [b, x] = key.split('|'), br = K.branches.find((y) => y.id === b), hs = H.filter((h) => h.branch === b);
+  $('a-count').textContent = `${br.name}, ${KD[x].name.toLowerCase()}: nothing yet`; $('a-more').hidden = true; $('a-all').hidden = false;
+  $('atlas').innerHTML = `<div class="msg stk" style="--c:var(--brass);gap:12px"><b>Nobody has filled this square</b><p>We found no ${KD[x].name.toLowerCase()} for “${esc(br.name)}” in 40 lookups. That does not mean there are none.</p><p class="small two2">Send an assistant that can open web pages. Paste what comes back into the form.</p>${askRow('g', key)}<p class="small mute" data-msg role="status"></p><div class="row"><button class="btn go" type="button" data-ev="${esc(hs[0].id)}">I know of something</button></div></div>`;
+}
+$('em').onclick = (e) => { const b = e.target.closest('[data-cell],[data-gap]'); if (!b) return; if (b.dataset.gap) { $('em').querySelectorAll('[aria-pressed=true]').forEach((y) => y.setAttribute('aria-pressed', false)); b.setAttribute('aria-pressed', true); gapCard(b.dataset.gap); if (innerWidth < 1020) $('a-count').scrollIntoView({ block: 'start' }); return; } const on = b.getAttribute('aria-pressed') !== 'true'; $('em').querySelectorAll('[aria-pressed=true]').forEach((x) => x.setAttribute('aria-pressed', false)); b.setAttribute('aria-pressed', on); cell = on ? b.dataset.cell.split('|') : null; $('a-kind').value = ''; $('a-q').value = ''; shown = 10; atlas(); if (on && innerWidth < 1020) $('a-count').scrollIntoView({ block: 'start' }); };
+['a-q', 'a-kind'].forEach((i) => $(i).addEventListener('input', () => { cell = null; $('em').querySelectorAll('[aria-pressed=true]').forEach((x) => x.setAttribute('aria-pressed', false)); shown = 10; atlas(); }));
+$('a-more').onclick = () => { shown += 20; atlas(); }; $('a-all').onclick = () => { cell = null; $('a-q').value = ''; $('a-kind').value = ''; $('em').querySelectorAll('[aria-pressed=true]').forEach((x) => x.setAttribute('aria-pressed', false)); shown = 10; atlas(); }; atlas();
+addEventListener('claude:export', (e) => e.detail.setRows('#atlas', AT.map((a) => { const l = link(a); return { Kind: KD[a.design].name, Title: a.title, Place: a.place, Size: a.size, Found: a.what, Where: [l.by, a.at].filter(Boolean).join(', '), Link: l.url || '' }; })));
+$('people').innerHTML = list(K.people, (p) => `<div><h4>${esc(p.name)}</h4><p class="small two2">${esc(p.what)}</p><p class="small"><b>${esc(p.use)}</b></p>${cites(p)}</div>`);
+
+/* ---------- study kits ---------- */
+$('kitlist').innerHTML = list(K.kits, (k) => `<details class="kit" id="kit-${k.id}"><summary><h3>${esc(k.title)}</h3><span class="small two2">${esc(k.people)}. ${esc(k.time)}. ${esc(k.cost)}.</span></summary></details>`);
+$('kitlist').addEventListener('toggle', (e) => { const d = e.target; if (!d.open || d.querySelector('.kb')) return; const k = K.kits.find((x) => 'kit-' + x.id === d.id); d.insertAdjacentHTML('beforeend', `<div class="kb"><div class="row"><button class="btn go" type="button" data-kit="${k.id}:md">Save the plan</button><button class="btn" type="button" data-kit="${k.id}:csv">Save the data sheet</button><button class="btn" type="button" data-kit="${k.id}:copy">Copy the plan</button></div><p class="small mute" data-msg role="status"></p><p class="small">Tests ${k.ids.map(hLink).join(' · ')}</p><div class="md">${md(k.text)}</div></div>`); }, true);
+$('kitlist').addEventListener('click', (e) => { const b = e.target.closest('[data-kit]'); if (!b) return; const [id, what] = b.dataset.kit.split(':'), k = K.kits.find((x) => x.id === id), out = b.closest('.kb').querySelector('[data-msg]'); if (what === 'copy') copyText(k.text, out); else saveFile(`${id}.${what}`, what === 'md' ? k.text : k.sheet, what === 'md' ? 'text/markdown' : 'text/csv', out); });
+
+/* ---------- portfolio ---------- */
+$('matrix').innerHTML = '<div class="hd"></div>' + list(K.levels, (l) => `<div class="hd">${l.level}<br>${esc(l.name)}</div>`) + list([4, 3, 2, 1, null], (b) => `<div class="rh">${b ? ['', 'Up to 1,000', '1,000 to 10,000', '10,000 to 50,000', 'Over 50,000'][b] : 'Not sized'}</div>` + list(K.levels, (l) => { const m = petals.filter((p) => p.g !== 's' && p.h.reach.band === b && p.h.evidence.level === l.level); return `<div class="c${l.level === 4 ? ' emp' : ''}">${list(m, (p) => `<button type="button" class="pt lane-${p.h.lane}" data-p="${p.i}" aria-pressed="false" aria-label="${esc(p.h.title)}"><i></i></button>`)}</div>`; }));
+$('matrix').onclick = (e) => { const b = e.target.closest('[data-p]'); if (!b) return; $('matrix').querySelectorAll('[aria-pressed=true]').forEach((x) => x.setAttribute('aria-pressed', false)); b.setAttribute('aria-pressed', true); const h = H[+b.dataset.p]; $('mx-out').innerHTML = `<b style="color:var(--ink)">${hLink(h.id)}</b><br>${esc(laneOf(h.lane).name)}. ${esc(h.evidence.note)}`; };
+const bigOnes = H.filter((h) => h.reach.band >= 3), bigCompared = bigOnes.filter((h) => h.evidence.level >= 3).length;
+$('pf-h').textContent = `${cap(words(bigOnes.length))} measures could touch over 10,000 deaths a year. ${cap(words(bigCompared))} have a real comparison behind them.`;
+$('lanes').innerHTML = list(K.lanes, (l) => `<details${['scale', 'rethink', 'invent'].includes(l.id) ? ' open' : ''}><summary><span class="sw ${l.id === 'invent' ? 'invent' : ''} lane-${l.id}"></span>${esc(l.name)} · ${T.lane[l.id] || 0}</summary><p class="small two2">${esc(l.means)}</p><ul class="small">${list(H.filter((h) => h.lane === l.id), (h) => `<li>${hLink(h.id)}</li>`)}</ul></details>`);
+const money = (h) => h.next.cost.high == null ? 'not priced' : h.next.cost.high === 0 ? 'no cash' : `up to ${usd(h.next.cost.high)}`;
+$('timeline').innerHTML = list(K.windows, (w) => { const m = H.filter((h) => h.lab === 'lead' && h.next.window === w.id); return m.length ? `<details${['now', '30d'].includes(w.id) ? ' open' : ''}><summary><h4>${esc(w.name)} · ${m.length}</h4></summary><ul>${list(m, (h) => `<li><p>${esc(h.next.move)}</p><span class="num">${money(h)}</span><p class="small">${hLink(h.id)}</p></li>`)}</ul></details>` : ''; });
+$('fixes').innerHTML = list(K.tree_fixes, (f) => `<article><div class="stk" style="gap:6px"><p class="stage">${esc(f.node)}</p><h4>${esc(f.change)}</h4></div><div class="stk" style="gap:6px"><p class="two2"><b style="color:var(--ink)">Now:</b> ${esc(f.now)}</p><p class="two2"><b style="color:var(--ink)">Why:</b> ${esc(f.why)}</p>${cites(f)}</div></article>`);
+
+/* ---------- stress tests ---------- */
+const state = (c) => c.outside ? 'outside' : c.open ? 'open' : c.strain ? 'strain' : 'fits', nOf = (s) => K.cases.filter((c) => state(c) === s).length;
+$('casecount').textContent = `${cap(words(K.cases.length))} so far. ${cap(words(nOf('fits')))} find a home, ${words(nOf('strain'))} fit with a creak, ${words(nOf('open'))} are open holes, and ${words(nOf('outside'))} is outside the tree. The tests have already found five gaps, now filled: fishing boats that sink, cars that leave the road, heat with nowhere safe to swim, callers who cannot say where they are, and adults who wander.`;
+const ORDER = ['open', 'strain', 'outside', 'fits'];
+$('cases').innerHTML = list([...K.cases].sort((a, b) => ORDER.indexOf(state(a)) - ORDER.indexOf(state(b))), (c) => `<button type="button" data-c="${esc(c.id)}" aria-pressed="false"><span class="st ${state(c)}">${state(c)}</span><span>${esc(c.story)}</span></button>`);
+function runCase(id) {
+  const c = K.cases.find((x) => x.id === id), on = new Set(c.ids.map((i) => gateOf(byId[i], K))); if (c.open) on.add(c.first);
+  $('cases').querySelectorAll('button').forEach((b) => b.setAttribute('aria-pressed', b.dataset.c === id));
+  $('caseout').innerHTML = `<h3>${esc(c.story)}</h3><div class="path" role="img" aria-label="Gates with a hypothesis: ${[...on].map((g) => gate(g).name).join(', ') || 'none'}">${list(K.gates.filter((g) => g.n), (g) => `<div class="${on.has(g.id) ? 'on' : ''}"><b>${g.n}</b>${esc(g.name)}</div>`)}</div>` +
+  (c.outside ? `<p class="two2">${esc(c.outside)}</p>` : c.open ? `<p class="two2"><b style="color:var(--warm)">Open hole.</b> ${esc(c.open)}</p><div class="row"><button class="btn go" type="button" data-hole="${esc(c.id)}">Write that hypothesis</button></div>` : `<p class="two2">What could have stopped it, in order:</p><ul class="stk" style="gap:10px">${list([...c.ids].sort((a, b) => H.indexOf(byId[a]) - H.indexOf(byId[b])), (i) => `<li style="display:grid;grid-template-columns:auto 1fr;gap:12px;align-items:center">${meter(byId[i].evidence.level)}<span>${hLink(i)}</span></li>`)}</ul>${c.strain ? `<p class="two2"><b style="color:var(--brass)">It creaks.</b> ${esc(c.strain)}</p>` : ''}`);
+}
+$('cases').onclick = (e) => { const b = e.target.closest('[data-c]'); if (b) runCase(b.dataset.c); }; runCase('trap-line');
+
+/* ---------- take part ---------- */
+const KIND = { challenge: ['A challenge', 'Something here is wrong or too strong', 'What is wrong, in one or two plain sentences?'], evidence: ['Evidence', 'A study or record we missed or misread', 'What does the source show, for or against?'], innovation: ['Something new', 'A tool or idea we should watch', 'What is it, and what stage is it at?'], practice: ['Best practice', 'A place that does this well', 'Who does it well, and what exactly do they do?'], hypothesis: ['A missing way', 'A way to stop drowning that is not here', 'If we do what, for whom, then what happens?'], case: ['A hard case', 'A drowning that does not fit', 'What happened? No names, no exact place.'], pilot: ['A test site', 'You can try one of these for real', 'What would you test, where, and with whom?'] };
+$('types').innerHTML = list(MOVE_TYPES, (t, i) => `<label for="t-${t}"><input type="radio" name="type" id="t-${t}" value="${t}"${i ? '' : ' checked'}><span><b>${KIND[t][0]}</b>${KIND[t][1]}</span></label>`);
+$('m-target').innerHTML = '<option value="kernel">The whole kernel</option>' + list(K.gates, (g) => `<optgroup label="${esc(gName(g))}"><option value="${g.id}">${esc(gName(g))}: the gate itself</option>${list(H.filter((h) => gateOf(h, K) === g.id), (h) => `<option value="${esc(h.id)}">${esc(h.title)}</option>`)}</optgroup>`);
+const typeNow = () => document.querySelector('[name=type]:checked').value, label = () => { $('claim-label').textContent = KIND[typeNow()][2]; };
+$('types').addEventListener('change', () => { label(); if (['hypothesis', 'pilot'].includes(typeNow())) $('m-settles').closest('details').open = true; });
+function start(type, target, claim) { $('t-' + type).checked = true; if (target) $('m-target').value = target; if (claim) $('m-claim').value = claim; label(); $('m-out').innerHTML = ''; $('form').scrollIntoView({ block: 'start' }); $('m-claim').focus({ preventScroll: true }); }
+const val = (i) => $(i).value.trim();
+function readMove() {
+  const t = typeNow(), url = val('m-url'), q = val('m-quote'), w = val('m-where');
+  return { schema: 'lifesavinglab.move.v1', kernel_version: K.version, type: t, target: $('m-target').value, stance: t === 'challenge' ? 'against' : 'neutral', claim: val('m-claim'), why: val('m-why'), change: { field: $('m-field').value, to: $('m-field').value === 'none' ? '' : val('m-to') }, evidence: url || q || w ? [{ url, quote: q, where: w }] : [], settles: val('m-settles'), contributor: { handle: val('m-handle') || 'anonymous', agent: val('m-agent') || 'A person', role: val('m-role'), ties: val('m-ties') || 'none' }, made: today() };
+}
+const plain = (e) => e.replace(/^\$\.claim: shorter than.*/, 'Say it in a full sentence, 12 characters or more').replace(/^\$\.contributor\.agent: shorter.*/, 'Say who is speaking: a person, or the name of an AI model').replace(/^evidence\[0\]: the address/, 'The link to your source').replace(/^evidence\[0\]: the quote/, 'Your quote').replace(/^change\.to must/, '“To what?” must').replace(/^./, (c) => c.toUpperCase());
+function show(m, past) {
+  const r = checkMove(m, { kernel: K, schema: MOVE, validate, detectPII }), out = $('m-out');
+  if (r.live && !past) {
+    out.innerHTML = `<div class="msg" role="alert" style="--c:var(--rethink)"><b style="font:700 28px/1.1 var(--head)">Is this happening now?</b><p>Nobody watches this form. On the water, use <b>VHF channel 16</b> or call <b>911</b>. Outside the US, call your local emergency number.</p><p>If you are thinking about ending your life, call or text <b>988</b> now.</p><div class="row"><a class="btn go" href="tel:911">Call 911</a><a class="btn" href="tel:988">Call 988</a><button class="btn" type="button" id="m-past">It already happened. Carry on.</button></div></div>`;
+    $('m-past').onclick = () => show(m, 1); return;
+  }
+  if (past) r.warnings = r.warnings.filter((w) => !w.startsWith('this may describe'));
+  if (!r.ok) { if (r.errors.some((e) => /settle|change\.to|quote is/.test(e))) $('m-settles').closest('details').open = true; out.innerHTML = `<div class="msg" style="--c:var(--rethink)"><b>Not ready yet</b><ul>${list(r.errors, (e) => `<li>${esc(plain(e))}</li>`)}</ul></div>`; return; }
+  const json = JSON.stringify(m, null, 1), file = moveFileName(m), gh = `${K.repo}/new/main/contributions/kernel?filename=${encodeURIComponent(file)}&value=${encodeURIComponent(json)}`, long = gh.length > 7800;
+  const mail = `mailto:${MAIL}?subject=${encodeURIComponent('Kernel move: ' + m.type + ' on ' + m.target)}&body=${encodeURIComponent(json)}`;
+  out.innerHTML = `<div class="msg" style="--c:var(--scale)"><b>Ready to send. Not sent yet.</b>${r.warnings.length ? `<p class="small two2">The reviewer will also see:</p><ul class="small">${list(r.warnings, (w) => `<li>${esc(w)}</li>`)}</ul>` : ''}<div class="row">${long ? '' : `<a class="btn go" href="${esc(gh)}" target="_blank" rel="noopener">Open as a pull request</a>`}<button class="btn" type="button" id="m-copy">Copy the file</button><a class="btn" href="${esc(mail)}">Email it</a></div><p class="small two2">${long ? 'It is too long for a one-click pull request. Copy it and email it. ' : 'You need a free GitHub account. The file opens filled in: press “Propose changes” there. '}Email goes to ${MAIL}. A named person reads it, rules on it, and gives the reason in public.</p><p class="small mute" id="m-copied" role="status"></p><pre tabindex="0">${esc(json)}</pre></div>`;
+  $('m-copy').onclick = () => copyText(json, $('m-copied'));
+}
+$('form').onsubmit = (e) => { e.preventDefault(); show(readMove()); };
+$('m-clear').onclick = () => { ['m-claim', 'm-why', 'm-url', 'm-where', 'm-quote', 'm-to', 'm-settles'].forEach((i) => { $(i).value = ''; }); $('m-out').innerHTML = ''; };
+$('m-load').onclick = () => { let m; try { m = JSON.parse(val('m-paste').replace(/^```(?:json)?\s*|\s*```$/g, '')); } catch { $('m-out').innerHTML = '<div class="msg" style="--c:var(--rethink)"><b>That is not one JSON object</b><p>Paste everything from the first { to the last }, and nothing else.</p></div>'; return; } show(m); };
+$('newcase').onclick = () => start('case', 'kernel');
+
+/* ---------- queue ---------- */
+const QK = { verify: 'Check a lead', read: 'Open a source', size: 'Size a gap' }; let qk = '';
+$('qintro').textContent = `The kernel lists its own weak spots: ${Q.length} right now. Each is one session for an assistant that can open web pages. Paste what comes back into the form.`;
+function queue() {
+  $('qkinds').innerHTML = `<button class="btn" type="button" data-k="" aria-pressed="${!qk}">All ${Q.length}</button>` + list(Object.keys(QK), (k) => `<button class="btn" type="button" data-k="${k}" aria-pressed="${qk === k}">${QK[k]} · ${Q.filter((x) => x.kind === k).length}</button>`);
+  const seen = new Set(), pick = Q.filter((x) => !qk || x.kind === qk).filter((x) => { if (seen.has(x.target)) return false; seen.add(x.target); return true; }).slice(0, 4);
+  $('queue').innerHTML = list(pick, (x) => `<div class="qi"><p class="stage">${QK[x.kind]} · about ${x.minutes} minutes</p><p>${esc(x.title)}</p><p class="small">For ${hLink(x.target)}</p>${askRow('q', x.id)}<p class="small mute" data-msg role="status"></p></div>`);
+}
+$('qkinds').onclick = (e) => { const b = e.target.closest('[data-k]'); if (b) { qk = b.dataset.k; queue(); } }; queue();
+$('rulings').innerHTML = (K.rulings.length ? list(K.rulings, (r) => `<div class="qi"><p class="stage">${esc(r.decision)} · ${esc(r.ruled)} · ${esc(r.reviewer)}</p><p>${esc(r.claim)}</p><p class="small two2">${esc(r.note)}</p></div>`) : '<p class="two2">None yet. The first one will be about this draft.</p>') + `<p class="small"><a href="${esc(K.repo)}/pulls" target="_blank" rel="noopener">See what is waiting for a ruling</a></p>` + (GONE.length ? `<h4>Retired, and why</h4>${list(GONE, (h) => `<div class="qi"><p>${esc(h.title)}</p><p class="small two2">${esc(h.review.note)} ${esc(h.review.by)}, ${esc(h.review.on)}.</p></div>`)}` : '');
+$('rules').innerHTML = list(K.rules, ([a, b]) => `<li style="padding:16px 18px 16px 0;border-top:1px solid var(--line)"><h4>${esc(a)}</h4><p class="small two2">${esc(b)}</p></li>`);
+
+/* ---------- method ---------- */
+$('mtext').textContent = K.method.text;
+$('changelist').innerHTML = list(K.changes, (x) => `<li><b>${esc(x.kind)}.</b> <span class="two2">${esc(x.t)}</span> <span class="small">${x.ids.slice(0, 2).map(hLink).join(' · ')}</span></li>`);
+const BC = { source: 'scale', ledger: 'scale', reasoned: 'sustain', lead: 'rethink', gap: 'sustain' };
+$('basis').innerHTML = list(K.bases, (b) => { const n = T.basis[b.id] || 0; return `<div><div class="lab"><span><b>${esc(b.name)}</b></span><b class="num">${n} of ${T.claims}</b></div><div class="bar" style="--c:var(--${BC[b.id]})"><i style="width:${n / T.claims * 100}%"></i></div><p class="small mute" style="margin-top:5px">${esc(b.means)}</p></div>`; }) + `<p class="small two2">Of ${T.sources} sources, ${words(T.how.read || 0)} were opened as pages and ${T.how.extract} were seen only as search extracts.</p>`;
+$('levels').innerHTML = list(K.levels, (l) => `<li style="display:grid;grid-template-columns:auto 1fr;gap:14px">${meter(l.level)}<span><b>${l.level} ${esc(l.name)}.</b> <span class="two2">${esc(l.means)}</span> <span class="mute">${T.level[l.level] || 0} here.</span></span></li>`);
+$('lrule').textContent = K.level_rule;
+$('sources').innerHTML = list(Object.entries(K.sources).sort((a, b) => a[1].title.localeCompare(b[1].title)), ([, s]) => `<li class="small"><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a> <span class="mute">${esc(s.by)}${s.year ? ', ' + s.year : ''}. Grade ${s.grade}. ${s.how === 'read' ? 'Page read' : 'Search extract'}, ${s.checked}.${s.note ? ' ' + esc(s.note) : ''}</span></li>`);
+$('colo').textContent = `Kernel ${K.version}, drafted ${K.drafted} by ${K.drafted_by}. Human review: ${K.human_review}. ${K.license}`;
+const csv = () => ['id,gate,title,hypothesis,evidence_level,lane,would_prove_it_wrong,next_step'].concat(H.map((h) => [h.id, gate(gateOf(h, K)).name, h.title, h.hypothesis, h.evidence.level, h.lane, h.kill, h.next.move].map((v) => `"${String(v).replace(/"/g, '""')}"`).join(','))).join('\n');
+const atlasCsv = () => ['kind,title,place,size,what_it_found,hypotheses,source,where,url'].concat(AT.map((a) => { const l = link(a); return [KD[a.design].name, a.title, a.place, a.size, a.what, a.ids.join(' '), l.by, a.at || '', l.url || ''].map((v) => `"${String(v).replace(/"/g, '""')}"`).join(','); })).join('\n');
+const FILES = [['kernel.json', () => JSON.stringify(K, null, 1), 'application/json'], ['kernel.csv', csv, 'text/csv'], ['atlas.csv', atlasCsv, 'text/csv'], ['move.schema.json', () => JSON.stringify(MOVE, null, 1), 'application/json']];
+$('files').innerHTML = list(FILES, ([n], i) => `<button class="btn" type="button" data-f="${i}">Save ${n}</button>`) + '<button class="btn" type="button" id="cpall">Copy kernel.json</button>';
+$('files').onclick = async (e) => {
+  if (e.target.id === 'cpall') return copyText(FILES[0][1](), $('fmsg'));
+  const b = e.target.closest('[data-f]'); if (!b) return; const [name, make, type] = FILES[+b.dataset.f];
+  saveFile(name, make(), type, $('fmsg'));
+};
+
+/* ---------- shared clicks and routes ---------- */
+document.addEventListener('click', (e) => {
+  const b = e.target.closest('[data-ch],[data-ev],[data-st],[data-cp],[data-ask],[data-hole]'); if (!b) return; const d = b.dataset;
+  if (d.st) stepBy(+d.st); if (d.ch) start('challenge', d.ch); if (d.ev) start('evidence', d.ev);
+  if (d.hole) { const c = K.cases.find((x) => x.id === d.hole); start('hypothesis', c.first, ''); $('m-why').value = `Fills the open case “${c.id}”: ${c.story}`; $('m-why').closest('details').open = true; }
+  if (d.cp || d.ask) {
+    const msg = b.closest('.stk,.qi').querySelector('[data-msg]');
+    if (d.ask) msg.textContent = `Opening ${d.ask}. If the box is empty there, copy the prompt and paste it.`; else { const [kind, ...id] = d.cp.split(':'); copyText(promptFor(kind, id.join(':')), msg); }
+  }
+});
+function route() { const id = location.hash.slice(1); if (!id.startsWith('h-')) return; const d = $(id); if (!d) return; if (d.hidden) { ['q', 'f-gate', 'f-lane', 'f-level', 'f-age', 'f-lab'].forEach((i) => { $(i).value = ''; }); filter(); } d.open = true; const i = H.findIndex((h) => 'h-' + h.id === id); if (i >= 0) { focus = null; chips(); hub(); choose(i, 1); move(); } requestAnimationFrame(() => d.scrollIntoView({ block: 'start' })); }
+addEventListener('hashchange', route); if (location.hash) route();
+document.addEventListener('click', (e) => { const a = e.target.closest('a[href^="#h-"]'); if (a && a.getAttribute('href') === location.hash) { e.preventDefault(); route(); } });
+const spy = new IntersectionObserver((es) => es.forEach((x) => { if (x.isIntersecting) document.querySelectorAll('.nav a').forEach((a) => a.classList.toggle('on', a.getAttribute('href') === '#' + x.target.id)); }), { rootMargin: '-30% 0px -65% 0px' });
+document.querySelectorAll('main section[id]').forEach((s) => spy.observe(s));
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>

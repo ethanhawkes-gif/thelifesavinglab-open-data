@@ -1,0 +1,126 @@
+{
+ "schema": "lifesavinglab.kits.v1",
+ "numbers": {
+  "throw_people": 60,
+  "throw_power_big": 84,
+  "throw_power_small": 15,
+  "jackets_power": 78,
+  "jackets_power_small": 28,
+  "lift_gap": 31,
+  "drift_false_fail": 7,
+  "drift_catches_bad": 83,
+  "classes_upper": 31,
+  "watch_low": 77,
+  "watch_high": 96
+ },
+ "kits": [
+  {
+   "id": "throw",
+   "title": "Who can throw a rescue line?",
+   "question": "Can people with no training land a float within reach at 10 and 20 meters, which object works best, and does a two-minute lesson help?",
+   "people": "60 volunteers, 6 helpers",
+   "time": "One day",
+   "cost": "$200 to $1,000",
+   "ids": [
+    "reach-throw"
+   ],
+   "why": "Sixty people, thirty with the lesson first, give an 84% chance of seeing a big effect, such as 30% hits against 70%. They give only a 15% chance of seeing a small one, such as 30% against 45%. So a null result rules out a big effect and nothing more.",
+   "stop": "A line or object comes near a bystander."
+  },
+  {
+   "id": "jackets",
+   "title": "Count jackets from the pier",
+   "question": "When crews choose their own jackets and somebody shares the cost, how many are seen wearing one at work?",
+   "people": "Twenty crews, two observers",
+   "time": "One season",
+   "cost": "$3,000 to $8,000",
+   "ids": [
+    "fisher-jackets",
+    "exposure"
+   ],
+   "why": "Boats have habits, so the boat is what counts, not the sighting. Ten boats against ten give a 78% chance of seeing a jump from 5% to 40%, and only a 28% chance of seeing 5% to 20%. That assumes one boat’s days are fairly alike.",
+   "stop": "A jacket snags on gear, even once. Pull that style and tell every crew that day."
+  },
+  {
+   "id": "aboard",
+   "title": "Back over the rail",
+   "question": "What is the fastest safe way to lift a heavy, limp person over the rail, and does practice last a month?",
+   "people": "Three crews and a safety lead",
+   "time": "Two half days, a month apart",
+   "cost": "$500 to $1,500",
+   "ids": [
+    "crew-recovery",
+    "reboard"
+   ],
+   "why": "Three crews make 15 lifts each way. That is enough to see one way beat another by about 31%, if tries on the same boat vary by about 30%. It cannot settle small differences.",
+   "stop": "Anyone strains a back, or the hoist jerks. Drop that method for the day."
+  },
+  {
+   "id": "drift",
+   "title": "Is the drift sheet honest?",
+   "question": "When the Lab’s one-page sheet says “90% sure it is in this circle”, is it?",
+   "people": "A harbormaster, one boat, four helpers",
+   "time": "One ebb tide",
+   "cost": "$100 to $500",
+   "ids": [
+    "drift-search"
+   ],
+   "why": "Pass the sheet if at least 8 of 10 are inside. An honest sheet fails by bad luck 7 times in 100. A sheet that is really right 60% of the time is caught 83 times in 100.",
+   "stop": "Fewer than seven floats can be tracked, or traffic makes the water unsafe."
+  },
+  {
+   "id": "crew-course",
+   "title": "Bring a survival course to your harbor",
+   "question": "Will local crews come to a hands-on course, and are they still drilling six months later?",
+   "people": "8 to 20 fishers, one certified trainer",
+   "time": "Two or three days",
+   "cost": "Up to $3,000",
+   "ids": [
+    "crew-training"
+   ],
+   "why": "This is delivery, not a trial. One comparison in Alaska already favors the course. What nobody knows is whether crews here would come, and keep going.",
+   "stop": "Fewer than eight people sign up."
+  },
+  {
+   "id": "harbor-card",
+   "title": "The ten-point harbor card",
+   "question": "Does the harbor have the ten things in place that would stop a drowning, and can it prove it?",
+   "people": "Two from the town, two from the Lab",
+   "time": "Two days, then once a year",
+   "cost": "No cash",
+   "ids": [
+    "local-teams",
+    "water-edge",
+    "call-location"
+   ],
+   "why": "The ten are ours, modeled on Thailand’s ten. Nobody has tested this card. The score measures what is in place, not lives.",
+   "stop": "The town does not want to be scored. Then offer the card and leave."
+  },
+  {
+   "id": "news-watch",
+   "title": "Does the news catch every drowning?",
+   "question": "What share of drownings in Maine and New Hampshire does the Lab’s hourly news watch catch?",
+   "people": "One person and an assistant",
+   "time": "A day each quarter",
+   "cost": "No cash",
+   "ids": [
+    "count-setting"
+   ],
+   "why": "If the watch catches 36 of 40, the true share is likely between 77% and 96%. Portugal’s press-based count matched official figures to an average of 97%.",
+   "stop": "Neither state will share monthly counts."
+  },
+  {
+   "id": "cpr-classes",
+   "title": "What do CPR classes say about drowning?",
+   "question": "Does anyone tell ordinary people that drowning needs breaths?",
+   "people": "Two observers",
+   "time": "Eight weeks",
+   "cost": "$200 to $1,000",
+   "ids": [
+    "breaths-first"
+   ],
+   "why": "Ten classes are a first look. If none of the ten mentions it, the true share that do could still be as high as 31%.",
+   "stop": "Instructors feel inspected. Explain, share your notes, and ask again."
+  }
+ ]
+}

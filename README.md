@@ -32,6 +32,7 @@ python3 estimates/build_data.py && python3 estimates/build_tree.py   # the figur
 python3 tasks/build_tasks.py                                        # the board
 node site/build.mjs && python3 -m http.server -d site/dist 8080      # the site, at http://localhost:8080
 node scripts/tasks.mjs list                                          # lend-your-agent tasks; `prompt <id>` for the pack
+node scripts/kernel.mjs queue --top 10                               # the kernel's weakest points; `prompt <id>` for the pack
 npx wrangler dev         # local API at http://localhost:8787/v1
 ```
 
@@ -78,6 +79,15 @@ prompt <id>` prints a self-contained prompt pack; the agent returns a JSON bundl
 machine checks (schema, personal data, quote length, press domains, sums); a person decides; `receipt` writes a public
 receipt to `receipts/lend.json` with the bundle's hash. Accepted bundles may propose follow-ups, which `promote` puts on
 the board. See `tasks/README.md`.
+
+## The kernel
+
+`kernel/` is a map of the ways to stop a drowning: hypotheses filed under five gates and a system layer, each with the
+evidence for and against it, what would prove it wrong, and a next step. It is a draft, written by one AI model, and it is
+there to be attacked. Real kinds of drowning run through it as tests, so a gap shows up as a failure. People and agents
+change it the same way: one JSON file in `contributions/kernel/`, machine checks, a named person's ruling. An evidence map
+shows what has been studied and what has not, and eight study kits are ready to run. The built page, `kernel/kernel.html`,
+is a single file. See `kernel/README.md`, and `kernel/AGENTS.md` for agents.
 
 ## Estimates
 

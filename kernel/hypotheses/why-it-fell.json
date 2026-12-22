@@ -1,0 +1,107 @@
+{
+ "schema": "lifesavinglab.hypothesis.v1",
+ "id": "why-it-fell",
+ "branch": "s-learn",
+ "order": 3,
+ "title": "Find out how much of the fall was on purpose",
+ "hypothesis": "If we can say how much of the fall in drowning came from development and how much from drowning programs, we can repeat the part that somebody did on purpose.",
+ "why": "A fall that large has causes. It may be drowning programs. It may be clinics, incomes, schools and piped water, which nobody built to stop drowning. The two answers lead to different budgets.",
+ "for": [
+  {
+   "t": "The best study we found ties the fall since 1990 mostly to development. In its index, health spending carries 53% of the weight, income 24% and health workers 20%.",
+   "basis": "source",
+   "src": [
+    "sdh-2023"
+   ]
+  },
+  {
+   "t": "In Europe, deaths fell fastest in former Soviet countries as living standards rose.",
+   "basis": "source",
+   "src": [
+    "sindall-2022"
+   ]
+  }
+ ],
+ "against": [
+  {
+   "t": "That study did not look at drowning programs at all, and the range around its main estimate just touches zero.",
+   "basis": "source",
+   "src": [
+    "sdh-2023"
+   ]
+  },
+  {
+   "t": "The two world models disagree about where drowning fell. WHO has Africa down 3% from 2000 to 2021. The other has it down 49.6% from 1990 to 2019.",
+   "basis": "source",
+   "src": [
+    "sdh-2023"
+   ],
+   "ledger": [
+    "who-trend-2000-2021"
+   ]
+  },
+  {
+   "t": "WHO’s figure for 2000 comes from the same model as 2021. It is not a count made in 2000.",
+   "basis": "ledger",
+   "ledger": [
+    "who-trend-2000-2021"
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "t": "Child survival and road safety have been studied this way, by splitting a long fall into its causes.",
+   "basis": "lead"
+  }
+ ],
+ "watch": [
+  {
+   "name": "Twenty countries, one table",
+   "stage": "idea",
+   "what": "Drowning rate beside income, piped water, school attendance and city share, year by year, with every series linked.",
+   "basis": "proposed"
+  }
+ ],
+ "kill": "Development explains the whole fall. Then drowning programs still have to show an effect of their own.",
+ "next": {
+  "move": "Add drowning programs to that study. Start with Thailand, which has a dated program and a rate for every year.",
+  "who": "An epidemiologist, with an assistant for the tables",
+  "when": "Three months",
+  "window": "90d",
+  "cost": {
+   "low": 0,
+   "high": 0
+  },
+  "stop": "No country has both a real count and a dated program."
+ },
+ "evidence": {
+  "level": 2,
+  "direction": "mixed",
+  "note": "A link across 187 countries, from modeled deaths. Drowning programs were left out."
+ },
+ "reach": {
+  "band": null,
+  "basis": "Works through all five gates."
+ },
+ "multiplies": [
+  "g1",
+  "g2",
+  "g3",
+  "g4",
+  "g5"
+ ],
+ "lane": "prove",
+ "lab": "support",
+ "ages": [
+  "0-4",
+  "5-14",
+  "15-29",
+  "30+"
+ ],
+ "protect": [],
+ "review": {
+  "state": "draft",
+  "by": null,
+  "on": null
+ }
+}

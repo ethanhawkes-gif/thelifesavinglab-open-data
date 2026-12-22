@@ -1,0 +1,123 @@
+{
+ "schema": "lifesavinglab.hypothesis.v1",
+ "id": "fisher-jackets",
+ "branch": "g3-worn",
+ "order": 2,
+ "title": "A jacket a working fisher will actually wear",
+ "hypothesis": "If fishers help choose jackets that do not snag, overheat or slow them, and someone shares the first cost, most will wear them on deck.",
+ "why": "The barrier is not ignorance. A jacket that catches on gear is a hazard of its own.",
+ "for": [
+  {
+   "t": "None of the 204 US fishers who died after falling overboard in 2000–2016 was wearing a flotation device.",
+   "basis": "source",
+   "src": [
+    "mmwr-2018"
+   ]
+  },
+  {
+   "t": "A Northeast project tried out designs with lobstermen, because comfort, practicality and social norms were what kept jackets off.",
+   "basis": "source",
+   "src": [
+    "lobster-2019"
+   ]
+  },
+  {
+   "t": "Of the fishers who drowned in storms on the Kenyan side of Lake Victoria, 69% had no life jacket on.",
+   "basis": "source",
+   "src": [
+    "kenya-2024"
+   ]
+  },
+  {
+   "t": "A randomized trial at 14 landing sites in Uganda trained boaters to teach each other. Those who said they wear a jacket went from 30.8% to 65.1%, against 29.9% to 43.2% elsewhere.",
+   "basis": "source",
+   "src": [
+    "uganda-rct-2023"
+   ]
+  }
+ ],
+ "against": [
+  {
+   "t": "Zero of 204 is a list of the dead. It does not say how many fell in wearing one and lived.",
+   "basis": "reasoned"
+  },
+  {
+   "t": "In one federal study, 37% of fishermen never wore one on deck.",
+   "basis": "source",
+   "src": [
+    "niosh-2014"
+   ]
+  },
+  {
+   "t": "Saying is not wearing. In fishing communities on that same lake, 31.9% said they wore a jacket and 0.7% were seen in one.",
+   "basis": "source",
+   "src": [
+    "climate-fishers-2024"
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "t": "Vans at the dock: try it on, pay part of the price, wear it that day.",
+   "basis": "lead"
+  }
+ ],
+ "watch": [
+  {
+   "name": "Jackets made where the fishers are",
+   "stage": "pilot",
+   "what": "A project in Uganda has flotation designed and made locally, and adds weather information.",
+   "basis": "source",
+   "src": [
+    "wcdp-2025"
+   ]
+  },
+  {
+   "name": "Flotation built into oilskins",
+   "stage": "in use",
+   "what": "The bib is the life jacket. Nothing extra to put on.",
+   "basis": "lead"
+  },
+  {
+   "name": "Pay for the jacket out of the catch",
+   "stage": "idea",
+   "what": "Crews on open lakes pay a little from each trip in place of a price they cannot meet.",
+   "basis": "proposed"
+  }
+ ],
+ "kill": "Six months after fitting, fewer than a third of those crews wear them on unannounced dock checks.",
+ "next": {
+  "move": "Sign up twenty Gulf of Maine crews and draw lots: ten are fitted in spring, ten in the fall. Count jackets from the pier all season. Publish what was seen, not what was said.",
+  "who": "The Lab with a fishing-safety group",
+  "when": "Fitting this spring, counting all summer",
+  "window": "90d",
+  "cost": {
+   "low": 3000,
+   "high": 8000
+  },
+  "stop": "Fewer than eight crews agree."
+ },
+ "evidence": {
+  "level": 2,
+  "direction": "for",
+  "note": "A randomized trial moved what crews say they wear. What they are seen wearing is another matter."
+ },
+ "reach": {
+  "band": 3,
+  "basis": "Fishing deaths are put at 24,000 to more than 100,000 a year. The drowning share is unresolved."
+ },
+ "lane": "prove",
+ "lab": "lead",
+ "ages": [
+  "15-29",
+  "30+"
+ ],
+ "protect": [
+  "O"
+ ],
+ "review": {
+  "state": "draft",
+  "by": null,
+  "on": null
+ }
+}

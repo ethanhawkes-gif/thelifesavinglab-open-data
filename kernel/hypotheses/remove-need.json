@@ -1,0 +1,75 @@
+{
+ "schema": "lifesavinglab.hypothesis.v1",
+ "id": "remove-need",
+ "branch": "g1-remove",
+ "order": 2,
+ "title": "Take away the trip: taps, washing places, footbridges",
+ "hypothesis": "If families have a tap, a safe washing place and a bridge, they stop walking to open water many times a day, and exposure falls for every age at once.",
+ "why": "Risk is the number of trips times the risk of each trip. Most water safety works on the second number. A tap works on the first.",
+ "for": [
+  {
+   "t": "A 2026 global analysis, still a preprint, found that living close to water was a consistent correlate of drowning death rates within countries.",
+   "basis": "source",
+   "src": [
+    "sat-2026"
+   ]
+  }
+ ],
+ "against": [
+  {
+   "t": "No study linking taps or bridges to drowning deaths turned up in this build. The benefit is inferred.",
+   "basis": "gap"
+  }
+ ],
+ "practice": [
+  {
+   "t": "Rural footbridge programs that measure income and schooling, seldom drowning.",
+   "basis": "lead"
+  }
+ ],
+ "watch": [
+  {
+   "name": "Add one outcome",
+   "stage": "idea",
+   "what": "Water and bridge programs already run large evaluations. One added question would show whether drownings fell.",
+   "basis": "proposed"
+  }
+ ],
+ "kill": "Villages that gain taps show no fall in children’s visits to ponds.",
+ "next": {
+  "move": "Ask two running water or footbridge evaluations to add one drowning question.",
+  "who": "The Lab writes the letter, the study teams decide",
+  "when": "Three months",
+  "window": "90d",
+  "cost": {
+   "low": 0,
+   "high": 0
+  },
+  "stop": "Both decline."
+ },
+ "evidence": {
+  "level": 1,
+  "direction": "for",
+  "note": "Nearness to water tracks deaths. Whether removing the trip prevents them is untested."
+ },
+ "reach": {
+  "band": null,
+  "basis": "How many drownings follow from fetching, washing or crossing is not published."
+ },
+ "lane": "prove",
+ "lab": "support",
+ "ages": [
+  "0-4",
+  "5-14",
+  "15-29",
+  "30+"
+ ],
+ "protect": [
+  "P"
+ ],
+ "review": {
+  "state": "draft",
+  "by": null,
+  "on": null
+ }
+}

@@ -1,0 +1,87 @@
+{
+ "schema": "lifesavinglab.hypothesis.v1",
+ "id": "seaworthy",
+ "branch": "g2-craft",
+ "order": 3,
+ "title": "Fishing boats that stay upright and dry",
+ "hypothesis": "If small fishing boats get a stability check, a high-water alarm and an inspection they cannot skip, fewer capsize or sink under their crews.",
+ "why": "Boats go down when water comes in unnoticed, when weight climbs too high, or when they go out in weather they cannot take. The first two can be caught at the dock.",
+ "for": [
+  {
+   "t": "In US commercial fishing, vessel disasters account for 52% of deaths, more than falls overboard (31%).",
+   "basis": "source",
+   "src": [
+    "niosh-2014"
+   ]
+  }
+ ],
+ "against": [
+  {
+   "t": "The fishing-vessel treaty that takes effect on 24 February 2027 leaves out boats under 24 meters, where most fishing deaths happen.",
+   "basis": "ledger",
+   "ledger": [
+    "cape-town-agreement"
+   ]
+  },
+  {
+   "t": "No study of inspections with deaths as the outcome turned up in this build.",
+   "basis": "gap"
+  }
+ ],
+ "practice": [
+  {
+   "t": "Voluntary dockside exams, with a sticker that an insurer asks to see.",
+   "basis": "lead"
+  }
+ ],
+ "watch": [
+  {
+   "name": "A bilge alarm that calls the captain",
+   "stage": "in use",
+   "what": "Water where it should not be, reported to a phone before the boat settles.",
+   "basis": "lead"
+  },
+  {
+   "name": "Stability from the roll",
+   "stage": "prototype",
+   "what": "A phone times how the boat rolls and warns when it has become top-heavy.",
+   "basis": "lead"
+  }
+ ],
+ "kill": "Boats that pass a dockside exam sink as often per trip as boats that skip it.",
+ "next": {
+  "move": "Match sinkings in the federal fishing database to dockside exam records. Did boats with a current sticker sink less often?",
+  "who": "The Lab with a fishing-safety group",
+  "when": "Three months",
+  "window": "90d",
+  "cost": {
+   "low": 0,
+   "high": 0
+  },
+  "stop": "Exam records cannot be matched to hulls."
+ },
+ "evidence": {
+  "level": 1,
+  "direction": "for",
+  "note": "The cause is counted. No remedy was tested in what was read here."
+ },
+ "reach": {
+  "band": 3,
+  "basis": "Fishing deaths are put at 24,000 to more than 100,000 a year. About half of US ones are vessel disasters."
+ },
+ "lane": "prove",
+ "lab": "support",
+ "ages": [
+  "15-29",
+  "30+"
+ ],
+ "protect": [
+  "O",
+  "T1"
+ ],
+ "review": {
+  "state": "draft",
+  "by": null,
+  "on": null
+ }
+}

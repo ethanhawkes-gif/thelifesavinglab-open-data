@@ -1,0 +1,95 @@
+{
+ "schema": "lifesavinglab.hypothesis.v1",
+ "id": "pool-fence",
+ "branch": "g1-barrier",
+ "order": 1,
+ "title": "Four-sided pool fences that still latch",
+ "hypothesis": "If every home pool has a fence on all four sides and a gate that closes itself, toddler pool drownings fall by about three quarters, and most that remain happen at fences that no longer comply.",
+ "why": "A barrier works while nobody is paying attention, which is exactly when toddlers drown. It fails at the gate.",
+ "for": [
+  {
+   "t": "A child had about a quarter of the odds of drowning in a fenced pool compared with an unfenced one (odds ratio 0.27, 0.16–0.47). Four sides beat three (0.17, 0.07–0.44).",
+   "basis": "ledger",
+   "ledger": [
+    "cochrane-pool-fencing"
+   ]
+  },
+  {
+   "t": "In Victoria, Australia, 64 of 80 pool deaths studied were at pools whose fence did not comply. Four were at pools with a compliant fence.",
+   "basis": "source",
+   "src": [
+    "law-scoping-2026"
+   ]
+  }
+ ],
+ "against": [
+  {
+   "t": "The review rests on three case-control studies, with searches last updated in 2006. No trial.",
+   "basis": "ledger",
+   "ledger": [
+    "cochrane-pool-fencing"
+   ]
+  },
+  {
+   "t": "It helps only where homes have pools, which is a small part of the world’s toll.",
+   "basis": "reasoned"
+  }
+ ],
+ "practice": [
+  {
+   "t": "Queensland, Australia has required pool barriers by law since the early 1990s.",
+   "basis": "source",
+   "src": [
+    "law-scoping-2026"
+   ]
+  }
+ ],
+ "watch": [
+  {
+   "name": "Find the pools nobody registered",
+   "stage": "idea",
+   "what": "Aerial images already locate untaxed pools in some countries. The same map could aim safety inspections.",
+   "basis": "lead"
+  },
+  {
+   "name": "A gate that reports itself",
+   "stage": "prototype",
+   "what": "A latch sensor that texts the owner when the gate has stood open for a minute.",
+   "basis": "lead"
+  }
+ ],
+ "kill": "Homes inspected every year lose as many toddlers per pool as homes with a fence and no inspection.",
+ "next": {
+  "move": "Pick one town. Compare pool permits with inspection records and test how many gates still close by themselves.",
+  "who": "A town building department, with students doing the count",
+  "when": "One summer",
+  "window": "season",
+  "cost": {
+   "low": 0,
+   "high": 1000
+  },
+  "stop": "The town cannot share inspection records."
+ },
+ "evidence": {
+  "level": 3,
+  "direction": "for",
+  "note": "Case-control studies and before-and-after counts agree. None is a trial."
+ },
+ "reach": {
+  "band": 1,
+  "basis": "At least 297 children under 5 drowned in US pools and spas in 2023 (ledger row us-location-pool-spa-under15-2023). No world count exists."
+ },
+ "lane": "sustain",
+ "lab": "support",
+ "ages": [
+  "0-4"
+ ],
+ "protect": [
+  "P"
+ ],
+ "review": {
+  "state": "draft",
+  "by": null,
+  "on": null
+ }
+}

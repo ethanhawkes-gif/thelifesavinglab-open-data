@@ -1,0 +1,75 @@
+{
+ "schema": "lifesavinglab.hypothesis.v1",
+ "id": "crossings",
+ "branch": "g2-craft",
+ "order": 6,
+ "title": "Unseaworthy boats on migration routes",
+ "hypothesis": "If fewer people have to cross in unseaworthy boats, and boats in distress are helped early, deaths per crossing fall.",
+ "why": "An overloaded inflatable has no reserve buoyancy, few jackets that float and often no radio. The craft has failed before it leaves the beach.",
+ "for": [
+  {
+   "t": "At least 3,650 people died on sea routes between September 2024 and May 2025. That is a minimum.",
+   "basis": "ledger",
+   "ledger": [
+    "migrants-maritime-sep24-may25"
+   ]
+  }
+ ],
+ "against": [
+  {
+   "t": "Which policies reduce crossings, and at what cost to whom, is disputed. This kernel records deaths and rescue evidence and takes no side on migration policy.",
+   "basis": "reasoned"
+  }
+ ],
+ "practice": [
+  {
+   "t": "The duty to help people in distress at sea is settled maritime law.",
+   "basis": "lead"
+  }
+ ],
+ "watch": [
+  {
+   "name": "Nearest ship gets the call",
+   "stage": "in use",
+   "what": "Position reports shared with merchant ships close enough to help.",
+   "basis": "lead"
+  }
+ ],
+ "kill": "On a route where distress calls are answered faster, deaths per attempted crossing do not fall.",
+ "next": {
+  "move": "Keep the count honest: replace press figures with the migration agency’s own route data (migrants-iom-by-route).",
+  "who": "Anyone with an assistant and an hour",
+  "when": "Now",
+  "window": "now",
+  "cost": {
+   "low": 0,
+   "high": 0
+  },
+  "stop": "Route data are withdrawn."
+ },
+ "evidence": {
+  "level": 1,
+  "direction": "for",
+  "note": "The deaths are recorded. The effect of any single measure was not read here."
+ },
+ "reach": {
+  "band": 2,
+  "basis": "3,650 recorded in nine months, a minimum."
+ },
+ "lane": "sustain",
+ "lab": "support",
+ "ages": [
+  "0-4",
+  "5-14",
+  "15-29",
+  "30+"
+ ],
+ "protect": [
+  "T1"
+ ],
+ "review": {
+  "state": "draft",
+  "by": null,
+  "on": null
+ }
+}

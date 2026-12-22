@@ -1,0 +1,87 @@
+{
+ "schema": "lifesavinglab.hypothesis.v1",
+ "id": "community-responders",
+ "branch": "g5-scene",
+ "order": 2,
+ "title": "Trained neighbors where no ambulance comes",
+ "hypothesis": "If every village near water has a few people who can give breaths and compressions, some children pulled out in time will live.",
+ "why": "Where an ambulance is an hour away or does not exist, the person who pulls the child out is the whole health system.",
+ "for": [
+  {
+   "t": "A 2024 review counts immediate resuscitation and first-responder training among the measures the evidence supports.",
+   "basis": "source",
+   "src": [
+    "scoping-2024"
+   ]
+  }
+ ],
+ "against": [
+  {
+   "t": "Skills fade within months without practice.",
+   "basis": "lead"
+  },
+  {
+   "t": "It works only for children found within minutes, and many are not.",
+   "basis": "reasoned"
+  }
+ ],
+ "practice": [
+  {
+   "t": "Refresher sessions before each monsoon.",
+   "basis": "lead"
+  },
+  {
+   "t": "Sri Lanka has trained more than 1,000 young people as community lifesavers in eight districts.",
+   "basis": "source",
+   "src": [
+    "wcdp-2025"
+   ],
+   "at": "p. 278"
+  }
+ ],
+ "watch": [
+  {
+   "name": "Train the crèche staff first",
+   "stage": "idea",
+   "what": "They are already chosen, paid, trusted and close to the water.",
+   "basis": "proposed"
+  }
+ ],
+ "kill": "A year after training, fewer than a third can still deliver effective breaths on a manikin.",
+ "next": {
+  "move": "Add a yearly manikin test to one crèche program and publish how fast the skill fades.",
+  "who": "A crèche operator",
+  "when": "One year",
+  "window": "year",
+  "cost": {
+   "low": 2000,
+   "high": 10000
+  },
+  "stop": "Staff turnover is so high that nobody is retested."
+ },
+ "evidence": {
+  "level": 2,
+  "direction": "for",
+  "note": "A review supports it. The size of the effect was not read here."
+ },
+ "reach": {
+  "band": null,
+  "basis": "Children and adults pulled out within minutes, far from care. Nobody counts them."
+ },
+ "lane": "prove",
+ "lab": "watch",
+ "ages": [
+  "0-4",
+  "5-14",
+  "15-29",
+  "30+"
+ ],
+ "protect": [
+  "R"
+ ],
+ "review": {
+  "state": "draft",
+  "by": null,
+  "on": null
+ }
+}

@@ -1,0 +1,86 @@
+{
+ "schema": "lifesavinglab.hypothesis.v1",
+ "id": "float-first",
+ "branch": "g3-skill",
+ "order": 4,
+ "title": "Float first: a reflex for cold water",
+ "hypothesis": "If people know to lie back and float until their breathing settles, more of them live through the first minute in cold water.",
+ "why": "Cold forces a gasp and fast breathing that peaks and then fades. Swimming through it pulls in water. Floating waits it out.",
+ "for": [
+  {
+   "t": "The teaching rule: one minute to control breathing, ten of useful movement, about an hour before cold takes consciousness.",
+   "basis": "ledger",
+   "ledger": [
+    "giesbrecht-1-10-1"
+   ]
+  },
+  {
+   "t": "In a randomized UK trial with 15 people, body position and movement decided who could stay afloat. Between 53% and 100% finished.",
+   "basis": "source",
+   "src": [
+    "wcdp-2025"
+   ],
+   "at": "p. 213"
+  }
+ ],
+ "against": [
+  {
+   "t": "No study with drowning deaths as the outcome turned up in this build.",
+   "basis": "gap"
+  },
+  {
+   "t": "Remembering a slogan on land is not doing it in the water.",
+   "basis": "reasoned"
+  }
+ ],
+ "practice": [
+  {
+   "t": "The British lifeboat service’s Float to Live campaign, which collects accounts from survivors.",
+   "basis": "lead"
+  }
+ ],
+ "watch": [
+  {
+   "name": "Feel it once",
+   "stage": "pilot",
+   "what": "A supervised cold-water float as part of school swimming, run by certified staff.",
+   "basis": "lead"
+  }
+ ],
+ "kill": "A month after the lesson, most people asked what to do first after falling into cold water do not say float.",
+ "next": {
+  "move": "Test recall on the dock. Teach it in one minute, ask again a month later. Nobody goes in the water.",
+  "who": "The June 2027 students",
+  "when": "June and July 2027",
+  "window": "june",
+  "cost": {
+   "low": 0,
+   "high": 0
+  },
+  "stop": "Recall is above 80%. Then move on to behavior."
+ },
+ "evidence": {
+  "level": 1,
+  "direction": "for",
+  "note": "Good physiology and a famous campaign. No outcome study read."
+ },
+ "reach": {
+  "band": null,
+  "basis": "Cold-water falls are not coded separately in the counts read here."
+ },
+ "lane": "prove",
+ "lab": "lead",
+ "ages": [
+  "5-14",
+  "15-29",
+  "30+"
+ ],
+ "protect": [
+  "E"
+ ],
+ "review": {
+  "state": "draft",
+  "by": null,
+  "on": null
+ }
+}

@@ -1,0 +1,96 @@
+{
+ "schema": "lifesavinglab.hypothesis.v1",
+ "id": "overdue-alert",
+ "branch": "g4-notice",
+ "order": 4,
+ "title": "The alarm nobody has to raise",
+ "hypothesis": "If a fall overboard or a late boat raises its own alarm, the search starts in minutes and not hours.",
+ "why": "A rescue cannot start until somebody knows. Alone on deck, nobody does.",
+ "for": [
+  {
+   "t": "Of 204 fatal falls from US fishing boats, 83 were seen. An alarm was reported in one.",
+   "basis": "source",
+   "src": [
+    "mmwr-2018"
+   ]
+  }
+ ],
+ "against": [
+  {
+   "t": "A beacon tells rescuers where, not how to get there faster. Without flotation, the person is gone before they arrive.",
+   "basis": "reasoned"
+  },
+  {
+   "t": "The Lab’s own tree lists the late-boat watch as an idea to test, not a proven measure.",
+   "basis": "source",
+   "src": [
+    "lab-tree"
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "t": "A plan left with someone ashore, and a beacon clipped to the jacket.",
+   "basis": "lead"
+  }
+ ],
+ "watch": [
+  {
+   "name": "Phones that reach satellites",
+   "stage": "in use",
+   "what": "Text for help beyond cell range, if the phone is dry and in reach.",
+   "basis": "lead"
+  },
+  {
+   "name": "Jacket beacon that stops the engine",
+   "stage": "in use",
+   "what": "One device sounds the alarm, marks the spot and cuts the throttle.",
+   "basis": "lead"
+  },
+  {
+   "name": "Late-boat watch",
+   "stage": "idea",
+   "what": "An assistant compares expected and actual returns and nudges a named person, who decides.",
+   "basis": "source",
+   "src": [
+    "lab-tree"
+   ]
+  }
+ ],
+ "kill": "Crews switch it off, or it raises more than one false alarm a month per boat.",
+ "next": {
+  "move": "Run the late-boat watch with five boats for one season. Log every late return, false alarm and nudge. A person makes every call.",
+  "who": "The Lab with a harbormaster",
+  "when": "May to October 2027",
+  "window": "season",
+  "cost": {
+   "low": 500,
+   "high": 2000
+  },
+  "stop": "A real delay is missed, or crews ask to leave."
+ },
+ "evidence": {
+  "level": 1,
+  "direction": "for",
+  "note": "The gap is documented. The remedy is untested here."
+ },
+ "reach": {
+  "band": 3,
+  "basis": "Fishing deaths are put at 24,000 to more than 100,000 a year. How many are unseen falls is not known."
+ },
+ "lane": "prove",
+ "lab": "lead",
+ "ages": [
+  "15-29",
+  "30+"
+ ],
+ "protect": [
+  "O",
+  "R"
+ ],
+ "review": {
+  "state": "draft",
+  "by": null,
+  "on": null
+ }
+}

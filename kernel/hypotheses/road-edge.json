@@ -1,0 +1,78 @@
+{
+ "schema": "lifesavinglab.hypothesis.v1",
+ "id": "road-edge",
+ "branch": "g1-barrier",
+ "order": 5,
+ "title": "Guardrails where roads run beside deep water",
+ "hypothesis": "If roads beside canals, rivers and ponds get rails, light and marked edges at the bends where cars go in, fewer people end up under water in a car.",
+ "why": "A car that leaves the road beside a field stops in the field. Beside a canal, the same mistake puts everyone aboard under water. A rail turns a drowning back into a dent.",
+ "for": [
+  {
+   "t": "A review of cars in water cites a study that mapped “black spots” where it keeps happening, and advised crash barriers there.",
+   "basis": "source",
+   "src": [
+    "submersion-review"
+   ]
+  }
+ ],
+ "against": [
+  {
+   "t": "No study of rails with drowning as the outcome turned up in this build.",
+   "basis": "gap"
+  },
+  {
+   "t": "Rail is paid for by the mile. It is worth it only where cars go in again and again.",
+   "basis": "reasoned"
+  }
+ ],
+ "practice": [
+  {
+   "t": "Countries full of canals that rail and light the bends where cars go in.",
+   "basis": "lead"
+  }
+ ],
+ "watch": [
+  {
+   "name": "Bends that repeat",
+   "stage": "idea",
+   "what": "Match police crash records to a water map and rank the bends where cars go in.",
+   "basis": "proposed"
+  }
+ ],
+ "kill": "Cars go in at scattered places: fewer than one in ten where another car went in before.",
+ "next": {
+  "move": "For one state, list every fatal crash that ended in water. Mark which places had a rail, and which had an earlier crash.",
+  "who": "Anyone with an assistant and an hour",
+  "when": "Now",
+  "window": "now",
+  "cost": {
+   "low": 0,
+   "high": 0
+  },
+  "stop": "Crash records do not say when a car ended up in water."
+ },
+ "evidence": {
+  "level": 1,
+  "direction": "for",
+  "note": "Plain mechanics, and a sign that the places repeat."
+ },
+ "reach": {
+  "band": 2,
+  "basis": "About 400 people a year die in cars in water in North America alone. No world count."
+ },
+ "lane": "prove",
+ "lab": "support",
+ "ages": [
+  "15-29",
+  "30+"
+ ],
+ "protect": [
+  "P",
+  "T1"
+ ],
+ "review": {
+  "state": "draft",
+  "by": null,
+  "on": null
+ }
+}

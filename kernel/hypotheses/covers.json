@@ -1,0 +1,79 @@
+{
+ "schema": "lifesavinglab.hypothesis.v1",
+ "id": "covers",
+ "branch": "g1-barrier",
+ "order": 4,
+ "title": "Lids on wells, tanks and tubs",
+ "hypothesis": "If wells, tanks and barrels are covered and buckets and baths are emptied after use, infants and toddlers lose the small waters that kill inside the home.",
+ "why": "An infant’s head is heavy and the arms are weak. A few inches of water is enough, and small water has no reason to stay open.",
+ "for": [
+  {
+   "t": "In the United States, three quarters of drownings under age 1 are in bathtubs, by CDC’s own summary.",
+   "basis": "ledger",
+   "ledger": [
+    "us-location-shares-by-age"
+   ]
+  },
+  {
+   "t": "WHO recommends controlling access to water.",
+   "basis": "ledger",
+   "ledger": [
+    "who-prevention-measures"
+   ]
+  }
+ ],
+ "against": [
+  {
+   "t": "No study of lids with drowning as the outcome turned up in this build.",
+   "basis": "gap"
+  }
+ ],
+ "practice": [
+  {
+   "t": "Dengue programs already hand out lids and check containers house by house.",
+   "basis": "lead"
+  }
+ ],
+ "watch": [
+  {
+   "name": "One lid, two problems",
+   "stage": "idea",
+   "what": "The cover that keeps mosquitoes out of a tank keeps a toddler out too. Dengue programs have the budget and the visits.",
+   "basis": "proposed"
+  }
+ ],
+ "kill": "Three months later, homes given lids have as many open containers within a toddler’s reach as homes without.",
+ "next": {
+  "move": "Add one question to a mosquito-container survey: could a toddler reach and open this?",
+  "who": "A mosquito-control program",
+  "when": "One survey round",
+  "window": "year",
+  "cost": {
+   "low": 0,
+   "high": 5000
+  },
+  "stop": "Fewer than one home in twenty has a reachable container."
+ },
+ "evidence": {
+  "level": 1,
+  "direction": "for",
+  "note": "The mechanism is plain. Nobody has measured the effect, as far as this build found."
+ },
+ "reach": {
+  "band": null,
+  "basis": "No world split of drowning by water body exists."
+ },
+ "lane": "prove",
+ "lab": "watch",
+ "ages": [
+  "0-4"
+ ],
+ "protect": [
+  "P"
+ ],
+ "review": {
+  "state": "draft",
+  "by": null,
+  "on": null
+ }
+}

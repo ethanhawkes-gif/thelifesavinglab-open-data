@@ -1,0 +1,107 @@
+{
+ "schema": "lifesavinglab.hypothesis.v1",
+ "id": "national-plan",
+ "branch": "s-govern",
+ "order": 1,
+ "title": "One owner, one plan",
+ "hypothesis": "If a country names a lead agency and adopts WHO’s seven-part package, measures stop falling between ministries.",
+ "why": "Drowning belongs to health, schools, fisheries, transport and disaster offices at once, so it can belong to none of them.",
+ "for": [
+  {
+   "t": "The first global strategy (November 2025) sets a goal of 35% fewer drownings by 2035.",
+   "basis": "source",
+   "src": [
+    "who-strategy-2025"
+   ]
+  },
+  {
+   "t": "WHO followed in July 2026 with seven strategies for governments.",
+   "basis": "source",
+   "src": [
+    "who-protect-2026"
+   ]
+  },
+  {
+   "t": "A plan can move money. The strategy describes a country where new political support unlocked 32 million US dollars of government funding for 16 districts.",
+   "basis": "source",
+   "src": [
+    "who-strategy-2025"
+   ]
+  }
+ ],
+ "against": [
+  {
+   "t": "Only 26% of countries that answered WHO report a national drowning strategy, and nothing read here links having one to fewer deaths.",
+   "basis": "ledger",
+   "ledger": [
+    "who-data-gaps"
+   ]
+  },
+  {
+   "t": "Owners can vanish. The US health agency’s drowning team was cut in 2025, as it was preparing to report what works.",
+   "basis": "source",
+   "src": [
+    "npr-2025"
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "t": "Bangladesh folded crèches and survival swimming into a national program in 2022.",
+   "basis": "source",
+   "src": [
+    "jhu-2025"
+   ]
+  }
+ ],
+ "watch": [
+  {
+   "name": "Public scorecard",
+   "stage": "idea",
+   "what": "Each country against the seven strategies, from public documents, with blanks left blank.",
+   "basis": "proposed"
+  }
+ ],
+ "kill": "After five years, countries with a plan show the same trend as similar countries without.",
+ "next": {
+  "move": "Score three countries from public documents and publish the blanks.",
+  "who": "Three assistants on different models, one person to settle differences",
+  "when": "One month",
+  "window": "90d",
+  "cost": {
+   "low": 0,
+   "high": 0
+  },
+  "stop": "Documents are too thin to score."
+ },
+ "evidence": {
+  "level": 0,
+  "direction": "for",
+  "note": "A plan is an input. Its effect on deaths was not read here."
+ },
+ "reach": {
+  "band": null,
+  "basis": "Works through all five gates."
+ },
+ "multiplies": [
+  "g1",
+  "g2",
+  "g3",
+  "g4",
+  "g5"
+ ],
+ "lane": "prove",
+ "lab": "support",
+ "ages": [
+  "0-4",
+  "5-14",
+  "15-29",
+  "30+"
+ ],
+ "protect": [],
+ "review": {
+  "state": "draft",
+  "by": null,
+  "on": null
+ }
+}

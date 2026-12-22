@@ -1,0 +1,104 @@
+{
+ "schema": "lifesavinglab.hypothesis.v1",
+ "id": "wear-laws",
+ "branch": "g3-worn",
+ "order": 1,
+ "title": "Wear it, by rule: life jackets on small boats",
+ "hypothesis": "If people on small boats must wear a life jacket, not just carry one, most will, and boating drownings fall by about half or more.",
+ "why": "A jacket in a locker keeps the locker afloat. A capsize gives no time to put one on.",
+ "for": [
+  {
+   "t": "Boaters who wore one drowned at about half the rate of those who did not (risk ratio 0.51, 0.35–0.74).",
+   "basis": "ledger",
+   "ledger": [
+    "cummings-pfd-2011"
+   ]
+  },
+  {
+   "t": "Victoria, Australia went from 59 recreational boating drownings in 1998–2004 to 16 in 2005–2010, after wear became the law.",
+   "basis": "source",
+   "src": [
+    "law-scoping-2026"
+   ]
+  },
+  {
+   "t": "On US Army Corps lakes that required it, adult wear went from 13.7% to 75.6% in a year and was still 68.1% in year three.",
+   "basis": "source",
+   "src": [
+    "usnwsap-wear"
+   ]
+  }
+ ],
+ "against": [
+  {
+   "t": "The study’s authors warn of possible bias, because many boats had to be left out.",
+   "basis": "ledger",
+   "ledger": [
+    "cummings-pfd-2011"
+   ]
+  },
+  {
+   "t": "Before-and-after counts can hide a fall in boating. No study read here had a randomized comparison.",
+   "basis": "reasoned"
+  }
+ ],
+ "practice": [
+  {
+   "t": "New South Wales: drownings among rock fishers fell 43.5% after wear was required.",
+   "basis": "source",
+   "src": [
+    "rockfish-2024"
+   ]
+  }
+ ],
+ "watch": [
+  {
+   "name": "Jackets that pass for clothing",
+   "stage": "in use",
+   "what": "Slim inflatables that people forget they have on.",
+   "basis": "lead"
+  },
+  {
+   "name": "Count wear, not press releases",
+   "stage": "idea",
+   "what": "A ramp camera that counts jackets and stores no faces, so a rule can be judged by what people do.",
+   "basis": "proposed"
+  }
+ ],
+ "kill": "A state that requires wear shows no fall in drownings per registered boat after three years, against two matched states.",
+ "next": {
+  "move": "Write a two-page evidence brief on wear rules for Maine and New Hampshire, including the best objections from boaters.",
+  "who": "The Lab, as information and not as lobbying",
+  "when": "30 days",
+  "window": "30d",
+  "cost": {
+   "low": 0,
+   "high": 0
+  },
+  "stop": "Both states already have the evidence on file."
+ },
+ "evidence": {
+  "level": 3,
+  "direction": "for",
+  "note": "A matched cohort and several before-and-after studies agree."
+ },
+ "reach": {
+  "band": 2,
+  "basis": "365 drownings in US recreational boating in 2024. Small passenger and working boats elsewhere are uncounted."
+ },
+ "lane": "scale",
+ "lab": "support",
+ "ages": [
+  "5-14",
+  "15-29",
+  "30+"
+ ],
+ "protect": [
+  "T1"
+ ],
+ "review": {
+  "state": "draft",
+  "by": null,
+  "on": null
+ }
+}

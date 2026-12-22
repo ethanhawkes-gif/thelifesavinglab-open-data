@@ -1,0 +1,92 @@
+{
+ "schema": "lifesavinglab.hypothesis.v1",
+ "id": "sar-capacity",
+ "branch": "g4-reach",
+ "order": 4,
+ "title": "Boats and crews close enough to matter",
+ "hypothesis": "If rescue boats and trained volunteers are stationed where small boats actually get into trouble, help arrives while people are still afloat.",
+ "why": "With flotation, cold water leaves about an hour. A station further away than that is too far.",
+ "for": [
+  {
+   "t": "The US Coast Guard counts 5,892 lives saved in fiscal 2024.",
+   "basis": "ledger",
+   "ledger": [
+    "uscg-sar-fy2024"
+   ]
+  },
+  {
+   "t": "The British and Irish lifeboat service counts 147,096 since 1824.",
+   "basis": "ledger",
+   "ledger": [
+    "rnli-lives-saved"
+   ]
+  }
+ ],
+ "against": [
+  {
+   "t": "Each service uses its own definition of a life saved. Neither says what would have happened without it.",
+   "basis": "ledger",
+   "ledger": [
+    "uscg-sar-fy2024",
+    "rnli-lives-saved"
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "t": "Fisher-run rescue crews and volunteer lifeboats.",
+   "basis": "lead"
+  },
+  {
+   "t": "Brazil’s May 2024 floods: 3,145 firefighters from one state report bringing out 42,133 people.",
+   "basis": "source",
+   "src": [
+    "wcdp-2025"
+   ],
+   "at": "p. 286"
+  }
+ ],
+ "watch": [
+  {
+   "name": "Nearest boat gets the call",
+   "stage": "in use",
+   "what": "Alert the closest vessel first, whoever it belongs to.",
+   "basis": "lead"
+  }
+ ],
+ "kill": "Response times fall and the share of people found alive does not change.",
+ "next": {
+  "move": "Record one number for every local rescue: minutes from alarm to reaching the person. The Lab’s register already has the field.",
+  "who": "Harbormasters and rescue crews, by invitation",
+  "when": "Start this spring",
+  "window": "90d",
+  "cost": {
+   "low": 0,
+   "high": 0
+  },
+  "stop": "No service will share it."
+ },
+ "evidence": {
+  "level": 2,
+  "direction": "for",
+  "note": "Large counts by the services themselves, without a comparison."
+ },
+ "reach": {
+  "band": 3,
+  "basis": "Small-boat and fishing deaths worldwide. A judgment."
+ },
+ "lane": "sustain",
+ "lab": "support",
+ "ages": [
+  "15-29",
+  "30+"
+ ],
+ "protect": [
+  "R"
+ ],
+ "review": {
+  "state": "draft",
+  "by": null,
+  "on": null
+ }
+}

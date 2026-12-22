@@ -1,0 +1,106 @@
+{
+ "schema": "lifesavinglab.hypothesis.v1",
+ "id": "ride-along",
+ "branch": "s-pay",
+ "order": 1,
+ "title": "Budgets that already exist",
+ "hypothesis": "If drowning measures ride on childcare, school, climate and fisheries budgets, they outlast any single grant.",
+ "why": "A grant ends. A childcare or school budget comes back every year.",
+ "for": [
+  {
+   "t": "WHO’s alliance asks treasuries to put drowning funds inside other sectors’ budgets.",
+   "basis": "source",
+   "src": [
+    "who-strategy-2025"
+   ]
+  },
+  {
+   "t": "WHO’s model puts the return on crèches and swim skills at about nine times the cost.",
+   "basis": "ledger",
+   "ledger": [
+    "who-investment-case"
+   ]
+  },
+  {
+   "t": "Home money can replace donors. One program on a 2025 panel saw national and provincial funding grow every year for five years as donor money tapered off.",
+   "basis": "source",
+   "src": [
+    "wcdp-2025"
+   ],
+   "at": "p. 90"
+  },
+  {
+   "t": "The bill is large. Child drowning has been costed at 617 million US dollars in Viet Nam.",
+   "basis": "source",
+   "src": [
+    "wcdp-2025"
+   ],
+   "at": "p. 181"
+  }
+ ],
+ "against": [
+  {
+   "t": "When the host budget shrinks, the rider goes first.",
+   "basis": "reasoned"
+  }
+ ],
+ "practice": [
+  {
+   "t": "Bangladesh’s national program, whose crèches also give mothers earning hours.",
+   "basis": "source",
+   "src": [
+    "jhu-2025"
+   ]
+  }
+ ],
+ "watch": [
+  {
+   "name": "Storm-warning money",
+   "stage": "idea",
+   "what": "Climate funds already pay for forecasts. Add landing-site flags and radios to the same grant.",
+   "basis": "proposed"
+  }
+ ],
+ "kill": "Two years after a donor leaves, fewer than half of the crèches are still open.",
+ "next": {
+  "move": "Find out what happened to crèches and lifeguard posts after past grants ended.",
+  "who": "An assistant for the search, a person for the calls",
+  "when": "Six weeks",
+  "window": "90d",
+  "cost": {
+   "low": 0,
+   "high": 0
+  },
+  "stop": "Nobody kept records."
+ },
+ "evidence": {
+  "level": 0,
+  "direction": "for",
+  "note": "Sensible, and untested in what was read here."
+ },
+ "reach": {
+  "band": null,
+  "basis": "Keeps every gate open for longer."
+ },
+ "multiplies": [
+  "g1",
+  "g2",
+  "g3",
+  "g4",
+  "g5"
+ ],
+ "lane": "prove",
+ "lab": "support",
+ "ages": [
+  "0-4",
+  "5-14",
+  "15-29",
+  "30+"
+ ],
+ "protect": [],
+ "review": {
+  "state": "draft",
+  "by": null,
+  "on": null
+ }
+}

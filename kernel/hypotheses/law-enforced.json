@@ -1,0 +1,88 @@
+{
+ "schema": "lifesavinglab.hypothesis.v1",
+ "id": "law-enforced",
+ "branch": "s-govern",
+ "order": 2,
+ "title": "Rules that are checked",
+ "hypothesis": "If a safety rule comes with inspection and a consequence, behavior changes. Without them, only the paperwork does.",
+ "why": "A rule changes the default for everyone, including people no campaign reaches. An unchecked rule slowly stops being one.",
+ "for": [
+  {
+   "t": "In one study, people were two to three times more likely to wear a life jacket where the law required it.",
+   "basis": "source",
+   "src": [
+    "law-scoping-2026"
+   ]
+  },
+  {
+   "t": "In Victoria, Australia, 64 of 80 pool deaths studied were at fences that broke the rules.",
+   "basis": "source",
+   "src": [
+    "law-scoping-2026"
+   ]
+  }
+ ],
+ "against": [
+  {
+   "t": "Fines land hardest on the poorest fishers and families.",
+   "basis": "reasoned"
+  }
+ ],
+ "practice": [
+  {
+   "t": "Pool checks tied to the sale of a house.",
+   "basis": "lead"
+  }
+ ],
+ "watch": [
+  {
+   "name": "First time, a jacket and not a fine",
+   "stage": "idea",
+   "what": "The officer hands over a jacket and logs it. The fine comes the second time.",
+   "basis": "proposed"
+  }
+ ],
+ "kill": "Places with the same rule and no checks do just as well.",
+ "next": {
+  "move": "Pair one rule with one count: jacket wear at a ramp before and after a month of dockside checks.",
+  "who": "A harbormaster or marine patrol, with students counting",
+  "when": "Summer 2027",
+  "window": "season",
+  "cost": {
+   "low": 0,
+   "high": 500
+  },
+  "stop": "Wear was already above 80%."
+ },
+ "evidence": {
+  "level": 2,
+  "direction": "for",
+  "note": "Several laws show changes in wear or deaths. The effect of checking was not separated out in what was read."
+ },
+ "reach": {
+  "band": null,
+  "basis": "Strengthens Gates 1, 2 and 3."
+ },
+ "multiplies": [
+  "g1",
+  "g2",
+  "g3"
+ ],
+ "lane": "scale",
+ "lab": "support",
+ "ages": [
+  "0-4",
+  "5-14",
+  "15-29",
+  "30+"
+ ],
+ "protect": [
+  "P",
+  "T1"
+ ],
+ "review": {
+  "state": "draft",
+  "by": null,
+  "on": null
+ }
+}

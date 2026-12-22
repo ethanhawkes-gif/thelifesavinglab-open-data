@@ -1,0 +1,116 @@
+{
+ "schema": "lifesavinglab.hypothesis.v1",
+ "id": "crew-training",
+ "branch": "g2-craft",
+ "order": 4,
+ "title": "A survival course, with drills, for every fishing crew",
+ "hypothesis": "If every fishing crew takes a hands-on survival course and then drills on its own boat, fewer fishers drown.",
+ "why": "What saves a crew has to happen in minutes and in the right order: see the trouble, call, suit up, launch, get people out. Under stress, people do what their hands have already done.",
+ "for": [
+  {
+   "t": "In Alaska, 1,518 people took a survival course of about 20 hours between 1991 and 1994. None of the 114 fishers who died in those years had taken it (P = 0.034).",
+   "basis": "source",
+   "src": [
+    "perkins-1995"
+   ]
+  },
+  {
+   "t": "Of the 64 boats that lost someone, none had a trained person aboard (P = 0.021).",
+   "basis": "source",
+   "src": [
+    "perkins-1995"
+   ]
+  },
+  {
+   "t": "Alaska’s fishing death rate fell 51% from 1990 to 2006, as rules brought in drills, suits, rafts and beacons.",
+   "basis": "source",
+   "src": [
+    "niosh-testimony-2007",
+    "niosh-97-163"
+   ]
+  }
+ ],
+ "against": [
+  {
+   "t": "Careful people may be the ones who sign up. The author says so, and could not test it.",
+   "basis": "source",
+   "src": [
+    "perkins-1995"
+   ]
+  },
+  {
+   "t": "Training, gear, beacons and rules arrived in the same years, so nobody can say how much was the training.",
+   "basis": "reasoned"
+  },
+  {
+   "t": "It is one state in the early 1990s. No later study with a comparison group turned up in this build.",
+   "basis": "gap"
+  }
+ ],
+ "practice": [
+  {
+   "t": "Iceland lost nobody at sea from 2017 to 2020. It lost 239 people between 1977 and 1997. The trade press credits a national training center opened in 1985.",
+   "basis": "source",
+   "src": [
+    "iceland-2021"
+   ]
+  },
+  {
+   "t": "A review of northern fishing nations reports lower death rates after training became compulsory on boats over 20 tons.",
+   "basis": "source",
+   "src": [
+    "fishing-rates-2014"
+   ]
+  }
+ ],
+ "watch": [
+  {
+   "name": "Trainers who come to your dock",
+   "stage": "in use",
+   "what": "The course is taught on the boat the crew works, with its own gear.",
+   "basis": "lead"
+  },
+  {
+   "name": "A monthly drill, called by phone",
+   "stage": "idea",
+   "what": "The phone calls a drill at random: man overboard, flooding, fire. The crew runs it, an assistant times it, the captain reviews it.",
+   "basis": "proposed"
+  }
+ ],
+ "kill": "Crews that took the course die as often as crews that did not, once fishery and boat size are matched.",
+ "next": {
+  "move": "Bring one hands-on survival course to local crews, run by a certified trainer. Six months later, count how many still drill.",
+  "who": "The Lab with a fishing-safety group",
+  "when": "This winter, while boats are hauled out",
+  "window": "90d",
+  "cost": {
+   "low": 0,
+   "high": 3000
+  },
+  "stop": "Fewer than eight fishers sign up."
+ },
+ "evidence": {
+  "level": 3,
+  "direction": "for",
+  "note": "One comparison of trained and untrained fishers. It is thirty years old, and trainees chose to come."
+ },
+ "reach": {
+  "band": 3,
+  "basis": "Fishing deaths are put at 24,000 to more than 100,000 a year. How many crews have been trained is not known."
+ },
+ "lane": "scale",
+ "lab": "lead",
+ "ages": [
+  "15-29",
+  "30+"
+ ],
+ "protect": [
+  "O",
+  "E"
+ ],
+ "review": {
+  "state": "draft",
+  "by": null,
+  "on": null
+ }
+}

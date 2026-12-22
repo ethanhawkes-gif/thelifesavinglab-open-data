@@ -1,0 +1,115 @@
+{
+ "schema": "lifesavinglab.hypothesis.v1",
+ "id": "drones",
+ "branch": "g4-reach",
+ "order": 2,
+ "title": "Drones and robots that deliver flotation",
+ "hypothesis": "If a drone or robot can put a float beside a person in under a minute, it beats a swimmer and buys time for the boat.",
+ "why": "A drone flies several times faster than anyone swims, and it cannot become the second victim.",
+ "for": [
+  {
+   "t": "In a Swedish simulation 100 meters out, a drone delivered a float in 30 seconds. Rescue swimmers took 65.",
+   "basis": "source",
+   "src": [
+    "drone-float-2017"
+   ]
+  },
+  {
+   "t": "In another, a drone found a submerged manikin in 47 seconds. A search party of 14 lifeguards took 4 minutes 34.",
+   "basis": "source",
+   "src": [
+    "drone-search-2017"
+   ]
+  },
+  {
+   "t": "In Japan, an automatic drone system cut the time to reach beachgoers by 49%.",
+   "basis": "source",
+   "src": [
+    "wcdp-2025"
+   ],
+   "at": "p. 273"
+  }
+ ],
+ "against": [
+  {
+   "t": "One study counted 26 seconds to get the drone ready but gave no set-up time for the lifeguards, so the race is not quite fair.",
+   "basis": "source",
+   "src": [
+    "drone-review-2024"
+   ]
+  },
+  {
+   "t": "Simulated victims do not panic. A real one may not see the float, or be able to hold it.",
+   "basis": "reasoned"
+  }
+ ],
+ "practice": [
+  {
+   "t": "Oak Island, North Carolina, which has no lifeguards, is reported to have made 17 saves in 60 rescue calls in 2024, by its own count.",
+   "basis": "source",
+   "src": [
+    "oak-island"
+   ]
+  }
+ ],
+ "watch": [
+  {
+   "name": "A jet-powered rescue board",
+   "stage": "in use",
+   "what": "A board that a lifeguard rides at up to 55 km an hour.",
+   "basis": "source",
+   "src": [
+    "wcdp-2025"
+   ],
+   "at": "p. 269"
+  },
+  {
+   "name": "A drone that lives at the beach",
+   "stage": "pilot",
+   "what": "Docked, flown remotely, launched by the emergency call.",
+   "basis": "lead"
+  },
+  {
+   "name": "Buoys that swim to you",
+   "stage": "in use",
+   "what": "Remote-controlled floats a person can hold while it tows them in.",
+   "basis": "lead"
+  }
+ ],
+ "kill": "In wind above 20 knots, or past 500 meters, the drone is no faster than a boat already on patrol.",
+ "next": {
+  "move": "At the June 2027 drill, time four ways to put flotation beside a manikin: thrown ring, boat, drone, surface robot. Start every clock at the alarm.",
+  "who": "The Lab with licensed operators",
+  "when": "June 2027",
+  "window": "june",
+  "cost": {
+   "low": 0,
+   "high": 0
+  },
+  "stop": "Wind or airspace grounds the drone. Report that too."
+ },
+ "evidence": {
+  "level": 1,
+  "direction": "for",
+  "note": "Simulations in good conditions, and one town’s own tally."
+ },
+ "reach": {
+  "band": 1,
+  "basis": "A judgment: only where an operator is minutes away."
+ },
+ "lane": "prove",
+ "lab": "lead",
+ "ages": [
+  "5-14",
+  "15-29",
+  "30+"
+ ],
+ "protect": [
+  "R"
+ ],
+ "review": {
+  "state": "draft",
+  "by": null,
+  "on": null
+ }
+}

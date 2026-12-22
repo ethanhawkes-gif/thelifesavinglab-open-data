@@ -1,0 +1,86 @@
+{
+ "schema": "lifesavinglab.hypothesis.v1",
+ "id": "stay-aboard",
+ "branch": "g2-footing",
+ "order": 1,
+ "title": "Stay aboard: deck layout, lines and an engine stop",
+ "hypothesis": "If working decks keep lines clear of feet and put an engine stop within reach, fewer fishers go over the side.",
+ "why": "A trap line runs out faster than a hand can react. The fall is a deck-design problem before it is a rescue problem.",
+ "for": [
+  {
+   "t": "204 US commercial fishers died after falling overboard between 2000 and 2016. East Coast lobster was among the leading fisheries, with 18.",
+   "basis": "source",
+   "src": [
+    "mmwr-2018"
+   ]
+  },
+  {
+   "t": "A sternman on a lobster boat was knocked overboard by a trap in 2016. He was wearing a vest, and he lived.",
+   "basis": "source",
+   "src": [
+    "niosh-164"
+   ]
+  }
+ ],
+ "against": [
+  {
+   "t": "No controlled study of deck changes with falls as the outcome turned up in this build.",
+   "basis": "gap"
+  }
+ ],
+ "practice": [
+  {
+   "t": "Dockside walk-throughs with the crew that works the deck, as fishing-safety groups run them.",
+   "basis": "lead"
+  }
+ ],
+ "watch": [
+  {
+   "name": "Wireless engine stop",
+   "stage": "in use",
+   "what": "The engine cuts when the wearer goes over the side. Common on sport boats, rare on working ones.",
+   "basis": "lead"
+  },
+  {
+   "name": "Photo walk-through",
+   "stage": "idea",
+   "what": "The captain photographs the deck, an assistant marks snag points, the captain decides.",
+   "basis": "proposed"
+  }
+ ],
+ "kill": "Crews with rope lockers and engine stops report as many falls and near-falls per trip as crews without.",
+ "next": {
+  "move": "Ask five lobster crews to log near-falls, not only falls, for one season. One tap per event.",
+  "who": "The Lab with five crews and a fishing-safety group",
+  "when": "One season",
+  "window": "season",
+  "cost": {
+   "low": 500,
+   "high": 2000
+  },
+  "stop": "Crews log nothing for a month."
+ },
+ "evidence": {
+  "level": 1,
+  "direction": "for",
+  "note": "Case files show how falls happen. Nobody has measured what prevents them, as far as this build found."
+ },
+ "reach": {
+  "band": 3,
+  "basis": "Fishing deaths are put at 24,000 to more than 100,000 a year. How many are falls overboard is not known."
+ },
+ "lane": "prove",
+ "lab": "lead",
+ "ages": [
+  "15-29",
+  "30+"
+ ],
+ "protect": [
+  "O"
+ ],
+ "review": {
+  "state": "draft",
+  "by": null,
+  "on": null
+ }
+}

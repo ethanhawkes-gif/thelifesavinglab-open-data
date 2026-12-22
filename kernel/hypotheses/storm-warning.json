@@ -1,0 +1,91 @@
+{
+ "schema": "lifesavinglab.hypothesis.v1",
+ "id": "storm-warning",
+ "branch": "g2-craft",
+ "order": 2,
+ "title": "Storm warnings small-boat fishers trust",
+ "hypothesis": "If small-boat fishers get a short local forecast they trust, in their own language, before they launch, fewer are caught by storms.",
+ "why": "An open boat has no margin in a squall. The whole decision is whether to go, and it is made on the beach.",
+ "for": [
+  {
+   "t": "Studies of the early-warning project on Lake Victoria credit it with about 30% fewer weather deaths, more than 300 a year.",
+   "basis": "source",
+   "src": [
+    "wmo-2025"
+   ]
+  }
+ ],
+ "against": [
+  {
+   "t": "The project’s own paper calls that fall likely. It is an estimate, not a count before and after.",
+   "basis": "source",
+   "src": [
+    "highway-2021"
+   ]
+  },
+  {
+   "t": "When fishers there were surveyed, 92% used a mobile phone, but 4% had one that could receive internet alerts.",
+   "basis": "source",
+   "src": [
+    "phones-2017"
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "t": "Marine forecasts by radio, text and flags at the landing site, twice a day.",
+   "basis": "lead"
+  }
+ ],
+ "watch": [
+  {
+   "name": "Voice-note storm alerts",
+   "stage": "pilot",
+   "what": "Satellite storm tracking turned into a spoken warning in the local language.",
+   "basis": "lead"
+  },
+  {
+   "name": "Paid to stay ashore",
+   "stage": "idea",
+   "what": "A small automatic payment on storm days, so that a fisher does not have to choose between the squall and supper.",
+   "basis": "proposed"
+  }
+ ],
+ "kill": "Landing sites with warnings launch as many boats into forecast storms as sites without.",
+ "next": {
+  "move": "Count launches on warning days at two landing sites, one with flags and one without.",
+  "who": "A lakeside university with the fisheries office",
+  "when": "One storm season",
+  "window": "year",
+  "cost": {
+   "low": 5000,
+   "high": 20000
+  },
+  "stop": "Too few storm days to compare."
+ },
+ "evidence": {
+  "level": 2,
+  "direction": "for",
+  "note": "One large project, with a modeled effect."
+ },
+ "reach": {
+  "band": 2,
+  "basis": "Up to 1,000 weather deaths a year on Lake Victoria alone, by the project’s estimate. World total unknown."
+ },
+ "lane": "prove",
+ "lab": "support",
+ "ages": [
+  "15-29",
+  "30+"
+ ],
+ "protect": [
+  "O",
+  "T1",
+  "T2"
+ ],
+ "review": {
+  "state": "draft",
+  "by": null,
+  "on": null
+ }
+}

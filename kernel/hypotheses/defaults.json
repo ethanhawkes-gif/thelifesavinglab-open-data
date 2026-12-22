@@ -1,0 +1,82 @@
+{
+ "schema": "lifesavinglab.hypothesis.v1",
+ "id": "defaults",
+ "branch": "s-deliver",
+ "order": 1,
+ "title": "Defaults before slogans",
+ "hypothesis": "If the safe choice is what happens when nobody decides, such as a jacket on before the key is handed over, behavior changes more than any message can manage.",
+ "why": "Attention is scarce at the water. A default needs none.",
+ "for": [
+  {
+   "t": "A rule took adult jacket wear on US Army Corps lakes from 13.7% to 75.6%. A campaign in California took wear from 8.5% to 12.1%, and it slid back.",
+   "basis": "source",
+   "src": [
+    "usnwsap-wear",
+    "law-scoping-2026"
+   ]
+  }
+ ],
+ "against": [
+  {
+   "t": "Different places, years and boaters. That is a contrast, not an experiment.",
+   "basis": "reasoned"
+  }
+ ],
+ "practice": [
+  {
+   "t": "Rental docks that hand over the key when everyone’s jacket is on.",
+   "basis": "lead"
+  }
+ ],
+ "watch": [
+  {
+   "name": "No jacket, no start",
+   "stage": "idea",
+   "what": "The engine stays off until the jackets aboard check in, with a manual override.",
+   "basis": "proposed"
+  }
+ ],
+ "kill": "Where rental days are assigned by lot, jacket-first handover leaves wear at the breakwater unchanged.",
+ "next": {
+  "move": "Ten rental weekends, assigned by lot: jacket on before the key, or the usual leaflet. Count jackets at the breakwater.",
+  "who": "The Lab with one kayak or boat outfitter",
+  "when": "Summer 2027",
+  "window": "season",
+  "cost": {
+   "low": 0,
+   "high": 500
+  },
+  "stop": "Everyone already wears one."
+ },
+ "evidence": {
+  "level": 2,
+  "direction": "for",
+  "note": "Strong on behavior, by contrast between places."
+ },
+ "reach": {
+  "band": null,
+  "basis": "Strengthens Gates 1, 2 and 3."
+ },
+ "multiplies": [
+  "g1",
+  "g2",
+  "g3"
+ ],
+ "lane": "prove",
+ "lab": "lead",
+ "ages": [
+  "0-4",
+  "5-14",
+  "15-29",
+  "30+"
+ ],
+ "protect": [
+  "E",
+  "T1"
+ ],
+ "review": {
+  "state": "draft",
+  "by": null,
+  "on": null
+ }
+}

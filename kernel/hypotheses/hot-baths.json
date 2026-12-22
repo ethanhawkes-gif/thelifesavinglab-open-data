@@ -1,0 +1,107 @@
+{
+ "schema": "lifesavinglab.hypothesis.v1",
+ "id": "hot-baths",
+ "branch": "g2-body",
+ "order": 3,
+ "title": "Older adults and the hot bath",
+ "hypothesis": "If bathing is made safer for older adults on cold days, with a warmer room, cooler water and someone checking, bathtub deaths fall steeply.",
+ "why": "A hot bath in a cold house can drop blood pressure. A person who faints in a chair wakes up. A person who faints in a bath may not.",
+ "for": [
+  {
+   "t": "Japan counted 6,909 bathtub drownings in 2023. Among people 65 and older, nearly three times as many died this way as in traffic (6,073 against 2,116).",
+   "basis": "source",
+   "src": [
+    "japan-bath-2023"
+   ]
+  },
+  {
+   "t": "Risk there peaked when the day’s average temperature was 1.8 °C, with a relative risk of 9.7.",
+   "basis": "source",
+   "src": [
+    "japan-bath-temp"
+   ]
+  },
+  {
+   "t": "In Canada, bathtubs account for 15% of unintentional drowning deaths.",
+   "basis": "ledger",
+   "ledger": [
+    "canada-location-bathtubs-2018-22"
+   ]
+  }
+ ],
+ "against": [
+  {
+   "t": "This is stubborn: Japan’s bathtub rate for older adults held steady from 1995 to 2014.",
+   "basis": "source",
+   "src": [
+    "japan-older-2018"
+   ]
+  },
+  {
+   "t": "Some of these are heart deaths that happen in a bath. Water safety will not reach those.",
+   "basis": "reasoned"
+  },
+  {
+   "t": "No tested prevention program turned up in this build.",
+   "basis": "gap"
+  }
+ ],
+ "practice": [
+  {
+   "t": "Public advice in Japan: warm the bathroom first, keep the water cooler, tell someone before you bathe.",
+   "basis": "lead"
+  }
+ ],
+ "watch": [
+  {
+   "name": "Bath-risk forecast",
+   "stage": "prototype",
+   "what": "A 2025 model predicts bathtub deaths by day and proposes warnings on the weather report.",
+   "basis": "source",
+   "src": [
+    "japan-bath-forecast"
+   ]
+  },
+  {
+   "name": "A bath that notices",
+   "stage": "prototype",
+   "what": "A sensor that sounds, then drains, when movement stops.",
+   "basis": "lead"
+  }
+ ],
+ "kill": "Over three winters, homes with heated bathrooms or bath alarms lose as many people as matched homes.",
+ "next": {
+  "move": "Show the gap first: the Lab’s tree has no leaf for adults at home. Add one, then look for a Japanese partner who holds outcome data.",
+  "who": "The Lab for the leaf, a partner for the trial",
+  "when": "The leaf in a month",
+  "window": "30d",
+  "cost": {
+   "low": 0,
+   "high": 0
+  },
+  "stop": "A partner shows that a tested program already exists. Then copy it."
+ },
+ "evidence": {
+  "level": 1,
+  "direction": "for",
+  "note": "The danger is well measured. Nothing read here tests a remedy."
+ },
+ "reach": {
+  "band": 2,
+  "basis": "6,909 in Japan alone in 2023."
+ },
+ "lane": "invent",
+ "lab": "support",
+ "ages": [
+  "30+"
+ ],
+ "protect": [
+  "P",
+  "E"
+ ],
+ "review": {
+  "state": "draft",
+  "by": null,
+  "on": null
+ }
+}

@@ -1,0 +1,81 @@
+{
+ "schema": "lifesavinglab.hypothesis.v1",
+ "id": "everyday-float",
+ "branch": "g3-hold",
+ "order": 1,
+ "title": "Something that floats, for people who will never own a jacket",
+ "hypothesis": "If everyday things people already carry are chosen or altered to float, people with no life jacket still have something to hold.",
+ "why": "One liter of trapped air lifts about one kilogram. A sealed 20-liter can lifts far more than it takes to keep one mouth clear of the water, and many homes own one.",
+ "for": [
+  {
+   "t": "Archimedes: a sealed 20-liter can gives about 19 kilograms of lift.",
+   "basis": "reasoned"
+  }
+ ],
+ "against": [
+  {
+   "t": "A round, wet can is hard to hold. None of this has outcome evidence, and a bad float gives false confidence.",
+   "basis": "reasoned"
+  }
+ ],
+ "practice": [
+  {
+   "t": "Jerrycan and bottle floats taught in community programs in Asia and Africa.",
+   "basis": "lead"
+  }
+ ],
+ "watch": [
+  {
+   "name": "The school bag that floats",
+   "stage": "prototype",
+   "what": "A sealed liner for children who cross water to get to class.",
+   "basis": "lead"
+  },
+  {
+   "name": "A suit that senses trouble",
+   "stage": "prototype",
+   "what": "A 2026 preprint pairs underwater muscle sensing with emergency buoyancy.",
+   "basis": "source",
+   "src": [
+    "mmg-2026"
+   ]
+  }
+ ],
+ "kill": "In a pool, with certified instructors and lifeguards beside them, adults who cannot swim fail to keep hold and stay clear for five minutes.",
+ "next": {
+  "move": "Bench-test ten common objects with a weighted manikin: how much lift, how easy to grip, how long before it floods. Publish one picture sheet.",
+  "who": "The June 2027 students",
+  "when": "One day",
+  "window": "june",
+  "cost": {
+   "low": 100,
+   "high": 300
+  },
+  "stop": "Nothing common beats a cheap foam jacket on price and grip."
+ },
+ "evidence": {
+  "level": 1,
+  "direction": "for",
+  "note": "Physics only."
+ },
+ "reach": {
+  "band": null,
+  "basis": "Passengers, pupils and fishers without jackets are not counted anywhere we read."
+ },
+ "lane": "invent",
+ "lab": "lead",
+ "ages": [
+  "5-14",
+  "15-29",
+  "30+"
+ ],
+ "protect": [
+  "T1",
+  "O"
+ ],
+ "review": {
+  "state": "draft",
+  "by": null,
+  "on": null
+ }
+}
