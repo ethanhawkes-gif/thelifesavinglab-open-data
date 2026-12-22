@@ -1,8 +1,8 @@
 {
  "schema": "lifesavinglab.watch.queue.v1",
- "generated": "2026-12-22T01:39:22.754Z",
+ "generated": "2026-12-22T09:13:07.840Z",
  "counts": {
-  "reported": 3122,
+  "reported": 3125,
   "read": 0,
   "row-written": 0,
   "matched": 0,
@@ -11,6 +11,48 @@
   "held": 40
  },
  "items": [
+  {
+   "id": "d0d3c5f8fa81af74",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSEpEeGN3SGFKdnNpTDJHRC1ycXFyWkZucUNvaEdlWVlOTlphYmhhOEZkVjRTUjdoeGtlLUctUnZFWkxGZGdEZmVSdlltbEpEWkVETEJyWEZTc2lsMXZtbmdQbzZ4NXowdEdSNDBGbHhHcHdDaUxTY0lMYklyRlNUOGxIMXNVQUFKZXV0ZGNHaVBSWjZPYWp1YWJ2YjZuUQ?oc=5",
+   "source": "gnews-us",
+   "source_kind": "press",
+   "region": "United States",
+   "kind": "drowning-reported",
+   "published": "2026-12-22T08:00:43.000Z",
+   "first_seen": "2026-12-22T09:13:07.840Z",
+   "stage": "reported",
+   "title_sha256": "516728980299d9b4d87cbbd9ddd904e763dcf5afa3af98dc1895e57c250a292d",
+   "held": null,
+   "note": null
+  },
+  {
+   "id": "ebe4906deeb8ff54",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNOE5WVks3N2RYd3p6SjFqSFN0V19PUFQyaEhLdEVZc2dURUktbHhEU3RUTWprXzlyTEotalFBTmJ5MnE3d2xDYjEtaTE0ZGVDMEVvUTJxOFhoZ0stYm92Sm9MNTI2amNKOHpLbFlsRGlmcTRGRy16bTlqMWRSc003a3Z4RGdRVG41bFE?oc=5",
+   "source": "gnews-us",
+   "source_kind": "press",
+   "region": "United States",
+   "kind": "drowning-reported",
+   "published": "2026-12-22T05:42:44.000Z",
+   "first_seen": "2026-12-22T09:13:07.840Z",
+   "stage": "reported",
+   "title_sha256": "d85f6f2f7f7718aba572a559c2345cf6baff5c5307f7bc4e5a460f123d874705",
+   "held": null,
+   "note": null
+  },
+  {
+   "id": "0802929a8ea1c096",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE05T0otckthanA5cWUzQUdfOVN5amVBWTJTZWFJZEJNang0eVdzUGt0ZEhPYVVWWm5UaDJsb2s3VHFsemhQYzRJbDZRMnBnS1czWFdhQ0xnTGhmNFhEc3ZOLUxxdk9IVGQwbFY1dTlYQmt5d2J4RnFZ0gF8QVVfeXFMTnU3b25Ja3RFUHRxdzlEZHFoNW1XaGhXbk1CTlFJSzVPLUVuUC1lZ3ZJLXhrS2pJaEQyOXQ3NHpoZG9QMV9lVnNjdGRZdDlHQlRfX2FUb05FQTM5azJBd25hTmF0dUN2UG1WMzhER1l4UVdqd0w4Qm8tQUh2dw?oc=5",
+   "source": "gnews-us",
+   "source_kind": "press",
+   "region": "United States",
+   "kind": "drowning-reported",
+   "published": "2026-12-22T01:39:23.000Z",
+   "first_seen": "2026-12-22T09:13:07.840Z",
+   "stage": "reported",
+   "title_sha256": "feed302bda103ff576499abadbf616c1bf80d3075dd1dc11f79949cf8a7d3447",
+   "held": null,
+   "note": null
+  },
   {
    "id": "d6148ccc1b596e4e",
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUTJNdEVLc1JsOUpuODJrb1liQXhFamxqcHpQZU83QnlGNlBneUtST00xbWtfYWd4VjREeXJ4WFY2anlrZXNaYzdpNU5Wd0xOamZVMkIwVlBtbl9YSFV6YlNhRy0tQTY3WnBQNzh6MXNUcHVfRlZaQ2N0aWY1MnhjLXVHZmw3ZlU?oc=5",
@@ -43802,6 +43844,40 @@
  ],
  "runs": [
   {
+   "at": "2026-12-22T09:13:07.840Z",
+   "sources": {
+    "rnli-news": {
+     "ok": false,
+     "error": "HTTP 403"
+    },
+    "uscg-d7-govdelivery": {
+     "ok": true,
+     "items": 100,
+     "matched": 29,
+     "added": 0
+    },
+    "gnews-us": {
+     "ok": true,
+     "items": 100,
+     "matched": 92,
+     "added": 9
+    },
+    "gnews-world": {
+     "ok": true,
+     "items": 100,
+     "matched": 93,
+     "added": 4
+    },
+    "bing-news": {
+     "ok": true,
+     "items": 0,
+     "matched": 0,
+     "added": 0
+    }
+   },
+   "added": 13
+  },
+  {
    "at": "2026-12-22T01:39:22.754Z",
    "sources": {
     "rnli-news": {
@@ -49470,40 +49546,6 @@
     }
    },
    "added": 13
-  },
-  {
-   "at": "2026-10-27T23:51:07.818Z",
-   "sources": {
-    "rnli-news": {
-     "ok": false,
-     "error": "HTTP 403"
-    },
-    "uscg-d7-govdelivery": {
-     "ok": true,
-     "items": 100,
-     "matched": 33,
-     "added": 0
-    },
-    "gnews-us": {
-     "ok": true,
-     "items": 100,
-     "matched": 91,
-     "added": 18
-    },
-    "gnews-world": {
-     "ok": true,
-     "items": 61,
-     "matched": 53,
-     "added": 2
-    },
-    "bing-news": {
-     "ok": true,
-     "items": 0,
-     "matched": 0,
-     "added": 0
-    }
-   },
-   "added": 20
   }
  ]
 }
