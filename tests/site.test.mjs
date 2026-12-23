@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
+import { items, render } from '../site/innovation.mjs';
 import { designFiles } from '../site/cinematic.mjs';
 import * as site from '../site/worker.mjs';
 const { default: worker, serveMap } = site; const MAP_ORIGIN = 'https://drowning-watch.vercel.app';
@@ -67,4 +68,17 @@ test('the site build publishes the kernel page with its data, and the agents\u20
 
 test('the Worker exports only functions besides its handler: Cloudflare refuses to start one that exports anything else', () => {
   for (const [name, v] of Object.entries(site)) if (name !== 'default') assert.equal(typeof v, 'function', `${name} must not be exported`);
+});
+
+test('the map, the hypothesis tree and the innovation scan are in the top navigation of every public page', async () => {
+  const nav = (h) => h.match(/<nav class="primary-nav"[\s\S]*?<\/nav>/)[0];
+  for (const f of (await designFiles()).filter((n) => /^[^/]+\.html$/.test(n))) { const h = nav(await readFile(`site/design/${f}`, 'utf8')); for (const u of ['map/', 'kernel.html#tree', 'innovation.html']) assert.ok(h.includes(`href="${u}"`), `${f} lacks ${u}`); }
+  const k = await readFile('kernel/kernel.html', 'utf8'); for (const u of ['/map/', '#tree', '/innovation.html']) assert.ok(k.includes(`href="${u}"`), `kernel lacks ${u}`);
+});
+
+test('the innovation scan shows every watch item once and says which ones have no source', async () => {
+  const k = JSON.parse(await readFile('kernel/kernel.json', 'utf8')), all = items(k), h = render(k, await readFile('site/design/about.html', 'utf8'));
+  assert.ok(all.length > 50); assert.equal(h.split('class="scan-card"').length - 1, all.length);
+  assert.equal(h.split('data-src="1"').length - 1, all.filter((w) => w.basis === 'source').length); assert.equal(h.split('Unchecked lead').length - 1, all.filter((w) => w.basis === 'lead').length);
+  assert.match(h, /no rescue professional has reviewed it/); assert.equal(h.split('aria-current="page"').length - 1, 1);
 });
