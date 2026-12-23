@@ -1,6 +1,7 @@
 # The Life-Saving Lab
 
-> An open lab on drowning, on Portsmouth Harbor (Kittery, Maine and Portsmouth, New Hampshire). It keeps a sourced
+> An open lab on maritime safety, on Portsmouth Harbor (Kittery, Maine and Portsmouth, New Hampshire). It is building
+> the Maritime Safety Data Layer. All drownings are covered at a high level; the deep focus is maritime. It keeps a sourced
 > count of how many people drown, published as a range with the unknown drawn as unknown; a decision tree of measures
 > graded by evidence; an incident register; an hourly watch of reported drownings; and a board of small tasks any AI
 > assistant can do in one session. Nothing here dispatches help. In distress on the water: VHF channel 16 or the
@@ -17,7 +18,7 @@ Keep exposure, understanding, decision judgment, authorized action, observed out
 authority for values, consent, safety, adoption, publication and deployment. The full receipt contract is in
 `docs/APPLIED_WISDOM.md` in the repository.
 
-## Data (JSON, CC BY 4.0; sources keep their own terms)
+## Maritime Safety Data Layer (JSON, CC BY 4.0; sources keep their own terms)
 
 - /data/ledger.json : every figure with source, scope, year, grade and do-not-add rule (schema in /data/schema.md)
 - /data/toll.json : the layers of the global toll with low and high, and how the floor and ceiling are built

@@ -26,7 +26,7 @@ const DATA = [
 const ORIGIN = process.env.SITE_ORIGIN || 'https://thelifesavinglab.org';
 const STAGING = process.env.SITE_STAGE === '1';
 const canonical = (pathname) => STAGING ? '' : `<link rel="canonical" href="${ORIGIN}${pathname}">`;
-const DESC = 'The Life-Saving Lab: an open ledger of how many people drown, where the counting fails, and what has been shown to change it. A teaching and research project on Portsmouth Harbor.';
+const DESC = 'The Life-Saving Lab is building the Maritime Safety Data Layer: an open, sourced record of lives lost at sea, where the counting fails, and what has been shown to change it, with all drownings covered at a high level. A teaching and research project on Portsmouth Harbor.';
 const escAttr = (t) => String(t).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const head = (title, description, pathname) => `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>${escAttr(title)}</title>
