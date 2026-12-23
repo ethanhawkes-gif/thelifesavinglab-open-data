@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import { items, render } from '../site/innovation.mjs';
 import { designFiles } from '../site/cinematic.mjs';
+import * as agents from '../site/agents.mjs';
 import * as site from '../site/worker.mjs';
 const { default: worker, serveMap } = site; const MAP_ORIGIN = 'https://drowning-watch.vercel.app';
 
@@ -86,4 +87,13 @@ test('the innovation scan shows every watch item once and says which ones have n
 test('search engines may list every public page (Ethan, Dec 23 2026), and each names its own address', async () => {
   for (const f of (await designFiles()).filter((n) => /^[^/]+\.html$/.test(n))) { const h = await readFile(`site/design/${f}`, 'utf8'); assert.doesNotMatch(h, /noindex/, f); assert.ok(h.includes(`<link rel="canonical" href="https://thelifesavinglab.org/${f === 'index.html' ? '' : f}">`), f); }
   const k = JSON.parse(await readFile('kernel/kernel.json', 'utf8')), i = render(k, await readFile('site/design/about.html', 'utf8')); assert.match(i, /canonical" href="https:\/\/thelifesavinglab\.org\/innovation\.html"/); assert.match(i, /no rescue professional has reviewed it/);
+});
+
+test('the agents\u2019 front door is built from the data, publishes each schema at its own $id, and claims nothing that is not live', async () => {
+  const d = await agents.load('.'), m = agents.manifest(d), h = agents.render(d, await readFile('site/design/about.html', 'utf8'));
+  for (const [from, to] of agents.SCHEMAS) assert.equal(JSON.parse(await readFile(from, 'utf8')).$id, `https://thelifesavinglab.org/${to}`, `${from} $id`);
+  assert.ok(m.files.find((f) => f.path === '/data/ledger.json').what.includes(String(d.ledger.rows.length)));
+  assert.ok(m.not_live.some((x) => x.thing.includes('/v1/bundles'))); assert.match(m.starter_prompt, /VHF channel 16/);
+  assert.match(h, /Not an emergency service/); assert.match(h, /canonical" href="https:\/\/thelifesavinglab\.org\/agents\.html"/); assert.equal(h.split('aria-current="page"').length - 1, 0); assert.doesNotMatch(h, /undefined|NaN/);
+  const llms = await readFile('site/src/llms.txt', 'utf8'); assert.match(llms, /\/agents\.json/); assert.doesNotMatch(llms, /#lend|staging candidate/);
 });
