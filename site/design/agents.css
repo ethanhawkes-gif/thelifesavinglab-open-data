@@ -1,0 +1,15 @@
+/* For agents (/agents.html, built by site/agents.mjs) */
+.room-agents .band h3 { margin-top: 28px; }
+.agent-prompt { margin: 18px 0 0; padding: 18px 20px; max-width: 100%; overflow-x: auto; white-space: pre-wrap; word-break: break-word; font: 400 .92rem/1.55 var(--font-mono, "JetBrains Mono", monospace); color: var(--fg-primary); background: var(--bg-panel-solid); border: 1px solid var(--ledger-rule); border-left: 3px solid var(--signal-orange); border-radius: 2px; }
+[data-mode="chart"] .agent-prompt { background: var(--chart-white); }
+.agent-rules { display: grid; gap: 12px; margin: 18px 0 0; padding-left: 22px; }
+.agent-rules strong { display: block; color: var(--fg-primary); }
+.agent-files { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr)); gap: 16px 24px; margin: 24px 0 0; padding: 0; list-style: none; }
+.agent-files li { min-width: 0; border-top: 1px solid var(--ledger-rule); padding-top: 12px; overflow-wrap: anywhere; }
+.agent-files p { margin: 0 0 6px; }
+.agent-files .badge { margin-left: 6px; vertical-align: middle; }
+.agent-dl { display: grid; gap: 10px; margin: 12px 0 0; }
+.agent-dl div { display: grid; grid-template-columns: minmax(7rem, 12rem) 1fr; gap: 4px 16px; border-top: 1px solid var(--ledger-rule); padding-top: 8px; }
+.agent-dl dt { font-weight: 600; color: var(--fg-primary); }
+.agent-dl dd { margin: 0; color: var(--fg-secondary); }
+@media (max-width: 640px) { .agent-dl div { grid-template-columns: 1fr; } }
