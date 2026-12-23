@@ -40,6 +40,7 @@ export function render(kernel, shell) {
   let h = shell.slice(0, a) + main + shell.slice(b);
   h = swap(h, /<title>.*?<\/title>/, '<title>Frontier Innovation Scan — The Lifesaving Lab</title>');
   h = swap(h, /<meta name="description" content="[^"]*">/, `<meta name="description" content="${all.length} tools, pilots and ideas that might prevent a drowning, each tied to the hypothesis it would test and labeled by how far along it is.">`);
+  h = swap(h, /<link rel="canonical" href="[^"]*">/, '<link rel="canonical" href="https://thelifesavinglab.org/innovation.html">');
   h = swap(h, /<link rel="stylesheet" href="about\.css">/, '<link rel="stylesheet" href="innovation.css">');
   h = swap(h, /<body class="room room-about">/, '<body class="room room-innovation">');
   h = swap(h, / aria-current="page">About</, '>About<');

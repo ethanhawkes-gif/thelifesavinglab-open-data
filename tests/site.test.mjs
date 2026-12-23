@@ -82,3 +82,8 @@ test('the innovation scan shows every watch item once and says which ones have n
   assert.equal(h.split('data-src="1"').length - 1, all.filter((w) => w.basis === 'source').length); assert.equal(h.split('Unchecked lead').length - 1, all.filter((w) => w.basis === 'lead').length);
   assert.match(h, /no rescue professional has reviewed it/); assert.equal(h.split('aria-current="page"').length - 1, 1);
 });
+
+test('search engines may list every public page (Ethan, Dec 23 2026), and each names its own address', async () => {
+  for (const f of (await designFiles()).filter((n) => /^[^/]+\.html$/.test(n))) { const h = await readFile(`site/design/${f}`, 'utf8'); assert.doesNotMatch(h, /noindex/, f); assert.ok(h.includes(`<link rel="canonical" href="https://thelifesavinglab.org/${f === 'index.html' ? '' : f}">`), f); }
+  const k = JSON.parse(await readFile('kernel/kernel.json', 'utf8')), i = render(k, await readFile('site/design/about.html', 'utf8')); assert.match(i, /canonical" href="https:\/\/thelifesavinglab\.org\/innovation\.html"/); assert.match(i, /no rescue professional has reviewed it/);
+});
