@@ -41,7 +41,11 @@ assets directory `site/dist`, custom domain `thelifesavinglab.org`). Two ways to
 What a deploy carries: the one-page app at `/`, the pages the previous site had (`/history/`, `/bridge/`, `/cohort/`,
 `/compact/`, `/stations/`), forwarding pages for its old addresses (`/chart`, `/bring`, `/sources`), the previous
 site's data file at its old address (`/data/drowning-estimates.json`), a `404.html`, `robots.txt`, `sitemap.txt`,
-`llms.txt`, and the data files under `/data/`.
+`llms.txt`, the data files under `/data/`, and the Drowning Prevention Kernel (`/kernel.html`, `/kernel.json`, with
+`/kernel` as a short address).
+
+The kernel is copied from `kernel/`, where it is built and checked. A change under `kernel/` alone does not deploy: run
+`deploy-site` by hand in GitHub Actions, or add `kernel/**` to the paths in that workflow.
 
 `.github/workflows/pages.yml` can publish the same build to GitHub Pages instead (set the repository's Pages source to
 "GitHub Actions" and the variable `PAGES_ENABLED` = `true`); it is a fallback, not the site of record.

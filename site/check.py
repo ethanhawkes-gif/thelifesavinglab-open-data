@@ -93,6 +93,17 @@ try:
                     if a['h1'] != 1 or a['jumps'] or a['img_no_alt'] or a['unnamed_buttons'] or a['unlabeled']: failures.append(f'/{name}/: a11y {json.dumps(a)}')
                     if not page.locator('#navlinks a').count(): failures.append(f'/{name}/: the masthead is missing')
                 if SHOTS: page.screenshot(path=os.path.join(DIST, 'shots', f'page-{name}-{width}.png'), full_page=True)
+            # The Drowning Prevention Kernel: one file from kernel/, with its own chrome. Its data is checked in tests/kernel.test.mjs.
+            page.goto(f'http://127.0.0.1:{PORT}/kernel.html'); page.wait_for_timeout(500)
+            if 'Drowning Prevention Kernel' not in page.title() or 'VHF channel 16 or 911' not in page.locator('body').inner_text(): failures.append(f'{width} /kernel.html: the page or its safety line did not render')
+            o = page.evaluate(OVERFLOW)
+            if o['sw'] > o['vw']: failures.append(f'{width} /kernel.html: horizontal scroll ({o["sw"]} > {o["vw"]}): {o["bad"]}')
+            if width == 1440:
+                c = page.evaluate(CONTRAST)
+                if c: failures.append(f'/kernel.html: low contrast: {json.dumps(c[:5])}')
+                a = page.evaluate(A11Y)
+                if a['h1'] != 1 or a['jumps'] or a['img_no_alt'] or a['unnamed_buttons'] or a['unlabeled']: failures.append(f'/kernel.html: a11y {json.dumps(a)}')
+            if SHOTS: page.screenshot(path=os.path.join(DIST, 'shots', f'kernel-{width}.png'), full_page=True)
             if errors: failures.append(f'{width}: console errors: {errors[:5]}')
             page.close()
         # Old addresses send the reader on.
@@ -123,5 +134,5 @@ finally:
     except OSError: pass
 
 for f in failures: print('FAIL', f)
-print(f'{len(ROUTES)} routes and {len(PAGES)} pages at two widths, {len(REDIRECTS)} redirects; {len(failures)} failure(s)')
+print(f'{len(ROUTES)} routes, {len(PAGES)} pages and the kernel at two widths, {len(REDIRECTS)} redirects; {len(failures)} failure(s)')
 sys.exit(1 if failures else 0)

@@ -44,3 +44,8 @@ test('the later changes to the live site are applied to the approved files, and 
   const photo = Buffer.from([0xff, 0xd8, 0x00]); assert.equal(sinceRelease('assets/hero-poster.jpg', photo), photo);
   assert.throws(() => sinceRelease('index.html', Buffer.from('<main></main>')), /must appear once, not 0/); assert.throws(() => sinceRelease('index.html', Buffer.from(old + old)), /must appear once, not 2/);
 });
+
+test('the site build publishes the kernel page with its data, and the agents\u2019 index points at both', async () => {
+  const build = await readFile('site/build.mjs', 'utf8'); const llms = await readFile('site/src/llms.txt', 'utf8');
+  for (const f of ['kernel.html', 'kernel.json']) { assert.ok(build.includes(`['kernel/${f}', '${f}']`), `build.mjs does not copy ${f}`); assert.ok(llms.includes(`/${f} `), `llms.txt does not name ${f}`); }
+});
