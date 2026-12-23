@@ -1,0 +1,237 @@
+/* Static reading rooms. The front door does not load this stylesheet. */
+.room { --plate: var(--glass-strong); --ledger-rule: var(--hairline-strong); }
+[data-mode="chart"] .room { --plate: var(--chart-white); --ledger-rule: var(--chart-rule); }
+.room .site-header { position: sticky; }
+[data-mode="chart"] .room .site-header { background: var(--chart-paper); backdrop-filter: none; }
+.room :where(main, section[id], a, button) { scroll-margin-top: 9rem; }
+.room .mode-toggle { overflow: visible; }
+.room .mode-toggle button:focus-visible { outline-offset: -2px; outline-color: currentColor; }
+@media (prefers-reduced-motion: reduce) {
+  .room *, .room *::before, .room *::after { transition: none !important; animation: none !important; transform: none !important; }
+}
+
+.room .interior-hero {
+  --scene: url("assets/harbor-contours.svg");
+  --crop: 85% 46%;
+  background: linear-gradient(90deg, var(--bg-page) 4%, rgba(8,20,30,.87) 45%, rgba(8,20,30,.08)),
+              var(--scene) var(--crop) / cover no-repeat, var(--harbor-slate-elev);
+  padding-block: clamp(36px,5vw,76px) 0;
+}
+[data-mode="chart"] .room .interior-hero {
+  background: linear-gradient(90deg, var(--chart-paper) 10%, rgba(237,242,245,.96) 46%, rgba(237,242,245,.48)),
+    url("assets/harbor-contours.svg") var(--crop) / cover, var(--chart-white);
+}
+.room .interior-hero > .grid-12 { row-gap: clamp(28px,4vw,60px); }
+.room .interior-hero .col-8 { grid-column: span 8; }
+.room .interior-hero h1 { max-width: 20ch; font-size: clamp(3rem,5.8vw,5.6rem); line-height: .98; }
+.room .breadcrumb { margin-bottom: 22px; gap: .55em; }
+.room .breadcrumb a { color: inherit; }
+.room .interior-hero .col-4 { grid-column: 1 / -1; }
+.room .interior-hero :is(.callout-box,.card-bordered) {
+  border: 0; border-top: 1px solid var(--ledger-rule); background: var(--plate);
+  display: grid; grid-template-columns: minmax(165px,1fr) 3fr; gap: var(--gutter);
+  align-items: baseline; padding: 20px 24px;
+}
+.room .interior-hero .callout-box p { max-width: 86ch; }
+.room .callout-box .datum-kicker::before { width: 12px; }
+.room .band { padding-block: clamp(40px,5.8vw,86px); }
+.room .band .datum-kicker { margin-bottom: 12px; }
+.room :is(.table-wrap,.module-slot,.note-box,.card,.card-bordered,.callout-box,.step-list li) {
+  border: 0; border-top: 1px solid var(--ledger-rule); border-radius: 0; box-shadow: none;
+}
+.room .band :is(.card,.card-bordered,.callout-box,.module-slot,.note-box,.step-list li) {
+  background: var(--bg-panel-solid); padding: clamp(16px,2vw,28px); justify-content: flex-start;
+}
+.room .table-wrap { background: transparent; }
+.room .card-bordered .table-wrap { border: 0; }
+.room .atlas-table { font-variant-numeric: tabular-nums; }
+.room .atlas-table thead { background: var(--bg-panel-solid); }
+.room .atlas-table td { line-height: 1.5; }
+.room .band .watch-list li { padding-block: 10px; border-bottom: 1px solid var(--ledger-rule); }
+.room .band .watch-list li::before { top: 1.23em; }
+.room .card-bordered:has(.text-link) { position: relative; }
+.room .card-bordered:has(.text-link)::before {
+  content: ""; position: absolute; inset: -1px 0 auto; height: 1px; background: var(--accent-eyebrow);
+  transform-origin: left; transform: scaleX(0); transition: transform .4s var(--ease-tide);
+}
+.room .card-bordered:has(.text-link):is(:hover,:focus-within)::before { transform: scaleX(1); }
+.room .text-link { align-self: start; margin-top: auto; }
+.room .step-list { gap: 1px; }
+.room .step-list .step-num { color: var(--accent-eyebrow); }
+.room .btn:focus-visible { transform: translateY(-1px); }
+@media (max-width:780px) {
+  .room .interior-hero { padding-top: 28px; }
+  .room .interior-hero .col-8 { grid-column: 1 / -1; }
+  .room .interior-hero { background-size: auto, auto 430px; background-position: center, 64% top; }
+  .room .interior-hero h1 { font-size: clamp(2.6rem,10.5vw,4.2rem); }
+  .room .interior-hero :is(.callout-box,.card-bordered) { grid-template-columns: 1fr; gap: 10px; padding: 16px; }
+  .room .atlas-table :is(th,td) { overflow-wrap: anywhere; padding: 10px 7px; }
+  .room :where(main, section[id], a, button) { scroll-margin-top: 12rem; }
+}
+
+.room .cell-label { display: none; }
+.room .module-source summary {
+  cursor: pointer; color: var(--accent-eyebrow); font: 500 .74rem/1.6 var(--font-mono);
+}
+.room .module-source[open] summary { margin-bottom: 12px; }
+.room .module-source summary:focus-visible { outline: 2px solid var(--focus-ring); outline-offset: 3px; }
+.room .loop-diagram { width: min(100%, 28rem); color: var(--fg-muted); }
+.room .module-slot { border-block: 1px solid var(--ledger-rule); }
+.room .module-slot :last-child { margin-bottom: 0; }
+.room .mode-toggle button { min-height: 28px; }
+@media (max-width:780px) {
+  .room :is(.header-inner,.site-header.is-scrolled .header-inner) { gap: 6px; padding-block: 8px; }
+  .room .brand-sub { font-size: .6rem; }
+  .room .primary-nav a { min-height: 28px; }
+  .room .lead { line-height: 1.55; }
+  .room .interior-hero {
+    background-image: linear-gradient(100deg,rgba(8,20,30,.95),rgba(8,20,30,.58)),var(--scene);
+  }
+  .room .atlas-table:has(.cell-label) thead {
+    position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%);
+  }
+  .room .atlas-table:has(.cell-label) tbody, .room .atlas-table:has(.cell-label) tr { display: block; }
+  .room .atlas-table:has(.cell-label) tbody tr { padding-block: 16px; border-bottom: 1px solid var(--ledger-rule); }
+  .room .atlas-table td:has(.cell-label) { display: block; border: 0; padding: 4px 0; }
+  .room .atlas-table .cell-label { display: block; color: var(--fg-muted); font: 500 .68rem/1.6 var(--font-mono); }
+  .room .atlas-table td:first-child:has(.cell-label) strong { font: 600 1.5rem/1.16 var(--font-display); }
+}
+
+/* ---------- Patterns shared by the reading rooms ---------- */
+.room { --room-shadow: rgb(5 13 20 / .42); }
+[data-mode="chart"] .room { --room-shadow: rgb(11 25 38 / .15); }
+
+/* "On this page" jump nav in a hero. */
+.page-jumps ul {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 16px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.page-jumps li { border-top: 1px solid var(--ledger-rule); }
+.page-jumps a {
+  display: flex;
+  min-height: 44px;
+  height: 100%;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  padding-block: 8px;
+  color: var(--fg-primary);
+  text-decoration: none;
+}
+.page-jumps a:is(:hover, :focus-visible) { text-decoration: underline; }
+.page-jumps a span { color: var(--accent-eyebrow); }
+
+/* Ruled list of principles, in place of boxed cards. */
+.field-principles {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  color: var(--fg-secondary);
+}
+.field-principles li {
+  padding-block: 14px;
+  border-top: 1px solid var(--ledger-rule);
+}
+.field-principles strong {
+  display: block;
+  margin-bottom: .3em;
+  color: var(--fg-primary);
+  font: 600 clamp(1.4rem, 2vw, 1.8rem)/1.1 var(--font-display);
+}
+
+/* The sailcloth panel for a page's non-negotiable safety line. Pages place it. */
+.safety-brief {
+  --fg-primary: var(--ink-navy);
+  --fg-secondary: var(--ink-muted);
+  --accent-eyebrow: #8a5600;
+
+  z-index: 1;
+  grid-column: 1 / -1;
+  min-width: 0;
+  padding: clamp(18px, 2.5vw, 36px);
+  border-top: 1px solid var(--accent-eyebrow);
+  background: var(--sailcloth);
+  color: var(--fg-secondary);
+  box-shadow: 0 12px 26px var(--room-shadow);
+}
+.safety-brief h3 {
+  max-width: 25ch;
+  color: var(--fg-primary);
+  font-size: clamp(2rem, 3.4vw, 2.95rem);
+}
+.safety-brief p:last-child { max-width: 62ch; margin-bottom: 0; }
+
+/* The footer keeps its dark maritime surface in both display modes. */
+.room .footer-bottom p { color: var(--mist-text); }
+.room .footer-bottom a { display: inline-block; padding-block: 4px; }
+.room-solver a[href="assets/solver.yaml"] { display: inline-block; max-width: 100%; }
+.room .site-footer :focus-visible { outline-color: var(--watch-lamp); }
+
+/* ==========================================================================
+   The descending chart (Night Watch only; Chart Mode keeps its paper texture)
+   Every reading room is one body of water: the page darkens as it descends,
+   the hero dissolves instead of ending on a ruled edge, and the page's own
+   hero chart resurfaces faintly in the margins of each section below.
+   A page swaps the chart with --chart-image (plus --chart-filter/--chart-blend
+   for raster charts) and can retune any section with --chart-at, --chart-opacity
+   and --chart-mask.
+   ========================================================================== */
+.room {
+  --depth-top: #0c1d2a;
+  --chart-image: url("assets/harbor-contours.svg");
+}
+:root:not([data-mode="chart"]) .room {
+  background: linear-gradient(180deg, var(--depth-top) 0, #0a1823 1400px, var(--abyssal-sea) 55%, var(--abyssal-deep) 100%);
+}
+
+/* Hero: drop the ruled edge and the solid fill, then fade the scene into the page. */
+/* Zero-specificity so a page's own hero fill (e.g. Evidence's blend backdrop) still wins. */
+:where(:root:not([data-mode="chart"]) .room) .interior-hero {
+  position: relative;
+  isolation: isolate;
+  border-bottom: 0;
+}
+:where(:root:not([data-mode="chart"])) .room .interior-hero::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background: linear-gradient(180deg, transparent 55%, var(--depth-top) 100%);
+  pointer-events: none;
+}
+
+/* Sections: a faint crop of the page's chart, alternating margins down the page. */
+:where(:root:not([data-mode="chart"])) .room main > .band { isolation: isolate; }
+:where(:root:not([data-mode="chart"])) .room main > .band::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background: var(--chart-image) var(--chart-at, right top) / var(--chart-size, 1600px) auto no-repeat;
+  filter: var(--chart-filter, none);
+  mix-blend-mode: var(--chart-blend, normal);
+  opacity: var(--chart-opacity, .4);
+  mask-image: var(--chart-mask);
+  pointer-events: none;
+}
+.room main > .band:nth-of-type(odd) {
+  --chart-mask: radial-gradient(ellipse 35% 80% at 100% 50%, #000 20%, transparent 80%);
+}
+.room main > .band:nth-of-type(even) {
+  --chart-mask: radial-gradient(ellipse 35% 80% at 0% 50%, #000 20%, transparent 80%);
+}
+/* Four crops so a long page never shows the same shoal twice in a row. */
+.room main > .band:nth-of-type(4n+1) { --chart-at: right 0 top 0; }
+.room main > .band:nth-of-type(4n+2) { --chart-at: left 0 top -450px; }
+.room main > .band:nth-of-type(4n+3) { --chart-at: right 0 top -300px; }
+.room main > .band:nth-of-type(4n)   { --chart-at: left 0 top -1100px; }
+
+/* Surface bands become a darker water layer with soft edges, not a ruled stripe. */
+:root:not([data-mode="chart"]) .room .band-surface {
+  border-block-color: transparent;
+  background: linear-gradient(180deg, transparent, rgb(3 9 14 / .35) 12%, rgb(3 9 14 / .35) 88%, transparent);
+}

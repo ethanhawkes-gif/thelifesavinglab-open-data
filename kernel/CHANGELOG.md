@@ -1,5 +1,18 @@
 # Changelog
 
+## 0.2.1 · 23 December 2026 · draft for challenge
+
+An AI agent working for the Lab opened sources behind the main findings. It runs on the same model family as the author, so
+this is not the independent check the rules ask for. Still no human review.
+
+- 67 hypotheses in 21 branches, 36 stress tests, 231 entries in the evidence map, 8 study kits.
+- Corrected `fisher-jackets` and two summaries. 0.2.0 said the Uganda trial only asked people whether they wear a jacket. It
+  also observed them: 1.0% to 26.8% where boaters were trained, 0.6% to 8.8% elsewhere.
+- Corrected `defaults`, `signs` and a summary. The source gives California's campaign as 8.5% before and 10.5% three years
+  later. The 12.1% peak in 0.2.0 is not on the page it cited.
+- The headline toll now gives WHO's newest estimate, for 2023, with its range, beside the 2021 figure the trends use.
+- Not opened: the study behind "31.9% said, 0.7% seen". Its page refused us. It stays marked as a search extract.
+
 ## 0.2.0 · 21 December 2026 · draft for challenge
 
 Second round by the same AI model: 20 more lookups. The Lab's owner reviewed it before it was merged. No entry is marked

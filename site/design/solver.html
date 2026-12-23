@@ -1,0 +1,352 @@
+<!doctype html>
+<html lang="en" data-mode="3d">
+<head>
+  <meta charset="utf-8">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Situation at Sea Solver — The Lifesaving Lab</title>
+  <link rel="icon" type="image/svg+xml" href="assets/lifesaving-lab-mark.svg">
+  <meta name="description" content="A coordinated system of people and technology for decisions at sea: crew aboard, shore command, rescuers and a shared casebook, designed to work onshore and offshore, with a signal or without one. First test: Gulf of Maine lobster crews and a person overboard.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=JetBrains+Mono:wght@400;500;600&family=Public+Sans:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="atlas-cinematic.css">
+  <link rel="stylesheet" href="interiors.css">
+  <link rel="stylesheet" href="solver.css">
+</head>
+<body class="room room-solver">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <div class="page-shell">
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="index.html">
+          <span class="brand-mark" aria-hidden="true"><svg class="brand-emblem" viewBox="0 0 100 100" aria-hidden="true"><defs><clipPath id="lsl-hd-ec"><circle cx="50" cy="50" r="46"/></clipPath><clipPath id="lsl-hd-tc"><polygon points="24,35 38,35 45,76 17,76"/></clipPath></defs><g clip-path="url(#lsl-hd-ec)"><circle cx="50" cy="50" r="46" fill="var(--logo-disc)"/><polygon points="37,27 99,11.5 99,51.5" fill="var(--logo-cut)"/><polygon points="41.5,27 99,15 99,47.5" fill="var(--logo-signal)"/><polygon points="22.5,34 39.5,34 46.5,78 15.5,78" fill="var(--logo-cut)"/><g clip-path="url(#lsl-hd-tc)"><rect x="14" y="34" width="34" height="44" fill="var(--logo-signal)"/><polygon points="14,52 48,39 48,48.5 14,61.5" fill="var(--logo-cut)"/><polygon points="14,72 48,59 48,66 14,79" fill="var(--logo-cut)"/></g><rect x="20.5" y="31.5" width="21" height="4.2" rx="1.2" fill="var(--logo-cut)"/><rect x="23.5" y="21.5" width="15" height="10.5" fill="var(--logo-cut)"/><rect x="27.2" y="23.4" width="7.6" height="7.4" rx="0.6" fill="var(--logo-disc)"/><polygon points="31,12.5 21,22 41,22" fill="var(--logo-cut)"/><circle cx="31" cy="11.5" r="1.4" fill="var(--logo-cut)"/><path d="M 0,68 C 12,75 24,72 38,63 C 54,52 74,50 100,62 L 100,100 L 0,100 Z" fill="var(--logo-disc)"/><path d="M 0,65.5 C 12,72 24,69 37.5,60 C 54,49 74,47.5 100,60 L 100,65 C 75,53.5 56,55 40.5,65 C 25.5,74.5 12,77 0,70 Z" fill="var(--logo-cut)"/><path d="M 2,77.5 C 16,84.5 30,81.5 44.5,72 C 61,61.5 79,60 100,71.5 L 100,76.5 C 80,66 63,67.5 47.5,77 C 31.5,87 16,89.5 2,82 Z" fill="var(--logo-cut)"/><path d="M 10,89 C 24,93.5 38,90.5 52,83 C 67,74.5 82,73.5 98,82.5 L 98,87.5 C 82,79.5 68,80.5 54.5,88 C 40,95.5 24,97.5 10,93 Z" fill="var(--logo-cut)"/></g></svg></span>
+          <span class="brand-text"><span class="brand-name">The Lifesaving Lab</span><span class="brand-sub">Portsmouth Harbor · Est. 2026</span></span>
+        </a>
+        <div class="header-controls">
+          <nav class="primary-nav" aria-label="Primary navigation">
+            <a href="youth-lab.html">Youth Lab</a>
+            <a href="evidence.html">Evidence &amp; Archive</a>
+            <a href="solver.html" aria-current="page">Situation Solver</a>
+            <a href="wisdom.html">Applied Wisdom</a>
+            <a href="about.html">About</a>
+            <a class="nav-cta" href="support.html">Support</a>
+          </nav>
+          <div class="mode-toggle" role="group" aria-label="Display mode">
+            <button type="button" data-set-mode="3d" aria-pressed="true">Night Watch</button>
+            <button type="button" data-set-mode="chart" aria-pressed="false">Chart Mode</button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="interior-hero">
+        <div class="container grid-12 solver-opening">
+          <div class="col-6 solver-intro">
+            <p class="breadcrumb datum-kicker"><a href="index.html">Home</a> / Situation at Sea Solver</p>
+            <div class="badge-row">
+              <span class="badge">In Development · v0.1 Training Prototype</span>
+            </div>
+            <h1>The right next move, when seconds count.</h1>
+            <p class="lead">The Situation at Sea Solver is people and tools working one emergency call together. The crew aboard, a shore command post and rescuers follow one call order and share one picture, with a signal or without one.</p>
+            <p class="solver-rule">The Solver suggests. People decide.</p>
+            <nav class="page-jumps" aria-label="On this page">
+              <ul>
+                <li><a href="#system">The System and the Link <span aria-hidden="true">↓</span></a></li>
+                <li><a href="#call-order">One Call Order <span aria-hidden="true">↓</span></a></li>
+                <li><a href="#pilot">First Field Test <span aria-hidden="true">↓</span></a></li>
+                <li><a href="#learning">How It Learns <span aria-hidden="true">↓</span></a></li>
+              </ul>
+            </nav>
+          </div>
+          <aside class="solver-honesty" aria-labelledby="operational-honesty">
+            <p class="datum-kicker" id="operational-honesty">Operational Honesty</p>
+            <p class="small"><strong>Training prototype only.</strong> Nothing in this prototype is validated for on-water emergency use, Coast Guard procedure, or medical care. It cannot call for help or control vessel equipment.</p>
+          </aside>
+          <figure class="solver-plate solver-plate-hero">
+            <img src="assets/solver-painted-hero.webp" width="1360" height="907" fetchpriority="high" alt="A student holds a radio handset at a chart table while another writes on a wall board. Through the window, a lighthouse stands on a distant reef.">
+            <figcaption>Illustrations depict the proposed system.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="band" id="system">
+        <div class="container grid-12 solver-section">
+          <div class="col-4">
+            <p class="datum-kicker">01 · The System</p>
+            <h2>One system, on the boat and on shore.</h2>
+          </div>
+          <div class="col-8 solver-copy">
+            <p class="lead">No single device is the Solver. This map follows one call.</p>
+            <p>Drop the link to see what keeps working.</p>
+          </div>
+
+          <figure class="col-12 system-map" id="link-map">
+            <div class="system-map-head">
+              <div aria-live="polite">
+                <h3>One call, as it happens</h3>
+                <p class="small when-up">Voice carries the call. Data carries the picture.</p>
+                <p class="small when-down">Voice still carries the call. The picture is held, and every field shows its age.</p>
+              </div>
+              <div class="link-switch" role="group" aria-label="Data link">
+                <button type="button" data-set-link="up" aria-pressed="true">Link up</button>
+                <button type="button" data-set-link="down" aria-pressed="false">Link down</button>
+              </div>
+            </div>
+            <div class="system-map-chart">
+              <svg class="map-wide" viewBox="0 0 1200 660" role="img" aria-labelledby="map-title-wide">
+                <title id="map-title-wide">System map on a chart of Portsmouth Harbor. A vessel offshore talks by VHF Channel 16 voice radio to rescuers at New Castle and to a shore command post at Wood Island. Dashed data links carry the picture from the vessel to shore command and from shore command to the casebook.</title>
+                <defs>
+                  <linearGradient id="chart-fade-wide" x1="0" x2="1" y1="0" y2="0"><stop offset=".9" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+                  <mask id="chart-mask-wide"><rect width="794" height="660" fill="url(#chart-fade-wide)"/></mask>
+                </defs>
+                <g mask="url(#chart-mask-wide)"><svg x="0" y="0" width="794" height="660" viewBox="0 100 865.9 720" preserveAspectRatio="none">
+                  <image href="assets/solver-chart.svg" width="865.9" height="1000"/>
+                </svg></g>
+                <path class="map-break" d="M794 0l-9 33 18 33-18 33 18 33-18 33 18 33-18 33 18 33-18 33 18 33-18 33 18 33-18 33 18 33-18 33 18 33-18 33 18 33-18 33 9 33"/>
+                <text class="map-sea" x="1000" y="250" text-anchor="middle">GULF OF MAINE</text>
+                <text class="map-note" x="1000" y="274" text-anchor="middle">OFFSHORE GROUNDS</text>
+                <text class="map-note" x="1000" y="292" text-anchor="middle">Not to scale past the chart break</text>
+                <text class="map-note" x="42" y="300">NEW CASTLE</text>
+                <text class="map-note" x="300" y="34">KITTERY POINT</text>
+                <text class="map-note" x="640" y="120">GERRISH ISLAND</text>
+                <text class="map-note" x="330" y="560">PORTSMOUTH HARBOR</text>
+                <g class="map-light"><circle cx="442.8" cy="473.3" r="3"/><text x="452" y="490">Whaleback Lt</text></g>
+                <g class="map-scale"><path d="M40 620v-6h141.5v6M110.75 614v6"/><text x="40" y="640">0</text><text x="181.5" y="640" text-anchor="middle">½ nm</text></g>
+                <g class="map-north"><path d="M1150 70V34m-6 10 6-10 6 10"/><text x="1150" y="88" text-anchor="middle">N</text></g>
+
+                <path class="link-voice" d="M1040 500C820 380 520 250 293 253"/>
+                <path class="link-voice" d="M1040 500Q740 462 439 388"/>
+                <path class="link-voice" d="M420 380 290 261"/>
+                <path class="link-data" d="M1040 512Q740 496 437 400"/>
+                <path class="link-data" d="M415 390Q270 384 132 334"/>
+                <path class="link-control" d="M439 382 532 358"/>
+
+                <path class="link-cut when-down" d="M733 468l12 16M745 468l-12 16M266 365l12 16M278 365l-12 16"/>
+                <text class="map-link-label voice when-up" x="730" y="336">VHF CH 16 · VOICE</text>
+                <text class="map-link-label voice when-down" x="730" y="336">VHF CH 16 · STILL WORKING</text>
+                <text class="map-link-label data when-up" x="700" y="500">PICTURE · DATA</text>
+                <text class="map-link-label data when-down" x="700" y="504">PICTURE · HELD</text>
+                <text class="map-link-label data when-up" x="236" y="350">RECORDS · DATA</text>
+                <text class="map-link-label data when-down" x="236" y="350">RECORDS · WAITING</text>
+
+                <g class="map-node vessel"><circle cx="1040" cy="500" r="13"/><text class="num" x="1040" y="504.5" text-anchor="middle">1</text><text class="name" x="1040" y="540" text-anchor="middle">Crew aboard</text><text class="sub when-up" x="1040" y="558" text-anchor="middle">Captain decides · guide on board</text><text class="sub when-down" x="1040" y="558" text-anchor="middle">Guide keeps running · log held on board</text><text class="sub" x="1040" y="575" text-anchor="middle">Position illustrative</text></g>
+                <g class="map-node"><circle cx="427" cy="388" r="13"/><text class="num" x="427" y="392.5" text-anchor="middle">3</text><text class="name" x="408" y="424" text-anchor="end">Shore command</text><text class="sub when-up" x="408" y="442" text-anchor="end">Wood Island · watch leader decides</text><text class="sub when-down" x="408" y="442" text-anchor="end">Wood Island · board held, updates by voice</text></g>
+                <g class="map-node"><circle cx="281" cy="253" r="13"/><text class="num" x="281" y="257.5" text-anchor="middle">4</text><text class="name" x="260" y="210" text-anchor="end">Rescuers</text><text class="sub" x="260" y="228" text-anchor="end">Command their own units</text><text class="sub" x="260" y="244" text-anchor="end">Shown at USCG Station Portsmouth Harbor</text></g>
+                <g class="map-node craft"><circle cx="540" cy="356" r="8"/><text class="sub" x="556" y="366">Drones, sea robots</text><text class="sub" x="556" y="382">Staged drills only</text></g>
+                <g class="map-node"><circle cx="120" cy="330" r="13"/><text class="num" x="120" y="334.5" text-anchor="middle">5</text><text class="name" x="120" y="366" text-anchor="middle">Casebook</text><text class="sub when-up" x="120" y="384" text-anchor="middle">Graded after the call</text><text class="sub when-down" x="120" y="384" text-anchor="middle">Records wait, upload later</text></g>
+                <g class="map-node link"><circle cx="708" cy="345" r="13"/><text class="num" x="708" y="349.5" text-anchor="middle">2</text></g>
+              </svg>
+
+              <svg class="map-tall" viewBox="0 0 360 640" role="img" aria-labelledby="map-title-tall">
+                <title id="map-title-tall">System map on a chart of Portsmouth Harbor. A vessel offshore talks by VHF Channel 16 voice radio to rescuers at New Castle and to a shore command post at Wood Island. Dashed data links carry the picture to shore command and on to the casebook.</title>
+                <defs>
+                  <linearGradient id="chart-fade-tall" x1="0" x2="0" y1="0" y2="1"><stop offset=".84" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+                  <mask id="chart-mask-tall"><rect width="360" height="393" fill="url(#chart-fade-tall)"/></mask>
+                </defs>
+                <g mask="url(#chart-mask-tall)"><svg x="0" y="0" width="360" height="393" viewBox="150 100 550 600" preserveAspectRatio="none">
+                  <image href="assets/solver-chart.svg" width="865.9" height="1000"/>
+                </svg></g>
+                <path class="map-break" d="M0 393l30-8 30 16 30-16 30 16 30-16 30 16 30-16 30 16 30-16 30 16 30-16 30 8"/>
+                <text class="map-sea" x="18" y="494">GULF OF MAINE</text>
+                <text class="map-note" x="18" y="513">OFFSHORE GROUNDS</text>
+                <text class="map-note" x="18" y="529">Not to scale past the break</text>
+                <g class="map-north"><path d="M334 50V20m-5 9 5-9 5 9"/><text x="334" y="66" text-anchor="middle">N</text></g>
+
+                <path class="link-voice" d="M250 560C150 470 90 330 104 194"/>
+                <path class="link-voice" d="M250 560Q262 420 210 290"/>
+                <path class="link-voice" d="M199 268 112 190"/>
+                <path class="link-data" d="M262 558Q284 420 220 284"/>
+                <path class="link-data" d="M209 266Q240 110 85 44"/>
+                <path class="link-control" d="M216 281 272 297"/>
+                <path class="link-cut when-down" d="M257 413l11 15M268 413l-11 15M188 125l11 15M199 125l-11 15"/>
+
+                <g class="map-node vessel"><circle cx="250" cy="560" r="13"/><text class="num" x="250" y="564.5" text-anchor="middle">1</text><text class="name" x="250" y="598" text-anchor="middle">Crew aboard</text><text class="sub when-up" x="250" y="615" text-anchor="middle">Captain decides</text><text class="sub when-down" x="250" y="615" text-anchor="middle">Guide keeps running</text></g>
+                <g class="map-node link"><circle cx="153" cy="434" r="13"/><text class="num" x="153" y="438.5" text-anchor="middle">2</text><text class="name" x="131" y="440" text-anchor="end">VHF Ch 16</text><text class="sub when-down" x="131" y="457" text-anchor="end">Still working</text></g>
+                <g class="map-node"><circle cx="206" cy="278" r="13"/><text class="num" x="206" y="282.5" text-anchor="middle">3</text><text class="name" x="234" y="264">Shore command</text><text class="sub when-up" x="234" y="242">Watch leader decides</text><text class="sub when-down" x="234" y="242">Board held</text></g>
+                <g class="map-node"><circle cx="103" cy="181" r="13"/><text class="num" x="103" y="185.5" text-anchor="middle">4</text><text class="name" x="103" y="158" text-anchor="middle">Rescuers</text></g>
+                <g class="map-node craft"><circle cx="280" cy="299" r="7"/><text class="sub" x="290" y="322" text-anchor="middle">Drill craft</text></g>
+                <g class="map-node"><circle cx="72" cy="40" r="13"/><text class="num" x="72" y="44.5" text-anchor="middle">5</text><text class="name" x="92" y="45">Casebook</text><text class="sub when-down" x="92" y="62">Records wait</text></g>
+              </svg>
+            </div>
+            <div class="board-strip">
+              <p class="board-state"><span class="state-dot" aria-hidden="true"></span><span>Situation board</span> <span class="when-up">· picture current</span><span class="when-down">· picture held</span></p>
+              <dl class="board-cells">
+                <div class="can-stale"><dt>Last position</dt><dd>43°01.2′ N 70°36.5′ W</dd><dd class="age when-up">0:20 ago · data</dd><dd class="age when-down"><strong>Stale</strong> · 6:32 ago</dd></div>
+                <div><dt>Persons aboard</dt><dd>2 aboard · 1 in water</dd><dd class="age when-up">1:05 ago · voice</dd><dd class="age when-down">0:45 ago · voice</dd></div>
+                <div class="can-stale"><dt>Wind</dt><dd>SW 18 kt</dd><dd class="age when-up">0:20 ago · data</dd><dd class="age when-down"><strong>Stale</strong> · 6:32 ago</dd></div>
+                <div class="can-stale"><dt>Seas</dt><dd>4 ft</dd><dd class="age when-up">0:20 ago · data</dd><dd class="age when-down"><strong>Stale</strong> · 6:32 ago</dd></div>
+                <div><dt>Tide</dt><dd>Ebb</dd><dd class="age">Tide table</dd></div>
+                <div><dt>Since last update</dt><dd class="when-up">0:20</dd><dd class="when-down">0:45 by voice</dd><dd class="age when-up">All sources</dd><dd class="age when-down">6:32 by data</dd></div>
+              </dl>
+              <p class="board-note small"><strong>The board never fills a gap with a guess.</strong> A stale field stays in view with its age. Only a person can clear or replace it. Sample drill values, made up for illustration.</p>
+            </div>
+            <figcaption>
+              <ul class="map-legend" role="list">
+                <li><span class="key key-voice" aria-hidden="true"></span><span><strong>Voice radio.</strong> Works with no internet and no cell service.</span></li>
+                <li><span class="key key-data" aria-hidden="true"></span><span><strong>Data link.</strong> Needs a connection. Designed to hold what it has and send it when the link returns.</span></li>
+                <li><span class="key key-control" aria-hidden="true"></span><span><strong>Licensed operators.</strong> Drones and sea robots, in staged drills only.</span></li>
+              </ul>
+              <p class="map-boundary small"><strong>This map shows design intent.</strong> Offline sync and the links between parts are not shipped. The crew makes the distress call on Channel 16. The Solver cannot make it for them. The Coast Guard station is shown for geography and does not imply a partnership. Depths from NOAA NCEI CUDEM. Not for navigation.</p>
+            </figcaption>
+          </figure>
+
+          <details class="col-12 module-source solver-module">
+            <summary>The board in the open schema: <code>PictureSnapshot</code></summary>
+            <p class="small">Each decision in the casebook stores the board as it stood at that moment: <code>last_known_position</code>, <code>position_confidence</code>, <code>persons_aboard</code>, <code>persons_in_water</code>, <code>severity_flags</code>, <code>conditions</code> (wind, seas, tide, visibility), <code>open_questions</code> and <code>seconds_since_update</code>. <a href="assets/solver.yaml">Inspect the open case schema v0.1 (<code>solver.yaml</code>)</a></p>
+          </details>
+        </div>
+      </section>
+
+      <section class="band band-surface" id="call-order">
+        <div class="container grid-12 solver-section">
+          <div class="col-4">
+            <p class="datum-kicker">02 · One Call Order</p>
+            <h2>One call order, worked from both ends.</h2>
+          </div>
+          <div class="col-8 solver-copy">
+            <p class="lead">Both ends of an emergency call work the same four steps in order, at the same time.</p>
+            <p class="small muted">A draft. Working crews and rescuers will correct it in drills. Each step carries an Applied Wisdom principle.</p>
+          </div>
+          <figure class="col-12 solver-plate call-banner">
+            <img src="assets/solver-painted-radio.webp" width="1536" height="680" loading="lazy" alt="A captain at the wheel of a lobster boat speaks into a radio handset, with gray swell beyond the wheelhouse windows.">
+            <figcaption>The boat end of the call.</figcaption>
+          </figure>
+          <ol class="col-12 call-strip" role="list">
+            <li>
+              <div class="call-step"><span class="call-num">0</span><h3>Calm everyone down</h3><p class="call-principle"><span>Respect and Trust</span><span>Who’s Got the Monkey</span></p></div>
+              <p class="lane lane-aboard"><span class="part-label">Aboard</span>Name who steers, spots and radios.</p>
+              <p class="lane lane-ashore"><span class="part-label">Ashore</span>One voice answers. Name the jobs.</p>
+            </li>
+            <li>
+              <div class="call-step"><span class="call-num">1</span><h3>Location first</h3><p class="call-principle"><span>Prioritize and Focus</span></p></div>
+              <p class="lane lane-aboard"><span class="part-label">Aboard</span>Say your position first.</p>
+              <p class="lane lane-ashore"><span class="part-label">Ashore</span>Write position and time. Read back.</p>
+            </li>
+            <li>
+              <div class="call-step"><span class="call-num">2</span><h3>How serious it is</h3><p class="call-principle"><span>Bad News is Good News</span></p></div>
+              <p class="lane lane-aboard"><span class="part-label">Aboard</span>Say the worst of it plainly.</p>
+              <p class="lane lane-ashore"><span class="part-label">Ashore</span>Ask for the bad news first.</p>
+            </li>
+            <li>
+              <div class="call-step"><span class="call-num">3</span><h3>Full picture</h3><p class="call-principle"><span>Develop Court Sense</span></p></div>
+              <p class="lane lane-aboard"><span class="part-label">Aboard</span>Report people, wind, seas, changes.</p>
+              <p class="lane lane-ashore"><span class="part-label">Ashore</span>Fill the board. Set the next check-in.</p>
+            </li>
+          </ol>
+          <p class="col-12 small"><a class="text-link" href="wisdom.html">See all 8 Applied Wisdom insights <span aria-hidden="true">→</span></a></p>
+        </div>
+      </section>
+
+      <section class="band" id="pilot">
+        <div class="container grid-12 solver-section">
+          <div class="col-6 solver-copy">
+            <p class="datum-kicker">03 · First Field Test</p>
+            <h2>First test: a lobster crew and a person overboard.</h2>
+            <p class="lead">A fall into cold Gulf of Maine water is the deadliest, most time-critical emergency commercial fishermen face. It is the first place the system gets tested.</p>
+            <p>The test starts at the boat end, because the first minutes belong to the crew. Nothing goes on a working boat without the people who run it. We start from safety guides fishermen already wrote, test every step on the dock with working lobster crews, and check it against U.S. Coast Guard drill standards.</p>
+            <ul class="field-principles" role="list">
+              <li><strong>Built to run with no signal</strong> Offshore boats lose cell service, and signal fails first in rough weather. The onboard guide is designed to run with no internet. We have not chosen the hardware or software yet.</li>
+              <li><strong>Corrected by the crews who use it</strong> Every drill and debrief goes back into the shared casebook, so the next crew starts from a better guide. Names, raw recordings and private grader notes stay protected.</li>
+              <li><strong>The shore end comes next</strong> Shore command and the shared picture get their first staged drill off Kittery Point in June 2027 (proposed), with a manikin in the water and licensed crews on every craft. <a href="youth-lab.html#weekend">See the field weekend</a></li>
+            </ul>
+          </div>
+          <figure class="col-6 solver-plate">
+            <img src="assets/solver-painted-drill.webp" width="960" height="640" loading="lazy" alt="A captain on a lobster boat tied to a dock throws a life ring on a line toward a training manikin floating in the harbor.">
+            <figcaption>A dockside drill. The casualty is a manikin, never a person.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="band" id="learning">
+        <div class="container grid-12 solver-section">
+          <div class="col-4">
+            <p class="datum-kicker">04 · How It Learns</p>
+            <h2>Grade the decision, never the hindsight.</h2>
+          </div>
+          <div class="col-8 solver-copy">
+            <p class="lead">Good calls sometimes end badly, and lucky breaks hide bad habits. So every test hides the ending.</p>
+          </div>
+          <figure class="col-12 loop-figure">
+            <figcaption><h3>How it learns: two loops, one checkpoint</h3></figcaption>
+            <svg class="loop-wide" viewBox="30 30 940 330" role="img" aria-labelledby="loop-title-wide">
+              <title id="loop-title-wide">Figure-eight diagram. Loop 1, the Applied Wisdom Situation Solver, feeds Loop 2, the Situation at Sea Solver. Practitioner grading sits at the crossing.</title>
+              <path class="loop-path loop-one" d="M500 190C420 60 140 60 140 190S420 320 500 190"/>
+              <path class="loop-path loop-two" d="M500 190C580 60 860 60 860 190S580 320 500 190"/>
+              <path class="loop-arrow loop-one" d="m334 84.5-14 8 14 8z"/>
+              <path class="loop-arrow loop-one" d="m306 279.5 14 8-14 8z"/>
+              <path class="loop-arrow loop-two" d="m666 84.5 14 8-14 8z"/>
+              <path class="loop-arrow loop-two" d="m694 279.5-14 8 14 8z"/>
+              <g class="loop-core"><text class="kicker" x="320" y="162" text-anchor="middle">LOOP 1 · HOW TO DECIDE</text><text class="name" x="320" y="194" text-anchor="middle">Applied Wisdom</text><text class="name" x="320" y="222" text-anchor="middle">Situation Solver</text></g>
+              <g class="loop-core"><text class="kicker" x="680" y="162" text-anchor="middle">LOOP 2 · WHAT TO DECIDE, AND WHEN</text><text class="name" x="680" y="194" text-anchor="middle">Situation at Sea</text><text class="name" x="680" y="222" text-anchor="middle">Solver</text></g>
+              <g class="loop-stops">
+                <text x="320" y="66" text-anchor="middle">Eight insights, leadership cases</text>
+                <text x="124" y="194" text-anchor="end">Real</text><text x="124" y="211" text-anchor="end">decisions</text>
+                <text x="320" y="334" text-anchor="middle">Leaders correct and grade</text>
+                <text x="680" y="66" text-anchor="middle">Past rescues, situation reports</text>
+                <text x="876" y="194">Staged</text><text x="876" y="211">drills</text>
+                <text x="680" y="334" text-anchor="middle">Fishermen and rescuers grade</text>
+              </g>
+              <g class="loop-gate"><path d="M500 172l18 18-18 18-18-18z"/><text x="500" y="270" text-anchor="middle">PRACTITIONER</text><text x="500" y="286" text-anchor="middle">GRADING</text><text class="flow" x="500" y="104" text-anchor="middle">Loop 1 feeds Loop 2</text></g>
+            </svg>
+            <svg class="loop-tall" viewBox="0 0 340 600" role="img" aria-labelledby="loop-title-tall">
+              <title id="loop-title-tall">Figure-eight diagram. Loop 1, the Applied Wisdom Situation Solver, feeds Loop 2, the Situation at Sea Solver. Practitioner grading sits at the crossing.</title>
+              <path class="loop-path loop-one" d="M170 300C40 230 30 40 170 40S300 230 170 300"/>
+              <path class="loop-path loop-two" d="M170 300C40 370 30 560 170 560S300 370 170 300"/>
+              <g class="loop-core"><text class="kicker" x="170" y="118" text-anchor="middle">LOOP 1 · HOW TO DECIDE</text><text class="name" x="170" y="150" text-anchor="middle">Applied Wisdom</text><text class="name" x="170" y="176" text-anchor="middle">Situation Solver</text></g>
+              <g class="loop-core"><text class="kicker" x="170" y="408" text-anchor="middle">LOOP 2 · WHAT, AND WHEN</text><text class="name" x="170" y="440" text-anchor="middle">Situation at Sea</text><text class="name" x="170" y="466" text-anchor="middle">Solver</text></g>
+              <g class="loop-gate"><path d="M170 282l18 18-18 18-18-18z"/><text x="200" y="296">PRACTITIONER</text><text x="200" y="312">GRADING</text></g>
+            </svg>
+          </figure>
+          <figure class="col-12 hindsight">
+            <figcaption>
+              <h3>How it stays honest: what the grader can see at decision 2</h3>
+              <p class="small">Fishermen and rescuers score the real move and the Solver’s advice blind, without knowing which is which. Illustrative timeline. Times and events are made up.</p>
+            </figcaption>
+            <ol class="hindsight-line" role="list">
+              <li class="known"><p class="time">T+0:00</p><p class="event">Person goes overboard</p><p class="state">Known</p></li>
+              <li class="known"><p class="time">T+0:40</p><p class="event">Decision 1 and its snapshot</p><p class="state">Known</p></li>
+              <li class="now"><p class="time">T+2:10</p><p class="event">Decision 2 <code>PictureSnapshot</code></p><p class="state">Graded here</p></li>
+              <li class="withheld"><p class="time">T+6:30</p><p class="event" aria-hidden="true"><span></span></p><p class="state">Decision 3 · withheld</p></li>
+              <li class="withheld"><p class="time">Later</p><p class="event" aria-hidden="true"><span></span></p><p class="state">Outcome · withheld</p></li>
+              <li class="withheld"><p class="time">Months on</p><p class="event" aria-hidden="true"><span></span></p><p class="state">Investigation findings · withheld</p></li>
+            </ol>
+          </figure>
+          <details class="col-12 module-source solver-module">
+            <summary>Sources and schema</summary>
+            <p class="small">Loop 1 is grounded in Jim Morgan’s eight Applied Wisdom insights and real leadership cases. Loop 2 starts from Loop 1 and adds maritime cases: past person-overboard investigations with minute-by-minute timelines (NTSB, UK MAIB, Canadian TSB, USCG IIR, NIOSH CFID), situation reports and drills.</p>
+            <p class="small">In the open case schema, every <code>Decision</code> must carry its own <code>PictureSnapshot</code>. The outcome and the investigation findings live in separate fields on the <code>Case</code>, marked as hindsight, so a test can leave them out. <a href="assets/solver.yaml">Inspect the open case schema v0.1 (<code>solver.yaml</code>)</a></p>
+          </details>
+
+          <div class="col-12 grid-12 gate-row">
+            <div class="safety-brief">
+              <p class="datum-kicker">Safety Gate</p>
+              <h3>Nothing reaches a live deck until it passes human-graded testing.</h3>
+              <p>In early tests, AI output invented crew members who were not aboard and suggested unsafe steps for a fisherman working alone. That set our rule. AI helps with research, timelines and debriefs. Emergency guidance stays human-reviewed and limited until blind grading by fishermen and rescuers shows it can be trusted offshore.</p>
+            </div>
+            <figure class="solver-plate gate-plate">
+              <img src="assets/solver-painted-grading.webp" width="960" height="640" loading="lazy" alt="A mariner marks a clipboard at a wooden table while a captain in a watch cap listens.">
+            </figure>
+          </div>
+        </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="safety-banner">
+          <span><strong>Not an emergency or dispatch service.</strong> In an active water emergency, hail the U.S. Coast Guard on <strong>VHF Channel 16</strong> or call <strong>911</strong>.</span>
+          <span class="vhf-pill">VHF CH 16 / 911</span>
+        </div>
+        <div class="footer-bottom">
+          <p><a href="evidence.html">← Previous: Evidence &amp; Archive</a> · <a href="wisdom.html">Next: Applied Wisdom &amp; Compact →</a></p>
+        </div>
+      </div>
+    </footer>
+  </div>
+  <script type="module" src="interior-mode.js"></script>
+  <script type="module" src="solver.js"></script>
+</body>
+</html>

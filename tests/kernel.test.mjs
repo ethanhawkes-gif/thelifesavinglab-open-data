@@ -127,7 +127,7 @@ test('the page is whole: one heading, the safety line, the data, and nothing loa
 test('every figure in the summary can be found in a claim or ledger row that shares its source', () => {
   const nums = (x) => (x.match(/\d[\d,.]*\d|\d/g) || []).map((n) => n.replace(/,/g, ''));
   const claims = activeOf(k).flatMap((h) => [...claimsOf(h), ...h.watch.map((w) => ({ ...w, t: w.what }))]);
-  const derived = new Set(['3', '15', '21', '35', '300000', '260000', '416000']); // level names, ages, the goal, and roundings of figures in the ledger and toll.json
+  const derived = new Set(['3', '15', '21', '35', '300000', '260000', '416000', '324000', '198000', '500000']); // level names, ages, the goal, and roundings of figures in the ledger and toll.json
   const worked = { goal: ['43', '60', '26'], fall: ['20'], quoted: ['88', '60'] }; // arithmetic, checked below
   for (const x of [...k.summary.situation, ...k.summary.findings]) {
     const pool = new Set(nums([...claims.filter((c) => (c.src || []).some((s) => (x.src || []).includes(s)) || (c.ledger || []).some((r) => (x.ledger || []).includes(r))).map((c) => c.t), ...(x.ledger || []).map((r) => JSON.stringify(k.ledger_rows[r])), ...(x.src || []).map((s) => k.sources[s].gist || '')].join(' ')));

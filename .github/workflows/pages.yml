@@ -2,7 +2,7 @@ name: pages
 on:
   push:
     branches: [main]
-    paths: ['site/**', 'estimates/**', 'tasks/**', 'receipts/**', 'watch/feed.json', '.github/workflows/pages.yml']
+    paths: ['site/**', 'kernel/**', 'estimates/**', 'tasks/**', 'receipts/**', 'watch/feed.json', '.github/workflows/pages.yml']
   workflow_dispatch:
 permissions:
   contents: read

@@ -1,0 +1,199 @@
+.room-support {
+  --harbor-water: var(--harbor-slate-elev);
+  --harbor-contour-opacity: .76;
+}
+[data-mode="chart"] .room-support {
+  --harbor-water: #c8dfe8;
+  --harbor-contour-opacity: .58;
+}
+
+/* ---------- Hero: copy left, the lit lookout right, contours dissolving behind ---------- */
+.room-support .interior-hero,
+[data-mode="chart"] .room-support .interior-hero {
+  position: relative;
+  isolation: isolate;
+  background: radial-gradient(ellipse at 80% 95%, var(--harbor-water), transparent 67%), var(--bg-page);
+  padding-block: clamp(28px, 5vw, 72px) clamp(36px, 5vw, 72px);
+}
+.room-support .interior-hero::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background: url("assets/harbor-contours.svg") right 72% / max(100%, 940px) auto no-repeat;
+  mask-image: linear-gradient(95deg, transparent 23%, rgb(11 25 38 / .18) 43%, var(--ink-navy) 75%);
+  opacity: var(--harbor-contour-opacity);
+  pointer-events: none;
+}
+.room-support .interior-hero > .support-opening {
+  align-items: center;
+  row-gap: 26px;
+}
+.support-intro .lead { max-width: 54ch; }
+.room-support .actions { flex-wrap: wrap; }
+.support-painting {
+  align-self: center;
+  min-width: 0;
+  margin: 0;
+}
+.support-painting img {
+  display: block;
+  width: 100%;
+  height: auto;
+  outline: 1px solid var(--ledger-rule);
+  outline-offset: -1px;
+  box-shadow: 0 16px 32px var(--room-shadow);
+}
+.support-painting figcaption {
+  margin-top: 8px;
+  color: var(--fg-secondary);
+  font-size: .9rem;
+}
+.support-open {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 4fr);
+  gap: var(--gutter);
+  align-items: baseline;
+  padding: 18px 22px;
+  border-top: 1px solid var(--ledger-rule);
+  background: var(--bg-panel-solid);
+}
+.support-open p { margin: 0; }
+.support-open .small { max-width: 84ch; }
+
+.support-section {
+  align-items: start;
+  row-gap: clamp(20px, 3vw, 36px);
+}
+.support-copy p { max-width: 68ch; }
+
+/* ---------- The gift's path: you, the fiscal home, four uses ---------- */
+.gift-flow {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr) minmax(0, 5fr);
+  min-width: 0;
+  margin: 0;
+  border: 1px solid var(--ledger-rule);
+  border-top-color: var(--accent-eyebrow);
+  background: var(--bg-panel-solid);
+}
+.gift-flow > :is(div, ul) {
+  position: relative;
+  min-width: 0;
+  padding: clamp(16px, 2.6vw, 32px);
+}
+.gift-flow p { margin: 0; }
+.flow-label {
+  margin-bottom: 8px !important;
+  color: var(--accent-eyebrow);
+  font: 500 .68rem/1.6 var(--font-mono);
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+.flow-name {
+  margin-bottom: 8px !important;
+  color: var(--fg-primary);
+  font: 600 clamp(1.55rem, 2.3vw, 2rem)/1.08 var(--font-display);
+}
+.flow-via, .flow-to { border-left: 1px solid var(--ledger-rule); }
+.flow-via { background: var(--plate); }
+[data-mode="chart"] .flow-via { background: var(--chart-paper); }
+/* A chevron on each seam: the gift moves left to right. */
+.flow-via::before, .flow-to::before {
+  content: "";
+  position: absolute;
+  inset: calc(clamp(16px, 2.6vw, 32px) + 2.2rem) auto auto -7px;
+  width: 12px;
+  height: 12px;
+  border-top: 2px solid var(--accent-eyebrow);
+  border-right: 2px solid var(--accent-eyebrow);
+  background: var(--bg-panel-solid);
+  rotate: 45deg;
+}
+.flow-to {
+  margin: 0;
+  list-style: none;
+  color: var(--fg-secondary);
+}
+.flow-to li { padding-block: 12px; border-top: 1px solid var(--ledger-rule); }
+.flow-to li:first-child { padding-top: 0; border-top: 0; }
+.flow-to li:last-child { padding-bottom: 0; }
+.flow-to strong {
+  display: block;
+  margin-bottom: .2em;
+  color: var(--fg-primary);
+  font: 600 1.4rem/1.12 var(--font-display);
+}
+.gift-flow figcaption {
+  grid-column: 1 / -1;
+  max-width: none;
+  margin: 0;
+  padding: 14px clamp(16px, 2.6vw, 32px);
+  border-top: 1px solid var(--ledger-rule);
+  background: var(--bg-panel-hover);
+  color: var(--fg-secondary);
+}
+.gift-flow figcaption strong { color: var(--fg-primary); }
+
+/* ---------- Three ways to help, ruled ---------- */
+.help-ways {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0 var(--gutter);
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  color: var(--fg-secondary);
+}
+.help-ways li {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding-top: 18px;
+  border-top: 1px solid var(--accent-eyebrow);
+}
+.help-ways h3 { margin: 0 0 8px; }
+.help-ways p:not(.datum-kicker) { margin: 0 0 16px; }
+.help-ways .text-link { min-height: 44px; margin-top: auto; }
+
+@media (min-width: 781px) {
+  .room-support .interior-hero h1 { font-size: clamp(2.85rem, 5vw, 4.75rem); }
+}
+@media (max-width: 900px) {
+  .gift-flow { grid-template-columns: 1fr; }
+  .flow-via, .flow-to { border-left: 0; border-top: 1px solid var(--ledger-rule); }
+  .flow-via::before, .flow-to::before { inset: -7px auto auto clamp(16px, 2.6vw, 32px); rotate: 135deg; }
+  .help-ways { grid-template-columns: 1fr; row-gap: 24px; }
+}
+@media (max-width: 780px) {
+  .room-support .interior-hero,
+  [data-mode="chart"] .room-support .interior-hero { padding-top: 22px; }
+  .room-support .interior-hero::before {
+    background-position: 68% 100%;
+    mask-image: linear-gradient(0deg, var(--ink-navy) 4%, transparent 53%);
+  }
+  .support-intro .lead { font-size: 1rem; }
+  .support-intro .btn { min-height: 44px; }
+  .support-open { grid-template-columns: 1fr; gap: 6px; }
+}
+
+/* ---------- Support's tuning of the descending chart (shared system in interiors.css) ---------- */
+:root:not([data-mode="chart"]) .room-support .interior-hero { background: none; }
+:root:not([data-mode="chart"]) .room-support .interior-hero::after {
+  z-index: -2;
+  background: radial-gradient(ellipse at 80% 70%, var(--harbor-water), transparent 64%);
+  mask-image: linear-gradient(180deg, #000 50%, transparent 100%);
+}
+:root:not([data-mode="chart"]) .room-support .interior-hero::before {
+  mask-image:
+    linear-gradient(95deg, transparent 23%, rgb(11 25 38 / .18) 43%, #000 75%),
+    linear-gradient(180deg, #000 55%, transparent 100%);
+  mask-composite: intersect;
+}
+@media (max-width: 780px) {
+  :root:not([data-mode="chart"]) .room-support .interior-hero::before {
+    mask-image: linear-gradient(0deg, transparent 0, #000 16%, transparent 58%);
+    mask-composite: add;
+  }
+}

@@ -303,9 +303,9 @@
   "url": "https://www.nippon.com/en/japan-data/h02224/",
   "kind": "secondary",
   "grade": "C",
-  "how": "extract",
+  "how": "read",
   "design": "count",
-  "checked": "2026-12-21"
+  "checked": "2026-12-23"
  },
  "japan-bath-temp": {
   "title": "Association between outdoor temperature and bath-related drowning deaths in Japan (1995–2020)",
@@ -369,9 +369,9 @@
   "url": "https://watersafetyplan.us/tools-for-action-action-recommendations-database/require-that-everyone-wear-a-properly-fitted-u-s-coast-guard-approved-life",
   "kind": "organization",
   "grade": "C",
-  "how": "extract",
+  "how": "read",
   "design": "compare",
-  "checked": "2026-12-21"
+  "checked": "2026-12-23"
  },
  "rockfish-2024": {
   "title": "Life Jacket Usage and Effectiveness in Drowning Prevention",
@@ -645,10 +645,10 @@
   "url": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0292754",
   "kind": "study",
   "grade": "B",
-  "how": "extract",
+  "how": "read",
   "place": "Uganda",
   "design": "trial",
-  "checked": "2026-12-21"
+  "checked": "2026-12-23"
  },
  "climate-fishers-2024": {
   "title": "Climate change: a pointer to increased small-scale fisher drowning deaths",
@@ -1004,5 +1004,21 @@
   ],
   "design": "count",
   "checked": "2026-12-21"
+ },
+ "who-ghe-2023": {
+  "title": "Global Health Estimates, 2000 to 2023: deaths by cause, world row for drowning",
+  "by": "World Health Organization, public data service",
+  "year": 2026,
+  "url": "https://www.who.int/data/gho/data/themes/mortality-and-global-health-estimates",
+  "kind": "official",
+  "grade": "A",
+  "how": "read",
+  "place": "World",
+  "design": "count",
+  "checked": "2026-12-21",
+  "gist": "World row for drowning in 2023: 324,021 deaths, range 197,872 to 499,816.",
+  "bears_on": [
+   "count-setting"
+  ]
  }
 }

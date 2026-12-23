@@ -128,7 +128,10 @@ header.site nav{display:flex;flex-direction:column}
 .menu-btn[aria-expanded="true"]{background:var(--ink);color:var(--ground)}
 @media (max-width:860px){
   header.site{position:sticky;top:env(safe-area-inset-top,0px)}
-  .menu-btn{display:inline-flex}
+  .menu-btn{display:inline-flex;flex-shrink:0}
+  .mast .brand{flex:0 1 auto}
+  .mast .brand span{white-space:normal;overflow-wrap:anywhere}
+  .mast-right{flex-shrink:0}
   .mast-right .btn{min-height:40px;padding:0 12px}
   .navlinks{display:none;flex-direction:column;align-items:stretch;width:100%;gap:0;padding:4px 0 12px;font-size:16px}
   .navlinks.open{display:flex}

@@ -4,7 +4,7 @@ A map of the ways to stop a drowning. Every hypothesis carries the case for it, 
 wrong, and one next step. People and AI assistants improve it the same way: one small file, checked by machine, ruled on
 by a named person, on the public record.
 
-**Status: 0.2.0, a draft for challenge.** One AI model wrote it in two rounds on 21 December 2026. No practitioner has
+**Status: 0.2.1, a draft for challenge.** One AI model wrote it in two rounds on 21 December 2026. No practitioner has
 reviewed it. Most sources were seen as search extracts and not read in full. The page says so too.
 
 ## What is here
@@ -90,17 +90,12 @@ has to find out twice.
 ## Publishing the page
 
 `kernel.html` is one file and needs nothing else. Fonts load from Google Fonts, and it falls back to system fonts
-without them. Put it next to the site's other pages, for example at `/kernel.html`, and link to it. Put `kernel.json`
-beside it, so that agents can read the data without the page.
+without them. The site's build (`node site/build.mjs`) copies it to `/kernel.html`, and puts `kernel.json` beside it so
+that agents can read the data without the page.
 
-It is kept out of `site/` on purpose. A push that touches `site/` can redeploy the whole site from this repository.
+A change under `kernel/` alone does not redeploy the site. `site/README.md` says how to publish one.
 
-To help agents find it, add this to `llms.txt`:
-
-```
-- /kernel.json : the Drowning Prevention Kernel. Hypotheses with evidence for and against, kill tests and next steps
-- To challenge one: https://github.com/ethanhawkes-gif/thelifesavinglab-open-data/blob/main/kernel/AGENTS.md
-```
+The site's `llms.txt` points agents to both files.
 
 ## What it is not
 

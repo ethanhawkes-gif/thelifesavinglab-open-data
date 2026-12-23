@@ -1,0 +1,266 @@
+.room-about {
+  --harbor-water: var(--harbor-slate-elev);
+  --harbor-contour-opacity: .76;
+}
+[data-mode="chart"] .room-about {
+  --harbor-water: #c8dfe8;
+  --harbor-contour-opacity: .58;
+}
+
+/* ---------- Hero: copy left, the harbor at dusk right, contours dissolving behind ---------- */
+.room-about .interior-hero,
+[data-mode="chart"] .room-about .interior-hero {
+  position: relative;
+  isolation: isolate;
+  background: radial-gradient(ellipse at 80% 95%, var(--harbor-water), transparent 67%), var(--bg-page);
+  padding-block: clamp(28px, 5vw, 72px) clamp(36px, 5vw, 72px);
+}
+.room-about .interior-hero::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background: url("assets/harbor-contours.svg") right 30% / max(100%, 940px) auto no-repeat;
+  mask-image: linear-gradient(95deg, transparent 23%, rgb(11 25 38 / .18) 43%, var(--ink-navy) 75%);
+  opacity: var(--harbor-contour-opacity);
+  pointer-events: none;
+}
+.room-about .interior-hero > .about-opening {
+  align-items: center;
+  row-gap: 26px;
+}
+.room-about .interior-hero h1 { max-width: 13ch; }
+.about-intro .lead { max-width: 54ch; margin-bottom: 22px; }
+.about-painting {
+  align-self: center;
+  min-width: 0;
+  margin: 0;
+}
+.about-painting img {
+  display: block;
+  width: 100%;
+  height: auto;
+  box-shadow: 0 9px 22px var(--room-shadow);
+}
+.about-harbor img {
+  outline: 1px solid var(--ledger-rule);
+  outline-offset: -1px;
+  box-shadow: 0 16px 32px var(--room-shadow);
+}
+.about-painting figcaption {
+  margin-top: 8px;
+  color: var(--fg-secondary);
+  font-size: .9rem;
+}
+.about-licenses {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 5fr);
+  gap: var(--gutter);
+  align-items: baseline;
+  padding: 18px 22px;
+  border-top: 1px solid var(--ledger-rule);
+  background: var(--bg-panel-solid);
+}
+.about-licenses p { margin: 0; }
+.about-licenses dl {
+  display: grid;
+  grid-template-columns: 1fr 1.4fr 3fr;
+  gap: 8px var(--gutter);
+  margin: 0;
+}
+.about-licenses dt {
+  color: var(--fg-primary);
+  font: 600 .74rem/1.55 var(--font-mono);
+}
+.about-licenses dd {
+  margin: 2px 0 0;
+  color: var(--fg-secondary);
+  font-size: .9rem;
+}
+
+.about-section {
+  align-items: start;
+  row-gap: clamp(20px, 3vw, 36px);
+}
+.about-copy p { max-width: 68ch; }
+
+/* ---------- Partners, grouped by what is actually agreed ---------- */
+.partner-ledger {
+  min-width: 0;
+  border: 1px solid var(--ledger-rule);
+  border-top-color: var(--accent-eyebrow);
+  background: var(--bg-panel-solid);
+}
+.partner-ledger .ledger-boundary {
+  max-width: none;
+  margin: 0;
+  padding: 16px clamp(16px, 2.6vw, 32px);
+  border-bottom: 1px solid var(--ledger-rule);
+  background: var(--bg-panel-hover);
+}
+.partner-ledger .ledger-boundary strong { color: var(--fg-primary); }
+.partner-columns {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.partner-columns > section { padding: clamp(16px, 2.6vw, 32px); }
+.partner-columns > section + section { border-left: 1px solid var(--ledger-rule); }
+.partner-columns h3 { margin: 0 0 16px; line-height: 1; }
+.partner-columns .field-principles li:last-child { padding-bottom: 0; }
+.partner-columns .field-principles .badge { margin: 0 6px 6px 0; vertical-align: middle; }
+.partner-columns .field-principles li > .badge { display: table; margin-block: 2px 8px; }
+
+/* ---------- Contribution: a trail for the contributor, a track for the record ---------- */
+.trail, .record-track { min-width: 0; margin: 0; }
+.trail figcaption h3, .record-track figcaption h3 { margin: 0 0 6px; }
+.trail figcaption { margin-bottom: 14px; }
+.trail-steps {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  color: var(--fg-secondary);
+}
+.trail-steps li {
+  position: relative;
+  min-width: 0;
+  padding: 16px 18px 0 0;
+  border-top: 2px solid var(--accent-eyebrow);
+}
+.trail-steps li + li::before {
+  content: "";
+  position: absolute;
+  inset: -6px auto auto -11px;
+  width: 9px;
+  height: 9px;
+  border-top: 2px solid var(--accent-eyebrow);
+  border-right: 2px solid var(--accent-eyebrow);
+  rotate: 45deg;
+}
+.trail-num {
+  color: var(--accent-eyebrow);
+  font: 700 2.4rem/.9 var(--font-display);
+  font-variant-numeric: tabular-nums;
+}
+.trail-steps h4 {
+  margin: 8px 0 6px;
+  color: var(--fg-primary);
+  font: 600 1.4rem/1.12 var(--font-display);
+}
+.trail-steps p { margin: 0; font-size: .95rem; }
+
+.record-track {
+  padding: clamp(16px, 2.6vw, 32px);
+  border: 1px solid var(--ledger-rule);
+  border-top-color: var(--accent-eyebrow);
+  background: var(--bg-panel-solid);
+}
+.record-track figcaption p { margin: 0 0 22px; }
+.record-track figcaption strong { color: var(--fg-primary); }
+.track {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.track li {
+  position: relative;
+  min-width: 0;
+  padding: 16px 12px 0 0;
+  border-top: 2px dashed var(--ledger-rule);
+  color: var(--fg-secondary);
+}
+.track li::before {
+  content: "";
+  position: absolute;
+  inset: -7px auto auto 0;
+  width: 12px;
+  height: 12px;
+  border: 1.5px solid var(--fg-secondary);
+  border-radius: 50%;
+  background: var(--bg-panel-solid);
+}
+.track span {
+  display: block;
+  color: var(--fg-primary);
+  font: 600 1.4rem/1.12 var(--font-display);
+}
+.track small {
+  display: block;
+  margin-top: 4px;
+  color: var(--accent-eyebrow);
+  font: 500 .7rem/1.5 var(--font-mono);
+  letter-spacing: .07em;
+  text-transform: uppercase;
+}
+.track .track-live { border-top: 2px solid var(--accent-eyebrow); }
+.track .track-live::before { border-color: var(--accent-eyebrow); background: var(--accent-eyebrow); }
+.track-branch {
+  max-width: none;
+  margin: 20px 0 0;
+  padding-top: 12px;
+  border-top: 1px solid var(--ledger-rule);
+  color: var(--fg-secondary);
+}
+.about-agents {
+  max-width: none;
+  margin: 0;
+  padding-top: 14px;
+  border-top: 1px solid var(--ledger-rule);
+  color: var(--fg-secondary);
+}
+.about-agents strong { color: var(--fg-primary); }
+
+@media (min-width: 781px) {
+  .room-about .interior-hero h1 { font-size: clamp(2.85rem, 5vw, 4.75rem); }
+}
+@media (max-width: 900px) {
+  .trail-steps { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 24px; }
+  .trail-steps li:nth-child(odd)::before { display: none; }
+  .about-licenses, .about-licenses dl { grid-template-columns: 1fr; gap: 10px; }
+}
+@media (max-width: 780px) {
+  .room-about .interior-hero,
+  [data-mode="chart"] .room-about .interior-hero { padding-top: 22px; }
+  .room-about .interior-hero::before {
+    background-position: 68% 100%;
+    mask-image: linear-gradient(0deg, var(--ink-navy) 4%, transparent 53%);
+  }
+  .about-intro .lead { font-size: 1rem; }
+  .partner-columns { grid-template-columns: 1fr; }
+  .partner-columns > section + section { border-left: 0; border-top: 1px solid var(--ledger-rule); }
+}
+@media (max-width: 560px) {
+  .trail-steps { grid-template-columns: 1fr; row-gap: 18px; }
+  .trail-steps li::before { display: none; }
+  .track { grid-template-columns: 1fr; }
+  .track li {
+    padding: 0 0 18px 26px;
+    border-top: 0;
+    border-left: 2px dashed var(--ledger-rule);
+  }
+  .track li::before { inset: 0 auto auto -7px; }
+  .track .track-live { border-top: 0; border-left: 2px solid var(--accent-eyebrow); padding-bottom: 0; }
+}
+
+/* ---------- About's tuning of the descending chart (shared system in interiors.css) ---------- */
+:root:not([data-mode="chart"]) .room-about .interior-hero { background: none; }
+:root:not([data-mode="chart"]) .room-about .interior-hero::after {
+  z-index: -2;
+  background: radial-gradient(ellipse at 80% 70%, var(--harbor-water), transparent 64%);
+  mask-image: linear-gradient(180deg, #000 50%, transparent 100%);
+}
+:root:not([data-mode="chart"]) .room-about .interior-hero::before {
+  mask-image:
+    linear-gradient(95deg, transparent 23%, rgb(11 25 38 / .18) 43%, #000 75%),
+    linear-gradient(180deg, #000 55%, transparent 100%);
+  mask-composite: intersect;
+}
+@media (max-width: 780px) {
+  :root:not([data-mode="chart"]) .room-about .interior-hero::before {
+    mask-image: linear-gradient(0deg, transparent 0, #000 16%, transparent 58%);
+    mask-composite: add;
+  }
+}

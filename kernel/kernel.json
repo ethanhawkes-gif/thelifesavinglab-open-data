@@ -1,7 +1,7 @@
 {
  "schema": "lifesavinglab.kernel.v1",
  "name": "Drowning Prevention Kernel",
- "version": "0.2.0",
+ "version": "0.2.1",
  "status": "draft for challenge",
  "drafted": "2026-12-21",
  "drafted_by": "Claude Opus 5.6, two rounds in one day, at the request of the Lab",
@@ -423,7 +423,7 @@
  ],
  "method": {
   "lookups": 40,
-  "text": "One AI model drafted this in two rounds on 21 December 2026. It read the Lab’s site, ledger, tree and repository, made 40 web searches and page reads, and reasoned from first principles for the rest. Most sources were seen as search extracts and not read in full. No practitioner has reviewed it."
+  "text": "One AI model drafted this in two rounds on 21 December 2026. It read the Lab’s site, ledger, tree and repository, made 40 web searches and page reads, and reasoned from first principles for the rest. Most sources were seen as search extracts and not read in full. No practitioner has reviewed it. On 23 December 2026 a second AI agent opened eight of the sources behind the main findings and corrected three statements. It runs on the same model family, so that is not an independent check."
  },
  "designs": [
   {
@@ -695,8 +695,8 @@
    ]
   },
   {
-   "kind": "Warned",
-   "t": "The best life jacket trial asked people whether they wear one. On the same lake, 31.9% said yes and 0.7% were seen in one.",
+   "kind": "Corrected",
+   "t": "We said the best life jacket trial only asked people. It also watched them: boaters seen in a jacket rose from 1.0% to 26.8%, while 65.1% said they wear one.",
    "ids": [
     "fisher-jackets"
    ]
@@ -732,8 +732,9 @@
   "bottom_line": "We know enough to act for children, and we are mostly guessing about adults. Grow crèches, survival swimming and life jacket rules now, and build a fair test into each one. At sea, start with a hands-on survival course. In Alaska, none of the 114 fishers who died over four years had taken one. The Lab should bring that course to its own harbor this winter, then work on jackets and getting back aboard.",
   "situation": [
    {
-    "t": "About 300,000 people drown each year by WHO’s count, which leaves out floods, shipwrecks and deaths by intent. The Lab’s own range runs from about 260,000 to 416,000.",
+    "t": "WHO’s newest estimate is about 324,000 drownings in 2023, and it could be anywhere from 198,000 to 500,000. Its earlier round, which the trends on this page use, said about 300,000 for 2021. Both leave out floods, shipwrecks and deaths by intent. The Lab’s own range runs from about 260,000 to 416,000.",
     "src": [
+     "who-ghe-2023",
      "lab-repo"
     ],
     "ledger": [
@@ -808,19 +809,17 @@
    {
     "id": "said",
     "h": "Ask, and you hear one thing. Look, and you see another.",
-    "t": "A randomized trial in Uganda took the share of boaters who say they wear a jacket from 30.8% to 65.1%. In fishing communities on the same lake, 31.9% said they wore one and 0.7% were seen in one. Count what you can see.",
+    "t": "A randomized trial in Uganda trained boaters to teach each other. Afterwards 65.1% said they wear a jacket and 26.8% were seen in one, up from 1.0%. So the training worked, and asking still overstated it. Count what you can see.",
     "src": [
-     "uganda-rct-2023",
-     "climate-fishers-2024"
+     "uganda-rct-2023"
     ]
    },
    {
     "id": "rules",
     "h": "Rules and defaults change what people do. Messages alone fade.",
-    "t": "A wear rule on US Army Corps lakes took adult life jacket use from 13.7% to 75.6%, and it was still 68.1% in year three. A campaign in California went from 8.5% to 12.1%, then slid back to 9–10%.",
+    "t": "A wear rule on US Army Corps lakes took adult life jacket use from 13.7% to 75.6%, and it was still 68.1% in year three. A campaign in California took wear from 8.5% to only 10.5% three years later.",
     "src": [
-     "usnwsap-wear",
-     "law-scoping-2026"
+     "usnwsap-wear"
     ]
    },
    {
@@ -1328,9 +1327,9 @@
    "url": "https://www.nippon.com/en/japan-data/h02224/",
    "kind": "secondary",
    "grade": "C",
-   "how": "extract",
+   "how": "read",
    "design": "count",
-   "checked": "2026-12-21"
+   "checked": "2026-12-23"
   },
   "japan-bath-temp": {
    "title": "Association between outdoor temperature and bath-related drowning deaths in Japan (1995–2020)",
@@ -1394,9 +1393,9 @@
    "url": "https://watersafetyplan.us/tools-for-action-action-recommendations-database/require-that-everyone-wear-a-properly-fitted-u-s-coast-guard-approved-life",
    "kind": "organization",
    "grade": "C",
-   "how": "extract",
+   "how": "read",
    "design": "compare",
-   "checked": "2026-12-21"
+   "checked": "2026-12-23"
   },
   "rockfish-2024": {
    "title": "Life Jacket Usage and Effectiveness in Drowning Prevention",
@@ -1670,10 +1669,10 @@
    "url": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0292754",
    "kind": "study",
    "grade": "B",
-   "how": "extract",
+   "how": "read",
    "place": "Uganda",
    "design": "trial",
-   "checked": "2026-12-21"
+   "checked": "2026-12-23"
   },
   "climate-fishers-2024": {
    "title": "Climate change: a pointer to increased small-scale fisher drowning deaths",
@@ -2029,6 +2028,22 @@
    ],
    "design": "count",
    "checked": "2026-12-21"
+  },
+  "who-ghe-2023": {
+   "title": "Global Health Estimates, 2000 to 2023: deaths by cause, world row for drowning",
+   "by": "World Health Organization, public data service",
+   "year": 2026,
+   "url": "https://www.who.int/data/gho/data/themes/mortality-and-global-health-estimates",
+   "kind": "official",
+   "grade": "A",
+   "how": "read",
+   "place": "World",
+   "design": "count",
+   "checked": "2026-12-21",
+   "gist": "World row for drowning in 2023: 324,021 deaths, range 197,872 to 499,816.",
+   "bears_on": [
+    "count-setting"
+   ]
   }
  },
  "ledger_rows": {
@@ -5722,7 +5737,7 @@
      ]
     },
     {
-     "t": "A life jacket campaign in California moved wear from 8.5% to 12.1% in its first year. It then slid back to 9–10%.",
+     "t": "A life jacket campaign in California moved adult wear from 8.5% to 10.5% three years later.",
      "basis": "source",
      "src": [
       "law-scoping-2026"
@@ -7400,7 +7415,7 @@
      ]
     },
     {
-     "t": "A randomized trial at 14 landing sites in Uganda trained boaters to teach each other. Those who said they wear a jacket went from 30.8% to 65.1%, against 29.9% to 43.2% elsewhere.",
+     "t": "A randomized trial at 14 landing sites in Uganda trained boaters to teach each other. Boaters seen wearing a jacket went from 1.0% to 26.8%, against 0.6% to 8.8% elsewhere. Those who said they wear one went from 30.8% to 65.1%, against 29.9% to 43.2%.",
      "basis": "source",
      "src": [
       "uganda-rct-2023"
@@ -7420,7 +7435,7 @@
      ]
     },
     {
-     "t": "Saying is not wearing. In fishing communities on that same lake, 31.9% said they wore a jacket and 0.7% were seen in one.",
+     "t": "Saying is not wearing. In one study of East African fishing communities, 31.9% said they wore a jacket and 0.7% were seen in one.",
      "basis": "source",
      "src": [
       "climate-fishers-2024"
@@ -9958,7 +9973,7 @@
    "why": "Attention is scarce at the water. A default needs none.",
    "for": [
     {
-     "t": "A rule took adult jacket wear on US Army Corps lakes from 13.7% to 75.6%. A campaign in California took wear from 8.5% to 12.1%, and it slid back.",
+     "t": "A rule took adult jacket wear on US Army Corps lakes from 13.7% to 75.6%. A campaign in California took wear from 8.5% to only 10.5% three years later.",
      "basis": "source",
      "src": [
       "usnwsap-wear",

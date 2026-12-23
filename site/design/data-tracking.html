@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en" data-mode="3d">
+<head>
+  <meta charset="utf-8">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Data &amp; Tracking · The Lifesaving Lab</title>
+  <link rel="icon" type="image/svg+xml" href="assets/lifesaving-lab-mark.svg">
+  <meta name="description" content="The newest counts of lives lost at sea, beside the figures we publish, with the date each source was last checked.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=JetBrains+Mono:wght@400;500;600&family=Public+Sans:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="atlas-cinematic.css">
+  <link rel="stylesheet" href="interiors.css">
+  <link rel="stylesheet" href="data-tracking.css">
+</head>
+<body class="room room-data">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <div class="page-shell">
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="index.html">
+          <span class="brand-mark" aria-hidden="true"><svg class="brand-emblem" viewBox="0 0 100 100" aria-hidden="true"><defs><clipPath id="lsl-hd-ec"><circle cx="50" cy="50" r="46"/></clipPath><clipPath id="lsl-hd-tc"><polygon points="24,35 38,35 45,76 17,76"/></clipPath></defs><g clip-path="url(#lsl-hd-ec)"><circle cx="50" cy="50" r="46" fill="var(--logo-disc)"/><polygon points="37,27 99,11.5 99,51.5" fill="var(--logo-cut)"/><polygon points="41.5,27 99,15 99,47.5" fill="var(--logo-signal)"/><polygon points="22.5,34 39.5,34 46.5,78 15.5,78" fill="var(--logo-cut)"/><g clip-path="url(#lsl-hd-tc)"><rect x="14" y="34" width="34" height="44" fill="var(--logo-signal)"/><polygon points="14,52 48,39 48,48.5 14,61.5" fill="var(--logo-cut)"/><polygon points="14,72 48,59 48,66 14,79" fill="var(--logo-cut)"/></g><rect x="20.5" y="31.5" width="21" height="4.2" rx="1.2" fill="var(--logo-cut)"/><rect x="23.5" y="21.5" width="15" height="10.5" fill="var(--logo-cut)"/><rect x="27.2" y="23.4" width="7.6" height="7.4" rx="0.6" fill="var(--logo-disc)"/><polygon points="31,12.5 21,22 41,22" fill="var(--logo-cut)"/><circle cx="31" cy="11.5" r="1.4" fill="var(--logo-cut)"/><path d="M 0,68 C 12,75 24,72 38,63 C 54,52 74,50 100,62 L 100,100 L 0,100 Z" fill="var(--logo-disc)"/><path d="M 0,65.5 C 12,72 24,69 37.5,60 C 54,49 74,47.5 100,60 L 100,65 C 75,53.5 56,55 40.5,65 C 25.5,74.5 12,77 0,70 Z" fill="var(--logo-cut)"/><path d="M 2,77.5 C 16,84.5 30,81.5 44.5,72 C 61,61.5 79,60 100,71.5 L 100,76.5 C 80,66 63,67.5 47.5,77 C 31.5,87 16,89.5 2,82 Z" fill="var(--logo-cut)"/><path d="M 10,89 C 24,93.5 38,90.5 52,83 C 67,74.5 82,73.5 98,82.5 L 98,87.5 C 82,79.5 68,80.5 54.5,88 C 40,95.5 24,97.5 10,93 Z" fill="var(--logo-cut)"/></g></svg></span>
+          <span class="brand-text"><span class="brand-name">The Lifesaving Lab</span><span class="brand-sub">Portsmouth Harbor · Est. 2026</span></span>
+        </a>
+        <div class="header-controls">
+          <nav class="primary-nav" aria-label="Primary navigation">
+            <a href="youth-lab.html">Youth Lab</a>
+            <a href="evidence.html" aria-current="page">Evidence &amp; Archive</a>
+            <a href="solver.html">Situation Solver</a>
+            <a href="wisdom.html">Applied Wisdom</a>
+            <a href="about.html">About</a>
+            <a class="nav-cta" href="support.html">Support</a>
+          </nav>
+          <div class="mode-toggle" role="group" aria-label="Display mode">
+            <button type="button" data-set-mode="3d" aria-pressed="true">Night Watch</button>
+            <button type="button" data-set-mode="chart" aria-pressed="false">Chart Mode</button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="interior-hero">
+        <div class="container grid-12 data-opening">
+          <div class="col-7 data-intro">
+            <p class="breadcrumb datum-kicker"><a href="index.html">Home</a> / <a href="evidence.html">Evidence &amp; Archive</a> / Data &amp; Tracking</p>
+            <div class="badge-row"><span class="badge preview">Preview</span></div>
+            <h1>Data &amp; Tracking</h1>
+            <p class="lead">The newest counts of lives lost at sea, beside the figures we publish, with the date each source was last checked.</p>
+            <nav class="page-jumps" aria-label="On this page">
+              <ul>
+                <li><a href="#dynamic-counters">Current Numbers <span aria-hidden="true">↓</span></a></li>
+                <li><a href="#foundational-diff">What Changed <span aria-hidden="true">↓</span></a></li>
+                <li><a href="#freshness-audit">What Comes Out Next <span aria-hidden="true">↓</span></a></li>
+                <li><a href="./assets/data/dynamic_counters.json">Download the Data (JSON) <span aria-hidden="true">→</span></a></li>
+              </ul>
+            </nav>
+          </div>
+          <aside class="col-5 data-rules" aria-labelledby="data-rules">
+            <p class="datum-kicker" id="data-rules">How to Read These Numbers</p>
+            <ul class="field-principles" role="list">
+              <li><strong>Never add the tracks together</strong> Each one counts a different group on a different schedule.</li>
+              <li><strong>A person checks before we publish</strong> Software finds newer numbers. A named person reads the original report before a published figure changes.</li>
+            </ul>
+          </aside>
+          <div class="col-12 data-status" aria-label="Data status">
+            <div class="dash-command-meta">
+              <span class="dash-runner-pill" id="runner-pill"><span class="dash-runner-dot" aria-hidden="true"></span><span id="runner-pill-text">Loading…</span></span>
+              <span>Last updated: <strong id="last-run-time">…</strong></span>
+              <span id="ledger-baseline-meta">Published ledger: loading…</span>
+              <span>Waiting on a human check: <strong id="verify-queue-count">…</strong> records</span>
+            </div>
+            <div class="dash-feed-strip" id="dash-feed-strip" aria-label="Source status"></div>
+            <div class="dash-toast" id="dash-toast" role="status" aria-live="polite" hidden></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="band" id="dynamic-counters">
+        <div class="container">
+          <div class="grid-12 data-section">
+            <div class="col-4">
+              <p class="datum-kicker">01 · Current Numbers</p>
+              <h2>Three separate tracks.</h2>
+            </div>
+            <div class="col-8">
+              <p class="lead">Global drowning counts run 3 to 5 years behind, and they leave out shipwrecks and commercial fishing. So live sea data sits beside the older global baselines, on its own track.</p>
+            </div>
+          </div>
+          <div class="dash-toolbar" role="region" aria-label="Filter current numbers">
+            <div class="dash-filter-group" role="group" aria-label="Filter by track">
+              <span class="dash-filter-label">Track:</span>
+              <button type="button" class="dash-filter-btn" data-track-filter="all" aria-pressed="true">All</button>
+              <button type="button" class="dash-filter-btn" data-track-filter="live_ytd" aria-pressed="false">Live 2026</button>
+              <button type="button" class="dash-filter-btn" data-track-filter="latest_annual" aria-pressed="false">Annual Reports</button>
+              <button type="button" class="dash-filter-btn" data-track-filter="global_baselines" aria-pressed="false">Global Baselines</button>
+            </div>
+            <div class="dash-filter-group" role="group" aria-label="Filter by water type">
+              <span class="dash-filter-label">Waters:</span>
+              <button type="button" class="dash-filter-btn" data-scope-filter="all" aria-pressed="true">All Waters</button>
+              <button type="button" class="dash-filter-btn" data-scope-filter="at-sea" aria-pressed="false">At Sea &amp; Fishing</button>
+              <button type="button" class="dash-filter-btn" data-scope-filter="coastal" aria-pressed="false">Coastal &amp; Boating</button>
+              <button type="button" class="dash-filter-btn" data-scope-filter="general" aria-pressed="false">All Drowning</button>
+            </div>
+          </div>
+
+          <div id="dynamic-counters-mount">
+            <div class="note-box">Loading current numbers…</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="band band-surface" id="foundational-diff">
+        <div class="container">
+          <div class="grid-12 data-section">
+            <div class="col-4">
+              <p class="datum-kicker">02 · Published vs. Newer</p>
+              <h2>What changed since the figures we publish.</h2>
+            </div>
+            <div class="col-8">
+              <p class="lead">Each row sets a published figure beside the newer one. A percent change shows only when both count the same group the same way.</p>
+            </div>
+          </div>
+          <div class="dash-toolbar" role="region" aria-label="Filter changes table">
+            <div class="dash-filter-group" role="group" aria-label="Filter by update type">
+              <span class="dash-filter-label">Show:</span>
+              <button type="button" class="dash-filter-btn" data-diff-filter="all" aria-pressed="true">All Changes</button>
+              <button type="button" class="dash-filter-btn" data-diff-filter="automated" aria-pressed="false">Auto-Updated</button>
+              <button type="button" class="dash-filter-btn" data-diff-filter="annual" aria-pressed="false">New Annual Reports</button>
+              <button type="button" class="dash-filter-btn" data-diff-filter="new_at_sea" aria-pressed="false">New At-Sea Data</button>
+              <button type="button" class="dash-filter-btn" data-diff-filter="lag" aria-pressed="false">No Newer Data Yet</button>
+            </div>
+            <input type="search" class="dash-search" id="diff-search" placeholder="Search by topic, year, or source…" aria-label="Search changes">
+          </div>
+
+          <p class="small muted mono" id="diff-match-count" style="margin-bottom: 10px;">Loading changes…</p>
+
+          <div class="table-wrap">
+            <table class="atlas-table diff-table">
+              <thead>
+                <tr>
+                  <th style="width: 24%;">What We Track</th>
+                  <th style="width: 25%;">Starting Data (Published)</th>
+                  <th style="width: 26%;">Newer Data (Found Automatically)</th>
+                  <th style="width: 15%;">Change</th>
+                  <th style="width: 10%;">Status</th>
+                </tr>
+              </thead>
+              <tbody id="diff-table-body">
+                <tr><td colspan="5">Loading changes…</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section class="band" id="freshness-audit">
+        <div class="container grid-12 data-section">
+          <div class="col-7">
+            <p class="datum-kicker">03 · How Old the Published Figures Are</p>
+            <h2>Why so many records still say 2021.</h2>
+            <p class="small">Each bar counts the published records from one year. Most of the 2021 records are regional and age breakdowns from the WHO’s 2024 global report.</p>
+            <div class="age-chart" id="age-chart-mount"></div>
+            <div class="badge-row" id="grade-summary-mount" style="margin-top: 18px;"></div>
+          </div>
+          <div class="col-5">
+            <p class="datum-kicker">What Comes Out Next</p>
+            <h3 class="data-cal-head">Due this month</h3>
+            <ul class="calendar-list" id="cal-due-now"></ul>
+            <h3 class="data-cal-head">Due next month</h3>
+            <ul class="calendar-list" id="cal-due-next"></ul>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="safety-banner">
+          <span><strong>Not an emergency or dispatch service.</strong> In an active water emergency, hail the U.S. Coast Guard on <strong>VHF Channel 16</strong> or call <strong>911</strong>.</span>
+          <span class="vhf-pill">VHF CH 16 / 911</span>
+        </div>
+        <div class="footer-bottom">
+          <p><a href="evidence.html">← Evidence &amp; Archive</a> · <a href="solver.html">Situation at Sea Solver →</a></p>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script type="module" src="interior-mode.js"></script>
+  <script type="module" src="data-tracking.js"></script>
+</body>
+</html>

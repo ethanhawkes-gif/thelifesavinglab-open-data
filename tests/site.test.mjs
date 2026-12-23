@@ -1,6 +1,9 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
+import { designFiles } from '../site/cinematic.mjs';
+import * as site from '../site/worker.mjs';
+const { default: worker, serveMap } = site; const MAP_ORIGIN = 'https://drowning-watch.vercel.app';
 
 // The site mirrors a few checks in plain browser scripts (it loads no modules). These tests keep the mirrors honest.
 const pii = await readFile('src/lib/pii.js', 'utf8');
@@ -34,4 +37,34 @@ test('the site carries the same bundle rules as the library', () => {
     assert.ok(lend.includes(snippet), `lend.js validator lacks: ${snippet}`);
     assert.ok(mini.includes(snippet), `minischema.js lacks: ${snippet}`);
   }
+});
+
+test('the public pages live in this repository, link to the map and the kernel, and disclose the visit tracker', async () => {
+  const files = await designFiles(); for (const f of ['index.html', 'evidence.html', 'solver.html', 'youth-lab.html', 'wisdom.html', 'about.html', 'support.html', 'atlas-cinematic.css']) assert.ok(files.includes(f), f);
+  for (const f of ['index.html', 'evidence.html']) { const h = await readFile(`site/design/${f}`, 'utf8'); assert.match(h, /href="map\/"/); assert.match(h, /href="kernel\.html"/); }
+  assert.match(await readFile('site/design/index.html', 'utf8'), /This site records visits/); assert.match(await readFile('kernel/kernel.html', 'utf8'), /This site records visits/);
+});
+
+test('a deploy never claims the domain: the Worker in front owns it and adds the tracker', async () => {
+  const t = (await readFile('site/wrangler.toml', 'utf8')).split('\n').filter((l) => !l.startsWith('#')).join('\n'); assert.doesNotMatch(t, /routes|custom_domain|pattern/); assert.match(t, /name = "thelifesavinglab-proxy"/);
+});
+
+test('the map route serves the map repository, passes no visitor data, and fails politely', async () => {
+  const seen = []; const get = async (u, o) => { seen.push([u, o]); return new Response('ok', { headers: { 'content-type': 'text/html', 'set-cookie': 'a=1' } }); };
+  const req = (p, o = {}) => new Request('https://thelifesavinglab.org' + p, o);
+  const r = await serveMap(req('/map/api/who?x=1', { headers: { cookie: 's=1', 'user-agent': 'me', 'cf-connecting-ip': '1.2.3.4' } }), get);
+  assert.equal(seen[0][0], MAP_ORIGIN + '/api/who?x=1'); assert.deepEqual(Object.keys(seen[0][1].headers), ['accept']); assert.equal(r.headers.get('set-cookie'), null);
+  assert.equal((await serveMap(req('/map'), get)).status, 301); assert.equal((await serveMap(req('/map/', { method: 'POST' }), get)).status, 405);
+  const bad = await serveMap(req('/map/'), async () => { throw new Error('down'); }); assert.equal(bad.status, 502); assert.match(await bad.text(), /VHF channel 16 or 911/);
+  await serveMap(req('/map//evil.example/x'), get); assert.equal(new URL(seen.at(-1)[0]).host, new URL(MAP_ORIGIN).host);
+  let asset = 0; await worker.fetch(req('/mapping.html'), { ASSETS: { fetch: async () => { asset++; return new Response('x'); } } }); assert.equal(asset, 1);
+});
+
+test('the site build publishes the kernel page with its data, and the agents\u2019 index points at both', async () => {
+  const build = await readFile('site/build.mjs', 'utf8'); const llms = await readFile('site/src/llms.txt', 'utf8');
+  for (const f of ['kernel.html', 'kernel.json']) { assert.ok(build.includes(`['kernel/${f}', '${f}']`), `build.mjs does not copy ${f}`); assert.ok(llms.includes(`/${f} `), `llms.txt does not name ${f}`); }
+});
+
+test('the Worker exports only functions besides its handler: Cloudflare refuses to start one that exports anything else', () => {
+  for (const [name, v] of Object.entries(site)) if (name !== 'default') assert.equal(typeof v, 'function', `${name} must not be exported`);
 });

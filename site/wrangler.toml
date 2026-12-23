@@ -1,22 +1,18 @@
-# thelifesavinglab.org as a Cloudflare Worker that serves static assets: the built site in site/dist, nothing else.
+# thelifesavinglab.org as a Cloudflare Worker: the built site in site/dist, plus the map route in worker.mjs.
 # Deploy from the repository root:   node site/build.mjs && npx wrangler deploy --config site/wrangler.toml
-# The name is the Worker that holds the custom domains thelifesavinglab.org and www.thelifesavinglab.org (it carried the
-# previous site), so a deploy replaces the live site in place and the domains stay attached. Cloudflare keeps the
-# previous deployments: Workers & Pages → thelifesavinglab-proxy → Deployments → Rollback brings the old site back.
+# Do NOT add the domain here. thelifesavinglab.org and www belong to the Worker "living-bridge-edge", which sits in front,
+# adds the visit tracker, and calls this Worker. A route here would take the domain back and silently remove the tracker.
+# Undo a deploy: Workers & Pages → thelifesavinglab-proxy → Deployments → Rollback, or revert the commit.
 name = "thelifesavinglab-proxy"
+main = "./worker.mjs"
 compatibility_date = "2026-10-01"
 workers_dev = false
 
 [assets]
 directory = "./dist"
+binding = "ASSETS"
+# Only the map goes through worker.mjs; every other address is a file.
+run_worker_first = ["/map", "/map/*"]
 # Old addresses (/chart, /bring, /sources) are real pages that forward; everything else that is missing gets the site's 404 page.
 not_found_handling = "404-page"
-html_handling = "auto-trailing-slash"
-
-[[routes]]
-pattern = "thelifesavinglab.org"
-custom_domain = true
-
-[[routes]]
-pattern = "www.thelifesavinglab.org"
-custom_domain = true
+html_handling = "none"

@@ -1,0 +1,362 @@
+id: https://lifesavinglab.org/ontology/solver
+name: situation_at_sea_solver
+title: Situation at Sea Solver ontology
+description: >-
+  Cases (historical incidents, drills, simulations, live missions), the decisions made in them
+  with the picture known at the time, rescuer grades, playbooks, and the rescue directory.
+  See docs/ontology.md for the design rules.
+version: 0.1.0
+license: CC-BY-4.0
+prefixes:
+  linkml: https://w3id.org/linkml/
+  sas: https://lifesavinglab.org/ontology/solver/
+default_prefix: sas
+default_range: string
+imports:
+  - linkml:types
+
+classes:
+
+  # ---------- cases ----------
+  Case:
+    description: One incident, drill, simulation or live mission.
+    attributes:
+      id: {identifier: true}
+      kind: {range: CaseKind, required: true}
+      title: {}
+      situation_types: {range: SituationType, multivalued: true, required: true}
+      start_time: {range: datetime, description: "Time of the initiating event, local time with offset"}
+      place: {range: Place, inlined: true}
+      conditions: {range: Conditions, inlined: true, description: "Conditions at the start of the case"}
+      vessels: {range: Vessel, multivalued: true, inlined_as_list: true}
+      persons: {range: Person, multivalued: true, inlined_as_list: true}
+      timeline: {range: TimelineEntry, multivalued: true, inlined_as_list: true}
+      decisions: {range: Decision, multivalued: true, inlined_as_list: true}
+      responders: {range: Organization, multivalued: true, description: "Organizations that responded"}
+      outcome_summary: {description: "Hindsight: what ultimately happened"}
+      findings: {multivalued: true, description: "Hindsight: investigation findings and contributing factors"}
+      preventability: {range: PreventabilityAssessment, inlined: true}
+      reenacts: {range: Case, description: "For drills and simulations: the historical case being re-enacted"}
+      provenance: {range: Provenance, multivalued: true, inlined_as_list: true}
+
+  Place:
+    attributes:
+      latitude: {range: float}
+      longitude: {range: float}
+      position_precision_nm: {range: float, description: "Uncertainty radius in nautical miles"}
+      place_name: {description: "e.g. 2 nm SE of Whaleback Light"}
+      waterbody: {description: "e.g. Piscataqua River, Gulf of Maine"}
+      region: {description: "State or USCG sector"}
+      distance_offshore_nm: {range: float}
+
+  Conditions:
+    attributes:
+      observed_at: {range: datetime}
+      air_temp_f: {range: float}
+      water_temp_f: {range: float}
+      wind_kt: {range: float}
+      wind_dir: {}
+      seas_ft: {range: float}
+      visibility_nm: {range: float}
+      daylight: {range: Daylight}
+      tide_stage: {range: TideStage}
+      origin: {range: ConditionsOrigin, description: "Reported in the source, or joined from NOAA by time and place"}
+
+  Vessel:
+    attributes:
+      id: {identifier: true}
+      name: {}
+      vessel_type: {range: VesselType}
+      fishing_gear: {range: FishingGear}
+      length_ft: {range: float}
+      crew_size: {range: integer}
+      single_handed: {range: boolean}
+      hailing_port: {}
+      equipment: {range: EquipmentStatus, multivalued: true, inlined_as_list: true}
+
+  EquipmentStatus:
+    attributes:
+      kind: {range: EquipmentKind, required: true}
+      carried: {range: boolean}
+      used: {range: boolean}
+      worked: {range: boolean}
+      seconds_to_deploy: {range: integer}
+      notes: {}
+
+  Person:
+    description: Anonymized. Names stay in the source document, not here.
+    attributes:
+      id: {identifier: true}
+      role: {range: PersonRole, required: true}
+      age_band: {range: AgeBand}
+      experience_years: {range: integer}
+      pfd_worn: {range: TriState}
+      immersion_suit_worn: {range: TriState}
+      tethered: {range: TriState}
+      minutes_in_water: {range: float}
+      outcome: {range: PersonOutcome}
+      cause_of_death: {range: CauseOfDeath}
+
+  TimelineEntry:
+    attributes:
+      offset_seconds: {range: integer, required: true, description: "Seconds from the case start_time; negative for before the initiating event"}
+      time_confidence: {range: Confidence}
+      actor_role: {}
+      actor_org: {range: Organization}
+      kind: {range: TimelineKind, required: true}
+      channel: {range: Channel}
+      description: {required: true}
+      provenance: {range: Provenance, inlined: true}
+
+  # ---------- decisions and the loop ----------
+  Decision:
+    description: A point where someone chose. Judged against `picture` (what was known then), never against the outcome.
+    attributes:
+      id: {identifier: true}
+      offset_seconds: {range: integer, required: true}
+      seat: {range: Seat, required: true}
+      decision_maker_role: {}
+      question: {required: true, description: "e.g. Go now or wait? Who makes the radio call?"}
+      options_considered: {multivalued: true}
+      choice: {}
+      rationale: {}
+      picture: {range: PictureSnapshot, inlined: true, required: true}
+      call_phase: {range: CallPhase}
+      principles: {range: Principle, multivalued: true}
+      morganisms: {multivalued: true, description: "AWNP Morganism registry ids"}
+      time_to_decide_seconds: {range: integer}
+      tasks: {range: TaskAssignment, multivalued: true, inlined_as_list: true}
+      solver_suggestion: {range: SolverSuggestion, inlined: true}
+      grades: {range: Grade, multivalued: true, inlined_as_list: true}
+      provenance: {range: Provenance, inlined: true}
+
+  PictureSnapshot:
+    description: The situation board at a moment. Only what the decision maker knew then.
+    attributes:
+      last_known_position: {range: Place, inlined: true}
+      position_confidence: {range: Confidence}
+      persons_aboard: {range: integer}
+      persons_in_water: {range: integer}
+      severity_flags: {range: SeverityFlag, multivalued: true}
+      conditions: {range: Conditions, inlined: true}
+      open_questions: {multivalued: true}
+      seconds_since_update: {range: integer}
+
+  TaskAssignment:
+    description: Every job has someone's name on it.
+    attributes:
+      task: {required: true}
+      owner_role: {}
+      assigned_offset_seconds: {range: integer}
+      completed_offset_seconds: {range: integer}
+
+  SolverSuggestion:
+    attributes:
+      model_version: {required: true}
+      text: {required: true}
+      accepted: {range: boolean}
+      generated_at: {range: datetime}
+
+  Grade:
+    description: A rescuer's or fisherman's judgment of one decision, against its picture.
+    attributes:
+      target: {range: GradeTarget, required: true, description: "The actual choice, or the Solver's suggestion"}
+      grader_role: {}
+      grader_experience_years: {range: integer}
+      blind: {range: boolean, description: "Grader did not know whether a person or the Solver made the call"}
+      dimension: {range: GradeDimension, required: true}
+      score: {range: integer, minimum_value: 1, maximum_value: 5, required: true}
+      rationale: {}
+      better_alternative: {}
+      graded_at: {range: datetime}
+
+  PreventabilityAssessment:
+    attributes:
+      preventable: {range: Preventable, required: true}
+      interventions: {range: Intervention, multivalued: true}
+      rationale: {}
+      assessor: {}
+
+  # ---------- knowledge ----------
+  Intervention:
+    description: A way to prevent or shorten an emergency. Also used as a testable hypothesis.
+    attributes:
+      id: {identifier: true}
+      name: {required: true, description: "e.g. PFD wear, MOB drills, AIS-MOB beacon, drone first, Solver-guided first minutes"}
+      mechanism: {}
+      situation_types: {range: SituationType, multivalued: true}
+      evidence: {range: Provenance, multivalued: true, inlined_as_list: true}
+      test_plan: {}
+
+  Practice:
+    attributes:
+      id: {identifier: true}
+      statement: {required: true}
+      situation_types: {range: SituationType, multivalued: true}
+      seat: {range: Seat}
+      root_cause: {description: "Why this situation goes wrong (mirrors the nonprofit Situation Solver entry)"}
+      key_insight: {description: "One-line takeaway"}
+      principles: {range: Principle, multivalued: true}
+      morganisms: {multivalued: true, description: "AWNP Morganism registry ids"}
+      evidence_level: {range: EvidenceLevel}
+      provenance: {range: Provenance, multivalued: true, inlined_as_list: true}
+
+  Playbook:
+    description: The ordered script the Solver walks for one situation and one seat.
+    attributes:
+      id: {identifier: true}
+      situation_type: {range: SituationType, required: true}
+      seat: {range: Seat, required: true}
+      version: {}
+      steps: {range: PlaybookStep, multivalued: true, inlined_as_list: true}
+
+  PlaybookStep:
+    attributes:
+      order: {range: integer, required: true}
+      phase: {required: true, description: "e.g. calm, location, severity, full picture; or immediate actions, mayday, maneuver, recover, aftercare"}
+      prompt: {required: true, description: "What the Solver says or asks"}
+      principle: {range: Principle}
+      practice: {range: Practice}
+      target_seconds: {range: integer, description: "Should be done within this many seconds of case start"}
+
+  # ---------- directory ----------
+  Organization:
+    attributes:
+      id: {identifier: true}
+      name: {required: true}
+      kind: {range: OrganizationKind}
+      parent: {range: Organization}
+      jurisdiction: {}
+      home_place: {range: Place, inlined: true}
+      capabilities: {multivalued: true}
+      assets: {range: Asset, multivalued: true, inlined_as_list: true}
+      active_from: {range: date}
+      active_to: {range: date}
+
+  Asset:
+    attributes:
+      id: {identifier: true}
+      kind: {range: AssetKind, required: true}
+      designation: {description: "e.g. 47-ft MLB 47xxx"}
+
+  # ---------- provenance ----------
+  Source:
+    attributes:
+      id: {identifier: true}
+      kind: {range: SourceKind, required: true}
+      title: {}
+      url: {range: uri}
+      archive_id: {description: "e.g. NARA identifier, NTSB case number, USCG activity number"}
+      publisher: {}
+      published: {range: date}
+
+  Provenance:
+    attributes:
+      source: {range: Source, required: true}
+      locator: {description: "Page, paragraph, log entry"}
+      extraction_method: {range: ExtractionMethod}
+      extractor: {description: "Person or model id"}
+      confidence: {range: Confidence}
+
+  # ---------- container for files ----------
+  Dataset:
+    tree_root: true
+    attributes:
+      cases: {range: Case, multivalued: true, inlined_as_list: true}
+      organizations: {range: Organization, multivalued: true, inlined_as_list: true}
+      sources: {range: Source, multivalued: true, inlined_as_list: true}
+      interventions: {range: Intervention, multivalued: true, inlined_as_list: true}
+      practices: {range: Practice, multivalued: true, inlined_as_list: true}
+      playbooks: {range: Playbook, multivalued: true, inlined_as_list: true}
+
+enums:
+  CaseKind:
+    permissible_values: {historical_incident: {}, drill: {}, simulation: {}, live_mission: {}}
+  SituationType:
+    description: Aligned with MISLE/BARD event types where possible.
+    permissible_values:
+      person_overboard: {}
+      taking_on_water: {}
+      capsize: {}
+      sinking: {}
+      fire: {}
+      grounding: {}
+      collision: {}
+      disabled_no_power: {}
+      medical: {}
+      entanglement_in_gear: {}
+      overdue_missed_check_in: {}
+      swimmer_in_distress: {}
+      abandon_ship: {}
+  Seat:
+    permissible_values:
+      crew_onboard: {description: "Captain and crew aboard (grant: offline onboard tool)"}
+      shore_response: {description: "Coast Guard or shore command post (explainer)"}
+      rescue_unit: {description: "Crew of a responding boat, aircraft or drone"}
+  CallPhase:
+    description: Shore-response call order from the explainer.
+    permissible_values:
+      calm: {description: "0 Calm everyone down"}
+      location: {description: "1 Location first"}
+      severity: {description: "2 How serious it is"}
+      full_picture: {description: "3 The full picture"}
+  Principle:
+    description: >-
+      The eight insights of Applied Wisdom for the Nonprofit Sector (2nd ed., 2026), in book order.
+      Finer-grained Morganisms (e.g. "Make a decision, manage the consequences") go in the
+      `morganisms` slots as AWNP registry ids such as morganism-whos-got-the-monkey.
+    permissible_values:
+      cultivating_culture: {description: "Ch. 1"}
+      respect_and_trust: {description: "Ch. 2 Respect and Trust Your People"}
+      bad_news_is_good_news: {description: "Ch. 3 Bad News is Good News (if you do something about it)"}
+      develop_court_sense: {description: "Ch. 4 Develop Court Sense (read the driving forces, adjust in real time)"}
+      the_whole_job: {description: "Ch. 5 The Whole Job"}
+      prioritize_and_focus: {description: "Ch. 6 Prioritize and Focus"}
+      book_it_and_ship_it: {description: "Ch. 7 Book It and Ship It (decide, act, finish)"}
+      whos_got_the_monkey: {description: "Ch. 8 Who's Got the Monkey? (every problem has one owner)"}
+  SeverityFlag:
+    permissible_values: {person_in_water: {}, taking_on_water: {}, no_power: {}, injury: {}, fire: {}, capsized: {}, rough_seas: {}, no_contact: {}}
+  TimelineKind:
+    permissible_values: {observation: {}, communication: {}, action: {}, alert: {}, decision: {}, arrival_on_scene: {}, recovery: {}, medical_care: {}, stand_down: {}}
+  Channel:
+    permissible_values: {vhf_16: {}, vhf_other: {}, dsc: {}, epirb: {}, plb: {}, ais_mob: {}, cell_phone: {}, satellite: {}, voice_onboard: {}, visual_signal: {}}
+  VesselType:
+    permissible_values: {commercial_fishing: {}, charter_fishing: {}, passenger: {}, towing: {}, recreational_power: {}, recreational_sail: {}, paddle_craft: {}, personal_watercraft: {}, government: {}, other: {}}
+  FishingGear:
+    permissible_values: {lobster_trap: {}, gillnet: {}, trawl: {}, scallop_dredge: {}, longline: {}, purse_seine: {}, hook_and_line: {}, other: {}}
+  EquipmentKind:
+    permissible_values: {pfd: {}, immersion_suit: {}, life_ring: {}, mob_recovery_device: {}, boarding_ladder: {}, life_raft: {}, epirb: {}, plb: {}, ais_mob_beacon: {}, vhf_dsc: {}, flares: {}, tether: {}, engine_kill_switch: {}}
+  PersonRole:
+    permissible_values: {captain: {}, crew: {}, passenger: {}, swimmer: {}, rescuer: {}, bystander: {}}
+  AgeBand:
+    permissible_values: {under_18: {}, age_18_24: {}, age_25_44: {}, age_45_64: {}, age_65_plus: {}}
+  TriState:
+    permissible_values: {"yes": {}, "no": {}, unknown: {}}
+  PersonOutcome:
+    permissible_values: {survived_uninjured: {}, survived_injured: {}, died: {}, missing: {}}
+  CauseOfDeath:
+    permissible_values: {drowning: {}, hypothermia: {}, trauma: {}, cardiac: {}, unknown: {}}
+  Preventable:
+    permissible_values: {"yes": {}, likely: {}, unlikely: {}, "no": {}, unknown: {}}
+  GradeTarget:
+    permissible_values: {actual_choice: {}, solver_suggestion: {}}
+  GradeDimension:
+    permissible_values: {timeliness: {}, priority: {}, communication: {}, ownership: {}, use_of_information: {}, overall: {}}
+  EvidenceLevel:
+    permissible_values: {regulation: {}, investigation_finding: {}, drill_tested: {}, peer_reviewed: {}, expert_consensus: {}, practitioner_experience: {}}
+  OrganizationKind:
+    permissible_values: {uscg_station: {}, uscg_air_station: {}, uscg_cutter: {}, uscg_sector: {}, life_saving_station_historical: {}, marine_patrol: {}, fire_department: {}, harbor_master: {}, commercial_assistance: {}, volunteer: {}, other: {}}
+  AssetKind:
+    permissible_values: {motor_lifeboat: {}, response_boat: {}, surfboat_historical: {}, helicopter: {}, fixed_wing: {}, cutter: {}, drone: {}, uncrewed_surface_vessel: {}, good_samaritan_vessel: {}}
+  SourceKind:
+    permissible_values: {investigation_report: {}, news_release: {}, log_book: {}, newspaper: {}, dataset: {}, interview: {}, drill_recording: {}, regulation: {}, guidance: {}}
+  ExtractionMethod:
+    permissible_values: {human: {}, llm: {}, ocr_then_llm: {}, structured_import: {}}
+  Confidence:
+    permissible_values: {high: {}, medium: {}, low: {}}
+  Daylight:
+    permissible_values: {day: {}, night: {}, twilight: {}}
+  TideStage:
+    permissible_values: {flood: {}, ebb: {}, high_slack: {}, low_slack: {}}
+  ConditionsOrigin:
+    permissible_values: {reported: {}, noaa_joined: {}, estimated: {}}

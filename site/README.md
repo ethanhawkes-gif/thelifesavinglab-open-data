@@ -2,7 +2,7 @@
 
 `site/src/` is the source of thelifesavinglab.org's prototype: one page, hash routes (`#toll`, `#ledger`, `#tree`, `#pilots`,
 `#harbor`, `#watch`, `#june`, `#wisdom`, `#gaps`, `#register`, `#lend`, `#contribute`, `#glossary`), no build step beyond copying
-files, no framework, no tracking. The data it shows is not kept here: `site/build.mjs` copies it from `estimates/`,
+files, no framework. The data it shows is not kept here: `site/build.mjs` copies it from `estimates/`,
 `tasks/`, `receipts/` and `watch/` at build time, so a merged change to any of those is live on the next deploy.
 
 ```
@@ -16,6 +16,17 @@ python3 -m http.server -d site/dist 8080   # preview at http://localhost:8080
 console errors, text below WCAG AA contrast, heading-order or labelling slips, and a register or lend checker that
 does not work. `--shots` writes full-page screenshots to `site/dist/shots/`. CI runs it on every change to the site or
 its data (`.github/workflows/site-check.yml`) and keeps the screenshots for a week.
+
+## Public homepage
+
+`site/design/` is the source of the public pages (home, evidence, solver, youth lab, wisdom, about, support). Edit them here.
+Until 23 December 2026 they were uploaded to Cloudflare by hand and this repository held an older site, so the two drifted.
+GitHub is now the only place a change is made: a merge to main that touches `site/`, `kernel/` or the data deploys it.
+
+`/map/` is the world drowning map. Its source is the `drowning-watch` repository, which publishes itself; `site/worker.mjs`
+serves it under this address, so there is no second copy here.
+
+The former home and its tools remain at `/open-data.html`. Bookmarked legacy hashes still reach the old application, and directory routes (for example `/about/`) remain distinct from the new flat pages (`/about.html`). To verify a release, test both domain names, the homepage's distinctive title, the new navigation/CSS/JS, a legacy route and a missing page; a 200 alone does not establish which site is live. Record the active Worker version before promotion so the deployment can be rolled back without changing DNS.
 
 ## Deploying
 
@@ -33,7 +44,11 @@ assets directory `site/dist`, custom domain `thelifesavinglab.org`). Two ways to
 What a deploy carries: the one-page app at `/`, the pages the previous site had (`/history/`, `/bridge/`, `/cohort/`,
 `/compact/`, `/stations/`), forwarding pages for its old addresses (`/chart`, `/bring`, `/sources`), the previous
 site's data file at its old address (`/data/drowning-estimates.json`), a `404.html`, `robots.txt`, `sitemap.txt`,
-`llms.txt`, and the data files under `/data/`.
+`llms.txt`, the data files under `/data/`, and the Drowning Prevention Kernel (`/kernel.html`, `/kernel.json`, with
+`/kernel` as a short address).
+
+The kernel is copied from `kernel/`, where it is built and checked. A change under `kernel/` alone does not deploy: run
+`deploy-site` by hand in GitHub Actions, or add `kernel/**` to the paths in that workflow.
 
 `.github/workflows/pages.yml` can publish the same build to GitHub Pages instead (set the repository's Pages source to
 "GitHub Actions" and the variable `PAGES_ENABLED` = `true`); it is a fallback, not the site of record.
@@ -63,4 +78,5 @@ task and is not the site of record.
 ## Rules the site keeps
 
 No figure is summed across sources or waters unless the row that does it says so. Every number links to its ledger row.
-Nothing on the site dispatches help, and the banner says so on every page. No names, no precise positions, no tracking.
+Nothing on the site dispatches help, and the banner says so on every page. No names of victims, no precise positions. The site records visits (pages, clicks, scrolling, whether a form was
+sent, never what was typed) through `/_s/s.js`, which the Worker in front of this one adds. The footer says so; keep it saying so.

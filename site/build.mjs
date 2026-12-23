@@ -1,9 +1,10 @@
 #!/usr/bin/env node
 // Builds the static site into site/dist: wraps src/index.html in a document, copies the assets, and pulls the data
-// from the repository's own folders (estimates/, tasks/, receipts/, watch/) so the site never carries a second copy.
+// from the repository's own folders (estimates/, tasks/, receipts/, watch/, kernel/) so the site never carries a second copy.
 //   node site/build.mjs            # writes site/dist
 //   npx serve site/dist            # or: python3 -m http.server -d site/dist 8080
-import { cp, mkdir, readFile, writeFile, rm, readdir } from 'node:fs/promises';
+import { installCinematic } from './cinematic.mjs';
+import { appendFile, cp, mkdir, readFile, writeFile, rm, readdir } from 'node:fs/promises';
 import { execFileSync } from 'node:child_process';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -18,6 +19,7 @@ const DATA = [
   ['estimates/tree.json', 'data/tree.json'], ['estimates/README.md', 'data/schema.md'], ['estimates/register-template.csv', 'data/register-template.csv'],
   ['tasks/tasks.json', 'data/tasks.json'], ['tasks/bundle.schema.json', 'data/bundle.schema.json'],
   ['receipts/lend.json', 'data/receipts.json'], ['watch/feed.json', 'data/watch-feed.json'],
+  ['kernel/kernel.html', 'kernel.html'], ['kernel/kernel.json', 'kernel.json'], // the Drowning Prevention Kernel: one page that needs nothing else, and its data
 ];
 
 const ORIGIN = process.env.SITE_ORIGIN || 'https://thelifesavinglab.org';
@@ -123,7 +125,7 @@ async function main() {
   await rm(OUT, { recursive: true, force: true });
   await mkdir(path.join(OUT, 'data'), { recursive: true });
   const body = await readFile(path.join(SRC, 'index.html'), 'utf8');
-  await writeFile(path.join(OUT, 'index.html'), HEAD + local(body.replace(/^<title>.*<\/title>\n<meta name="claude:viewport-fit-sides"[^>]*>\n/, '')) + FOOT);
+  await writeFile(path.join(OUT, 'open-data.html'), HEAD + local(body.replace(/^<title>.*<\/title>\n<meta name="claude:viewport-fit-sides"[^>]*>\n/, '')) + FOOT);
   for (const f of ['site.css', 'charts.js', 'extra.js', 'register.js', 'lend.js', 'pilots.js', 'harbor.js', 'briefs.js', 'app.js', 'static.js', 'agents.js']) await cp(path.join(SRC, f), path.join(OUT, f));
   const pages = await staticPages(body);
   await redirects();
@@ -138,7 +140,9 @@ async function main() {
   if (STAGING) await writeFile(path.join(OUT, '_headers'), '/*\n  X-Robots-Tag: noindex, nofollow, noarchive\n');
   await cp(path.join(SRC, 'llms.txt'), path.join(OUT, 'llms.txt'));
   await writeFile(path.join(OUT, '404.html'), head('Not found · The Life-Saving Lab', DESC, '/404.html') + body.slice(0, body.indexOf('<main')).replace(/href="#(?!app)/g, 'href="/#').replace(/src="img\//g, 'src="/img/').replace(/href="(site\.css)"/g, 'href="/$1"') + '<main id="app"><section class="section"><div class="wrap stack"><p class="eyebrow">Not found</p><h1 class="display h2">There is no page at this address.</h1><p class="lede">The site moved to one page with sections. <a href="/">Start at the front</a>, or open <a href="/#ledger">the ledger</a>, <a href="/#tree">the tree</a>, <a href="/history/">the history</a> or <a href="/bridge/">the span brief</a>.</p></div></section></main>' + FOOT);
-  await writeFile(path.join(OUT, 'sitemap.txt'), ['/', ...pages.map((p) => `/${p}/`)].map((p) => ORIGIN + p).join('\n') + '\n');
+  await writeFile(path.join(OUT, 'sitemap.txt'), ['/', '/evidence.html', '/map/', '/kernel.html', ...pages.map((p) => `/${p}/`)].map((p) => ORIGIN + p).join('\n') + '\n');
+  await installCinematic(OUT,[...pages,...REDIRECTS.map(([name]) => name)]);
+  await appendFile(path.join(OUT, '_redirects'), '/kernel /kernel.html 302\n/kernel/ /kernel.html 302\n'); // the short address
   console.log(`built ${OUT}: index.html, ${pages.length} pages (${pages.join(', ')}), ${REDIRECTS.length} redirects, ${DATA.length + 3} data files`);
 }
 main().catch((e) => { console.error(e); process.exit(1); });

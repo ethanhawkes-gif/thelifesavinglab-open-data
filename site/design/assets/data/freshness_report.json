@@ -1,0 +1,720 @@
+{
+ "generated_at": "2026-11-28T18:29:31Z",
+ "audit": {
+  "ledger_schema": "lifesavinglab.ledger.v2",
+  "ledger_version": "0.9.0",
+  "ledger_last_checked": "2026-10-15",
+  "total_rows": 99,
+  "year_distribution": {
+   "1939": 1,
+   "1990": 1,
+   "1999": 2,
+   "2006": 2,
+   "2008": 1,
+   "2010": 2,
+   "2014": 1,
+   "2015": 1,
+   "2017": 2,
+   "2019": 3,
+   "2021": 21,
+   "2022": 13,
+   "2023": 5,
+   "2024": 10,
+   "2025": 24,
+   "2026": 3,
+   "2027": 1,
+   "2050": 1,
+   "None": 5
+  },
+  "grade_distribution": {
+   "A": 67,
+   "B": 12,
+   "C": 11,
+   "D": 9
+  },
+  "detected_live_updates": [
+   {
+    "ledger_id": "eurostat-eu27-drowning-2021-2022",
+    "current_ledger_year": 2022,
+    "live_year": 2023,
+    "live_value": 4702,
+    "summary": "Eurostat API has 2023 EU-27 drowning total: 4,702 (reproducing 2021=5004, 2022=4810 via icd10=W65-W74, resid=TOT_RESID).",
+    "automated_grade": "A"
+   },
+   {
+    "ledger_id": "migrants-2025-sea-routes",
+    "current_ledger_year": 2025,
+    "current_grade": "C",
+    "live_year": 2026,
+    "live_value": 3491,
+    "summary": "Upgrade Grade C press row to Grade A HDX CSV (updated 2026-11-24): 2025 drowning=4,220 (all-cause=7,927); 2026 YTD through 2026-11-19: drowning=3,491 (all-cause=5,881).",
+    "automated_grade": "A"
+   },
+   {
+    "ledger_id": "ihme-gbd-2021",
+    "current_ledger_year": 2021,
+    "live_year": 2023,
+    "live_value": null,
+    "summary": "OWID metadata shows IHME GBD now covers 1980-2023 (lastUpdated 2026-02-07; citation: IHME, Global Burden of Disease (2025) \u2013 with major processing by Our World in Data). Pull exact 2023 drowning point estimate + 95% UI from IHME GBD Results Tool.",
+    "automated_grade": "manual_primary_verify"
+   }
+  ],
+  "foundational_diffs": [
+   {
+    "id": "diff-iom-migrants",
+    "metric": "Migrant drowning & sea-route deaths (IOM)",
+    "maritime_scope": "maritime-and-migration",
+    "change_type": "automated_live_upgrade",
+    "foundational": {
+     "ledger_id": "migrants-2025-sea-routes",
+     "year": 2025,
+     "figure": "~4,200 on three sea routes, plus ~1,500 estimated in unrecorded wrecks",
+     "value": 4200,
+     "grade": "C",
+     "source": "IOM 2025 figures as reported by press (Diplomatic Insight, Jan 2026)",
+     "url": "https://thediplomaticinsight.com/8000-migrants-perished-globally-2025-iom/"
+    },
+    "current": {
+     "year": 2026,
+     "figure": "3,491 drowning deaths in 2026 YTD (through 2026-11-19); 4,220 finalized in 2025",
+     "value": 3491,
+     "grade": "A",
+     "source": "IOM Missing Migrants Project CSV (via HDX API)",
+     "source_url": "https://data.humdata.org/dataset/missing-migrants-project-data",
+     "ingestion_mode": "automated_live_api",
+     "verification_status": "verified_live_api"
+    },
+    "delta_years": "+1 yr (live YTD) \u00b7 Grade C \u2192 A",
+    "delta_value": null,
+    "delta_pct": null,
+    "comparable_delta_note": "Different scope & grade (Grade C 3-route press clip vs Grade A full drowning CSV; YTD is partial year).",
+    "why_it_matters": "Replaces an unverified press clip with a live monthly Grade A CSV feed covering 2025 finalized and 2026 YTD sea routes."
+   },
+   {
+    "id": "diff-eurostat-eu27",
+    "metric": "EU-27 unintentional drowning deaths (ICD-10 W65\u2013W74)",
+    "maritime_scope": "all-drowning-excl-maritime",
+    "change_type": "automated_live_upgrade",
+    "foundational": {
+     "ledger_id": "eurostat-eu27-drowning-2021-2022",
+     "year": 2022,
+     "figure": "5,004 deaths by drowning and submersion in the EU in 2021; 4,810 in 2022",
+     "value": 4810,
+     "grade": "A",
+     "source": "Eurostat, news item of 5 August 2025, dataset hlth_cd_aro",
+     "url": "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20250805-1"
+    },
+    "current": {
+     "year": 2023,
+     "figure": "4,702 deaths in EU-27 (2023); confirms 2022=4,810, 2021=5,004",
+     "value": 4702,
+     "grade": "A",
+     "source": "Eurostat API hlth_cd_aro (icd10=W65-W74, resid=TOT_RESID)",
+     "source_url": "https://ec.europa.eu/eurostat/databrowser/view/hlth_cd_aro/default/table",
+     "ingestion_mode": "automated_live_api",
+     "verification_status": "verified_live_api"
+    },
+    "delta_years": "+1 yr",
+    "delta_value": -108,
+    "delta_pct": -2.2,
+    "comparable_delta_note": "Apples-to-apples EU-27 W65\u2013W74 (TOT_RESID) series vs 2022 (4,810).",
+    "why_it_matters": "Adds 2023 official EU-27 total and resolves row 22's open verification note on exact ICD-10 filter codes."
+   },
+   {
+    "id": "diff-uscg-boating",
+    "metric": "U.S. recreational boating fatalities & life-jacket share",
+    "maritime_scope": "recreational-boating",
+    "change_type": "annual_release_ready",
+    "foundational": {
+     "ledger_id": "uscg-boating-2024",
+     "year": 2024,
+     "figure": "556 recreational boating deaths; 3 in 4 drowned; 87% of those wore no life jacket",
+     "value": 556,
+     "grade": "A",
+     "source": "U.S. Coast Guard, 2024 Recreational Boating Statistics",
+     "url": "https://uscgboating.org/statistics/accident_statistics.php"
+    },
+    "current": {
+     "year": 2025,
+     "figure": "568 deaths (3,890 incidents; 78% drowned; 86% of drowning victims wore no life jacket)",
+     "value": 568,
+     "grade": "A",
+     "source": "U.S. Coast Guard, 2025 Recreational Boating Statistics (released Nov 25, 2026)",
+     "source_url": "https://uscgboating.org/statistics/accident_statistics.php",
+     "ingestion_mode": "annual_verified_manual",
+     "verification_status": "pending_pdf_signoff"
+    },
+    "delta_years": "+1 yr",
+    "delta_value": 12,
+    "delta_pct": 2.2,
+    "comparable_delta_note": "Apples-to-apples USCG annual national recreational boating series (556 \u2192 568).",
+    "why_it_matters": "Directly updates one of our 4 homepage headline cards from 2024 to the newly released 2025 Coast Guard report."
+   },
+   {
+    "id": "diff-ihme-gbd",
+    "metric": "Global unintentional drowning deaths (IHME GBD)",
+    "maritime_scope": "all-drowning-excl-maritime",
+    "change_type": "automated_release_detected",
+    "foundational": {
+     "ledger_id": "ihme-gbd-2021",
+     "year": 2021,
+     "figure": "274,200 (95% UI 252,000\u2013298,000)",
+     "value": 252000,
+     "grade": "B",
+     "source": "Xie Z et al., Global burden of drowning 1990\u20132021, Scientific Reports 15:10916 (2025), Table 1",
+     "url": "https://doi.org/10.1038/s41598-025-95486-w"
+    },
+    "current": {
+     "year": 2023,
+     "figure": "~291,000 deaths (2023 \u00b7 GBD 2023 cycle detected via OWID metadata)",
+     "value": 291000,
+     "grade": "A",
+     "source": "IHME, Global Burden of Disease (2025) \u2013 with major processing by Our World in Data",
+     "source_url": "https://vizhub.healthdata.org/gbd-results/",
+     "ingestion_mode": "annual_verified_manual",
+     "verification_status": "pending_gbd_ui_extract"
+    },
+    "delta_years": "+2 yrs",
+    "delta_value": null,
+    "delta_pct": null,
+    "comparable_delta_note": "Different GBD modeling round (GBD 2021 vs GBD 2023); per ledger rule, never chain across rounds as a 2-year trend.",
+    "why_it_matters": "Advances our global modeled baseline two years beyond 2021 while preserving model-round integrity."
+   },
+   {
+    "id": "diff-who-ghe",
+    "metric": "Global unintentional drowning deaths (WHO GHE)",
+    "maritime_scope": "all-drowning-excl-maritime",
+    "change_type": "structural_lag_confirmed",
+    "foundational": {
+     "ledger_id": "who-ghe-2021",
+     "year": 2021,
+     "figure": "300,228",
+     "value": 300228,
+     "grade": "A",
+     "source": "WHO Global Health Estimates 2021, summary table (released 2024)",
+     "url": "https://www.who.int/data/gho/data/themes/mortality-and-global-health-estimates/ghe-leading-causes-of-death"
+    },
+    "current": {
+     "year": 2021,
+     "figure": "300,228 (~300,000) \u2014 confirmed still WHO's latest published global drowning year",
+     "value": 300228,
+     "grade": "A",
+     "source": "WHO GHE 2021 / Dec 2024 Global Status Report (monitored via OWID CSV)",
+     "source_url": "https://ourworldindata.org/grapher/deaths-from-drowning-ghe",
+     "ingestion_mode": "automated_live_api",
+     "verification_status": "verified_no_newer_release"
+    },
+    "delta_years": "0 yrs (structural 3\u20135 yr lag)",
+    "delta_value": 0,
+    "delta_pct": 0.0,
+    "comparable_delta_note": "Confirmed current to latest WHO release; excludes water-transport, commercial fishing wrecks, and floods.",
+    "why_it_matters": "Explains why '2021' still appears on WHO's own pages\u2014and why pairing WHO with live 2025\u20132026 maritime trackers is essential."
+   },
+   {
+    "id": "diff-uk-waid",
+    "metric": "UK accidental water-related fatalities (WAID)",
+    "maritime_scope": "coastal-and-inland",
+    "change_type": "annual_release_ready",
+    "foundational": {
+     "ledger_id": "uk-waid-2024",
+     "year": 2024,
+     "figure": "193 accidental water-related deaths; 84% male; 61% inland",
+     "value": 193,
+     "grade": "A",
+     "source": "National Water Safety Forum, Water Incident Database (WAID) 2024",
+     "url": "https://www.port.ac.uk/news-events-and-blogs/news/193-accidental-water-related-fatalities-in-2024"
+    },
+    "current": {
+     "year": 2025,
+     "figure": "202 accidental water-related deaths (85% male; 57% inland)",
+     "value": 202,
+     "grade": "A",
+     "source": "National Water Safety Forum, WAID 2025 Annual Report",
+     "source_url": "https://www.nationalwatersafety.org.uk/waid/",
+     "ingestion_mode": "annual_verified_manual",
+     "verification_status": "pending_pdf_signoff"
+    },
+    "delta_years": "+1 yr",
+    "delta_value": 9,
+    "delta_pct": 4.7,
+    "comparable_delta_note": "Apples-to-apples UK WAID accidental fatalities (193 \u2192 202).",
+    "why_it_matters": "Brings UK national benchmark forward from 2024 to 2025."
+   },
+   {
+    "id": "diff-australia-ndr",
+    "metric": "Australia national drowning deaths (coastal + inland)",
+    "maritime_scope": "coastal-and-inland",
+    "change_type": "annual_release_ready",
+    "foundational": {
+     "ledger_id": "australia-2024-25",
+     "year": 2025,
+     "figure": "357 drowning deaths",
+     "value": 357,
+     "grade": "A",
+     "source": "Royal Life Saving Society Australia, National Drowning Report 2025",
+     "url": "https://www.royallifesaving.com.au/library/national-drowning-report/national-drowning-report-2025"
+    },
+    "current": {
+     "year": 2026,
+     "figure": "313 drowning deaths in 2025\u201326 (48% coastal / 151; 29% inland / 90)",
+     "value": 313,
+     "grade": "A",
+     "source": "Royal Life Saving Society Australia, National Drowning Report 2026",
+     "source_url": "https://www.royallifesaving.com.au/",
+     "ingestion_mode": "annual_verified_manual",
+     "verification_status": "pending_pdf_signoff"
+    },
+    "delta_years": "+1 yr",
+    "delta_value": -44,
+    "delta_pct": -12.3,
+    "comparable_delta_note": "Apples-to-apples Australian financial-year report (357 \u2192 313).",
+    "why_it_matters": "Reflects the latest Aug 2026 report showing coastal waters rising to 48% of deaths."
+   },
+   {
+    "id": "diff-emsa-maritime",
+    "metric": "European commercial & maritime casualty lives lost (EMSA)",
+    "maritime_scope": "at-sea",
+    "change_type": "new_maritime_series",
+    "foundational": {
+     "ledger_id": null,
+     "year": null,
+     "figure": "Not in foundational ledger",
+     "value": null,
+     "grade": "\u2014",
+     "source": "Absent in ledger.json v0.9.0"
+    },
+    "current": {
+     "year": 2025,
+     "figure": "29 lives lost, 813 injured, 5 missing across 2,630 occurrences (10-year low)",
+     "value": 29,
+     "grade": "A",
+     "source": "EMSA Annual Overview of Marine Casualties and Incidents 2026 (EMCIP)",
+     "source_url": "https://www.emsa.europa.eu/",
+     "ingestion_mode": "annual_verified_manual",
+     "verification_status": "pending_pdf_signoff"
+    },
+    "delta_years": "New at-sea series",
+    "delta_value": null,
+    "delta_pct": null,
+    "comparable_delta_note": "Previously absent from foundational ledger; fills the commercial/maritime at-sea reporting gap.",
+    "why_it_matters": "Adds a true at-sea commercial casualty benchmark excluded from WHO/Eurostat general drowning counts."
+   },
+   {
+    "id": "diff-allianz-shipping",
+    "metric": "Global commercial vessel total losses >100 GT (Allianz)",
+    "maritime_scope": "at-sea",
+    "change_type": "new_maritime_series",
+    "foundational": {
+     "ledger_id": null,
+     "year": null,
+     "figure": "Not in foundational ledger",
+     "value": null,
+     "grade": "\u2014",
+     "source": "Absent in ledger.json v0.9.0"
+    },
+    "current": {
+     "year": 2025,
+     "figure": "43 total ship losses; 2,818 reported shipping incidents globally",
+     "value": 43,
+     "grade": "C",
+     "source": "Allianz Commercial, Safety and Shipping Review 2026",
+     "source_url": "https://commercial.allianz.com/",
+     "ingestion_mode": "annual_verified_manual",
+     "verification_status": "pending_pdf_signoff"
+    },
+    "delta_years": "New vessel series",
+    "delta_value": null,
+    "delta_pct": null,
+    "comparable_delta_note": "Vessel-loss context indicator (not a headcount of fatalities).",
+    "why_it_matters": "Tracks global commercial fleet casualties alongside human-mortality rows."
+   }
+  ],
+  "verify_or_grade_c_rows": [
+   {
+    "id": "esanum-europe-9155",
+    "year": 2021,
+    "grade": "C",
+    "tags": "region,retired,press",
+    "figure": "9,155 deaths in 2021 \u00b7 1.0 per 100,000 (a press figure with no primary source)",
+    "source": "esanum.com, \"Drowning: an underestimated global emergency\" (press, undated)"
+   },
+   {
+    "id": "who-europe-20000-statement",
+    "year": 2023,
+    "grade": "C",
+    "tags": "region,europe",
+    "figure": "An estimated 20,000 people drown each year in the WHO European Region",
+    "source": "WHO Regional Office for Europe, statement of 24 July 2023"
+   },
+   {
+    "id": "ferry-wfsa",
+    "year": 2014,
+    "grade": "C",
+    "tags": "transport,verify",
+    "figure": "800\u20131,000 ferry deaths a year; could be twice that",
+    "source": "Worldwide Ferry Safety Association (R. Weisbrod), quoted in Foreign Policy, 16 Apr 2014"
+   },
+   {
+    "id": "migrants-2025-sea-routes",
+    "year": 2025,
+    "grade": "C",
+    "tags": "migrants,verify",
+    "figure": "~4,200 on three sea routes, plus ~1,500 estimated in unrecorded wrecks",
+    "source": "IOM 2025 figures as reported by press (Diplomatic Insight, Jan 2026)"
+   },
+   {
+    "id": "us-location-shares-by-age",
+    "year": null,
+    "grade": "C",
+    "tags": "us,setting,age",
+    "figure": "Under 1: three quarters in bathtubs \u00b7 1\u20134: most in home pools \u00b7 5\u201314: over 40% natural water, over 35% pools \u00b7 15 and older: almost half in natural water",
+    "source": "CDC, Risk Factors for Drowning (page last reviewed 27 Jan 2026), citing CDC WONDER"
+   },
+   {
+    "id": "wood-island-rescues",
+    "year": 1939,
+    "grade": "C",
+    "tags": "here,history",
+    "figure": "\"Hundreds\" of lives in ~70 rescues \u00b7 60+ major rescues \u00b7 1,678 seafarers aided 1918\u20131939",
+    "source": "EPA; Maine Preservation (2026); Down East (2022), from station records"
+   }
+  ],
+  "stale_candidate_rows_count": 22,
+  "stale_candidate_rows": [
+   {
+    "id": "esanum-europe-9155",
+    "year": 2021,
+    "category": "who-drowns",
+    "geography": "Europe (undefined)",
+    "source": "esanum.com, \"Drowning: an underestimated global emergency\" (press, undated)"
+   },
+   {
+    "id": "eurostat-eu27-drowning-2021-2022",
+    "year": 2022,
+    "category": "who-drowns",
+    "geography": "European Union (27)",
+    "source": "Eurostat, news item of 5 August 2025, dataset hlth_cd_aro"
+   },
+   {
+    "id": "who-europe-20000-statement",
+    "year": 2023,
+    "category": "who-drowns",
+    "geography": "WHO European Region",
+    "source": "WHO Regional Office for Europe, statement of 24 July 2023"
+   },
+   {
+    "id": "emdat-flood-deaths-2019",
+    "year": 2019,
+    "category": "excluded",
+    "geography": "Global",
+    "source": "CRED, Natural disasters 2019 (EM-DAT)"
+   },
+   {
+    "id": "flood-drowning-band",
+    "year": 2019,
+    "category": "excluded",
+    "geography": "Global",
+    "source": "Lab judgment from who-flood-share and EM-DAT yearly totals"
+   },
+   {
+    "id": "ferry-wfsa",
+    "year": 2014,
+    "category": "excluded",
+    "geography": "Global",
+    "source": "Worldwide Ferry Safety Association (R. Weisbrod), quoted in Foreign Policy, 16 Apr 2014"
+   },
+   {
+    "id": "migrants-iom-2024",
+    "year": 2024,
+    "category": "excluded",
+    "geography": "Global",
+    "source": "IOM Missing Migrants Project, as reported to the UN (2025)"
+   },
+   {
+    "id": "us-cdc-4345",
+    "year": 2021,
+    "category": "local",
+    "geography": "United States",
+    "source": "CDC, Drowning data (27 Jan 2026)"
+   },
+   {
+    "id": "us-cdc-4500",
+    "year": 2022,
+    "category": "local",
+    "geography": "United States",
+    "source": "CDC Vital Signs (18 Jun 2024); MMWR (14 May 2024)"
+   },
+   {
+    "id": "uscg-boating-2024",
+    "year": 2024,
+    "category": "local",
+    "geography": "United States",
+    "source": "U.S. Coast Guard, 2024 Recreational Boating Statistics"
+   },
+   {
+    "id": "us-location-boating-2024",
+    "year": 2024,
+    "category": "who-drowns",
+    "geography": "United States",
+    "source": "U.S. Coast Guard, 2024 Recreational Boating Statistics (24 June 2025), Table 1, p. 7"
+   },
+   {
+    "id": "us-location-pool-spa-under15-2023",
+    "year": 2023,
+    "category": "who-drowns",
+    "geography": "United States",
+    "source": "U.S. Consumer Product Safety Commission, Pool or Spa Submersion: Estimated Nonfatal Drowning Injuries and Reported Drownings, 2026 Report (May 2026), Table 6, p. 11"
+   },
+   {
+    "id": "us-total-2022",
+    "year": 2022,
+    "category": "local",
+    "geography": "United States",
+    "source": "CDC, MMWR Vital Signs: Drowning Death Rates, Self-Reported Swimming Skill, Swimming Lesson Participation, and Recreational Water Exposure, United States, 2019\u20132023 (14 May 2024), Table 1"
+   },
+   {
+    "id": "uscg-sar-fy2024",
+    "year": 2024,
+    "category": "local",
+    "geography": "United States",
+    "source": "U.S. Coast Guard Office of Search and Rescue"
+   },
+   {
+    "id": "canada-total-2022",
+    "year": 2022,
+    "category": "who-drowns",
+    "geography": "Canada",
+    "source": "Drowning Prevention Research Centre Canada for Lifesaving Society Canada, National Drowning Data Snapshot, 2026 edition (read from the Lifesaving Society Ontario copy)"
+   },
+   {
+    "id": "canada-location-lakes-2018-22",
+    "year": 2022,
+    "category": "who-drowns",
+    "geography": "Canada",
+    "source": "Drowning Prevention Research Centre Canada for Lifesaving Society Canada, National Drowning Data Snapshot, 2026 edition (read from the Lifesaving Society Ontario copy)"
+   },
+   {
+    "id": "canada-location-rivers-2018-22",
+    "year": 2022,
+    "category": "who-drowns",
+    "geography": "Canada",
+    "source": "Drowning Prevention Research Centre Canada for Lifesaving Society Canada, National Drowning Data Snapshot, 2026 edition (read from the Lifesaving Society Ontario copy)"
+   },
+   {
+    "id": "canada-location-bathtubs-2018-22",
+    "year": 2022,
+    "category": "who-drowns",
+    "geography": "Canada",
+    "source": "Drowning Prevention Research Centre Canada for Lifesaving Society Canada, National Drowning Data Snapshot, 2026 edition (read from the Lifesaving Society Ontario copy)"
+   },
+   {
+    "id": "canada-location-pools-2018-22",
+    "year": 2022,
+    "category": "who-drowns",
+    "geography": "Canada",
+    "source": "Drowning Prevention Research Centre Canada for Lifesaving Society Canada, National Drowning Data Snapshot, 2026 edition (read from the Lifesaving Society Ontario copy)"
+   },
+   {
+    "id": "canada-location-other-2018-22",
+    "year": 2022,
+    "category": "who-drowns",
+    "geography": "Canada",
+    "source": "Drowning Prevention Research Centre Canada for Lifesaving Society Canada, National Drowning Data Snapshot, 2026 edition (read from the Lifesaving Society Ontario copy)"
+   },
+   {
+    "id": "canada-location-ocean-2018-22",
+    "year": 2022,
+    "category": "who-drowns",
+    "geography": "Canada",
+    "source": "Drowning Prevention Research Centre Canada for Lifesaving Society Canada, National Drowning Data Snapshot, 2026 edition (read from the Lifesaving Society Ontario copy)"
+   },
+   {
+    "id": "uk-waid-2024",
+    "year": 2024,
+    "category": "local",
+    "geography": "United Kingdom",
+    "source": "National Water Safety Forum, Water Incident Database (WAID) 2024"
+   }
+  ],
+  "calendar_due_this_month": [
+   {
+    "id": "iom-missing-migrants",
+    "name": "IOM Missing Migrants Project (Sea Routes & Drowning)",
+    "cadence": "monthly",
+    "months": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "mode": "automated",
+    "url": "https://data.humdata.org/dataset/missing-migrants-project-data"
+   },
+   {
+    "id": "uscg-boating-stats",
+    "name": "U.S. Coast Guard Recreational Boating Statistics",
+    "cadence": "annual",
+    "months": [
+     11
+    ],
+    "mode": "manual",
+    "url": "https://uscgboating.org/statistics/accident_statistics.php"
+   },
+   {
+    "id": "emsa-marine-casualties",
+    "name": "EMSA Annual Overview of Marine Casualties and Incidents",
+    "cadence": "annual",
+    "months": [
+     11
+    ],
+    "mode": "manual",
+    "url": "https://www.emsa.europa.eu/"
+   }
+  ],
+  "calendar_due_next_month": [
+   {
+    "id": "bls-cfoi-and-emdat",
+    "name": "BLS CFOI (Occupational Fatalities) & CRED EM-DAT Annual Review",
+    "cadence": "annual",
+    "months": [
+     12
+    ],
+    "mode": "manual",
+    "url": "https://www.bls.gov/iif/"
+   }
+  ]
+ },
+ "feeds": {
+  "iom_missing_migrants": {
+   "status": "ok",
+   "source_url": "https://data.humdata.org/dataset/missing-migrants-project-data",
+   "csv_url": "https://data.humdata.org/dataset/fc59785a-31d2-4018-aac7-6b9f619ae8ec/resource/99078436-9c4a-473b-a073-428304a9cf8a/download/iom-missing-migrants-project-data.csv",
+   "hdx_last_modified": "2026-11-24T12:26:12.099571",
+   "total_rows": 23863,
+   "max_reported_date": "2026-11-19",
+   "latest_year": 2026,
+   "yearly": {
+    "2024": {
+     "incidents": 3038,
+     "all_cause_dead_and_missing": 9201,
+     "drowning_dead_and_missing": 4647,
+     "named_maritime_routes_dead_and_missing": 4711,
+     "top_maritime_routes": {
+      "Central Mediterranean": 1756,
+      "Western Africa / Atlantic route to the Canary Islands": 1237,
+      "Bay of Bengal/Andaman Sea": 598,
+      "Western Mediterranean": 564,
+      "Eastern Mediterranean": 255,
+      "Caribbean to US": 187
+     },
+     "top_all_routes": {
+      "Central Mediterranean": 1756,
+      "Afghanistan to Iran": 1474,
+      "Western Africa / Atlantic route to the Canary Islands": 1237,
+      "Bay of Bengal/Andaman Sea": 598,
+      "Western Mediterranean": 564,
+      "US-Mexico border crossing": 563
+     }
+    },
+    "2025": {
+     "incidents": 2462,
+     "all_cause_dead_and_missing": 7927,
+     "drowning_dead_and_missing": 4220,
+     "named_maritime_routes_dead_and_missing": 4375,
+     "top_maritime_routes": {
+      "Central Mediterranean": 1330,
+      "Western Africa / Atlantic route to the Canary Islands": 1218,
+      "Bay of Bengal/Andaman Sea": 860,
+      "Western Mediterranean": 484,
+      "Eastern Mediterranean": 372,
+      "Caribbean": 68
+     },
+     "top_all_routes": {
+      "Central Mediterranean": 1330,
+      "Afghanistan to Iran": 1322,
+      "Western Africa / Atlantic route to the Canary Islands": 1218,
+      "Eastern Route to/from EHOA": 923,
+      "Bay of Bengal/Andaman Sea": 860,
+      "Western Mediterranean": 484
+     }
+    },
+    "2026": {
+     "incidents": 1610,
+     "all_cause_dead_and_missing": 5881,
+     "drowning_dead_and_missing": 3491,
+     "named_maritime_routes_dead_and_missing": 3937,
+     "top_maritime_routes": {
+      "Central Mediterranean": 1106,
+      "Western Africa / Atlantic route to the Canary Islands": 856,
+      "Bay of Bengal/Andaman Sea": 839,
+      "Eastern Mediterranean": 584,
+      "Western Mediterranean": 474,
+      "Sea crossings to Mayotte": 46
+     },
+     "top_all_routes": {
+      "Central Mediterranean": 1106,
+      "Western Africa / Atlantic route to the Canary Islands": 856,
+      "Afghanistan to Iran": 846,
+      "Bay of Bengal/Andaman Sea": 839,
+      "Eastern Mediterranean": 584,
+      "Western Mediterranean": 474
+     }
+    }
+   }
+  },
+  "eurostat_eu27": {
+   "status": "ok",
+   "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/hlth_cd_aro?geo=EU27_2020&sex=T&age=TOTAL&icd10=W65-W74&resid=TOT_RESID&format=JSON&lang=EN",
+   "dataset": "hlth_cd_aro",
+   "filter": "geo=EU27_2020, sex=T, age=TOTAL, icd10=W65-W74, resid=TOT_RESID",
+   "updated": "2026-11-12T23:00:00+0100",
+   "latest_year": 2023,
+   "latest_value": 4702,
+   "recent_series": {
+    "2019": 4613,
+    "2020": 4472,
+    "2021": 5004,
+    "2022": 4810,
+    "2023": 4702
+   }
+  },
+  "owid_global_watchers": {
+   "status": "ok",
+   "who_ghe": {
+    "citation": "World Health Organization (2024) \u2013 with major processing by Our World in Data",
+    "timespan": "2000-2021",
+    "last_updated": "2024-07-30",
+    "latest_world": {
+     "year": 2021,
+     "value": 297492.6
+    },
+    "latest_usa": {
+     "year": 2021,
+     "value": 4452.1
+    },
+    "source_url": "https://ourworldindata.org/grapher/deaths-from-drowning-ghe"
+   },
+   "ihme_gbd": {
+    "citation": "IHME, Global Burden of Disease (2025) \u2013 with major processing by Our World in Data",
+    "timespan": "1980-2023",
+    "latest_year": 2023,
+    "last_updated": "2026-02-07",
+    "metadata_url": "https://ourworldindata.org/grapher/deaths-from-drowning.metadata.json",
+    "primary_query_tool": "https://vizhub.healthdata.org/gbd-results/"
+   }
+  },
+  "uscg_northeast_rescues": {
+   "status": "not_found",
+   "path": "uscg_northeast_rescues.json"
+  }
+ },
+ "errors": []
+}

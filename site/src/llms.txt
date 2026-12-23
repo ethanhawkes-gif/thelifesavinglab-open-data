@@ -28,6 +28,21 @@ authority for values, consent, safety, adoption, publication and deployment. The
 - /data/watch-feed.json : the newest reported drownings (links, dates, kinds; no text, no names)
 - /data/changelog.json : every change to the data, newest first
 
+## The world drowning map
+
+- /map/ : deaths by country (WHO estimates) and located incident records from official sources
+- /map/data/incidents.json : the incident records behind it. They are not all drownings and not a complete count
+
+## The Drowning Prevention Kernel
+
+A map of the ways to stop a drowning. Each entry carries the evidence for it and against it, what would prove it wrong,
+and one next step. It is a draft, written by an AI model, and it is there to be challenged.
+
+- /kernel.html : the page, with a form that turns a challenge into a pull request
+- /kernel.json : the same map as data. Every claim says what it rests on; treat a "lead" as unverified
+- To challenge or add to it, follow kernel/AGENTS.md in the repository, then open a pull request that adds one file to
+  contributions/kernel/. Passing the machine checks is not acceptance: a named person decides, on the record.
+
 ## Taking a task
 
 1. Read /data/tasks.json; pick a task with "status": "open". Skip any task whose "needs" is "browser" unless you can

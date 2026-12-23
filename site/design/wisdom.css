@@ -1,0 +1,280 @@
+.room-wisdom {
+  --harbor-water: var(--harbor-slate-elev);
+  --rose-opacity: .5;
+  --chart-image: url("assets/wisdom-compass.svg");
+  --paper: color-mix(in srgb, var(--watch-lamp) 12%, var(--chart-white));
+  --brass: var(--watch-lamp);
+}
+[data-mode="chart"] .room-wisdom {
+  --harbor-water: #c8dfe8;
+  --rose-opacity: .55;
+  --brass: #8a5600;
+}
+
+/* ---------- Hero: copy left, painting right, the compass rose dissolving behind ---------- */
+.room-wisdom .interior-hero,
+[data-mode="chart"] .room-wisdom .interior-hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background: radial-gradient(ellipse at 80% 95%, var(--harbor-water), transparent 67%), var(--bg-page);
+  padding-block: clamp(28px, 5vw, 72px) clamp(36px, 5vw, 72px);
+}
+.room-wisdom .interior-hero::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background: url("assets/wisdom-compass.svg") right -180px top 46% / max(62%, 820px) auto no-repeat;
+  mask-image: linear-gradient(95deg, transparent 30%, rgb(11 25 38 / .25) 52%, var(--ink-navy) 86%);
+  opacity: var(--rose-opacity);
+  pointer-events: none;
+}
+.room-wisdom .interior-hero > .wisdom-opening {
+  align-items: center;
+  row-gap: 24px;
+  padding-bottom: 0;
+}
+.room-wisdom .interior-hero h1 { max-width: 12ch; }
+.wisdom-intro .lead { max-width: 54ch; margin-bottom: 22px; }
+.wisdom-painting {
+  align-self: center;
+  min-width: 0;
+  margin: 0;
+}
+.wisdom-painting img {
+  display: block;
+  width: 100%;
+  height: auto;
+  box-shadow: 0 9px 22px var(--room-shadow);
+}
+.wisdom-opening .wisdom-painting img {
+  outline: 1px solid var(--ledger-rule);
+  outline-offset: -1px;
+  box-shadow: 0 16px 32px var(--room-shadow);
+}
+.wisdom-painting figcaption {
+  margin-top: 8px;
+  color: var(--fg-secondary);
+  font-size: .9rem;
+}
+
+.wisdom-section {
+  align-items: start;
+  row-gap: clamp(20px, 3vw, 36px);
+}
+.wisdom-copy p { max-width: 68ch; }
+.wisdom-module { border-top: 1px solid var(--ledger-rule); }
+.wisdom-module summary { padding-block: 12px; }
+.wisdom-module .small { max-width: 76ch; }
+
+/* ---------- The insight compass: eight points select one insight ---------- */
+.insight-compass {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  gap: clamp(20px, 4vw, 56px);
+  align-items: center;
+  min-width: 0;
+}
+.compass-rose {
+  position: relative;
+  width: 100%;
+  max-width: 500px;
+  aspect-ratio: 1;
+  margin-inline: auto;
+  background: url("assets/wisdom-compass.svg") center / 74% no-repeat;
+}
+.compass-rose ol {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+/* Insight 1 sits at north; the rest run clockwise. */
+.compass-rose li {
+  --a: calc(var(--i) * 45deg);
+  position: absolute;
+  left: calc(50% + 40% * sin(var(--a)));
+  top: calc(50% - 40% * cos(var(--a)));
+  translate: -50% -50%;
+}
+.compass-rose a {
+  display: grid;
+  justify-items: center;
+  gap: 4px;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 2px 4px;
+  border-radius: var(--radius-xs);
+  color: var(--fg-secondary);
+  text-decoration: none;
+}
+.compass-rose .pt-num {
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  border: 1.5px solid var(--fg-secondary);
+  border-radius: 50%;
+  background: var(--bg-page);
+  color: var(--fg-primary);
+  font: 600 .9rem/1 var(--font-mono);
+  transition: background .25s var(--ease-tide), color .25s var(--ease-tide), border-color .25s var(--ease-tide);
+}
+.compass-rose .pt-name {
+  padding-inline: 4px;
+  background: var(--bg-page);
+  font: 600 1.05rem/1.1 var(--font-display);
+  white-space: nowrap;
+}
+.compass-rose a.in-call .pt-num { border-color: var(--brass); color: var(--brass); }
+.compass-rose a:is(:hover, :focus-visible) { color: var(--fg-primary); }
+.compass-rose a:focus-visible { outline: 2px solid var(--focus-ring); outline-offset: 3px; }
+.compass-rose a[aria-current] { color: var(--fg-primary); }
+.compass-rose a[aria-current] .pt-num {
+  border-color: var(--signal-orange);
+  background: var(--signal-orange);
+  color: #fff;
+}
+/* The needle turns to the chosen point. */
+.insight-compass[data-active] .compass-rose::after {
+  content: "";
+  position: absolute;
+  left: calc(50% - 1px);
+  bottom: 50%;
+  width: 2px;
+  height: 31%;
+  background: linear-gradient(0deg, transparent, var(--signal-orange-bright));
+  transform-origin: 50% 100%;
+  rotate: calc(var(--active, 0) * 45deg);
+  transition: rotate .5s var(--ease-expo);
+  pointer-events: none;
+}
+
+.insight-list {
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.insight-list > li {
+  padding-block: clamp(16px, 2vw, 24px);
+  border-top: 1px solid var(--ledger-rule);
+}
+.insight-list > li:last-child { border-bottom: 1px solid var(--ledger-rule); }
+.insight-compass[data-active] .insight-list > li {
+  padding: clamp(18px, 3vw, 36px);
+  border: 1px solid var(--ledger-rule);
+  border-top-color: var(--accent-eyebrow);
+  background: var(--bg-panel-solid);
+}
+.insight-count {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 12px;
+  align-items: center;
+  margin: 0 0 8px;
+  color: var(--fg-muted);
+  font: 500 .74rem/1.5 var(--font-mono);
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+.insight-call {
+  padding: 2px 7px;
+  border: 1px solid var(--brass);
+  border-radius: var(--radius-xs);
+  color: var(--brass);
+  text-decoration: none;
+}
+.insight-call:is(:hover, :focus-visible) { text-decoration: underline; }
+.insight-list h3 {
+  margin: 0 0 14px;
+  font-size: clamp(1.55rem, 2.2vw, 1.9rem);
+}
+.insight-compass[data-active] .insight-list h3 { font-size: clamp(2rem, 3.4vw, 2.95rem); }
+.insight-list dl { margin: 0; }
+.insight-list dl > div {
+  display: grid;
+  grid-template-columns: 6.5rem minmax(0, 1fr);
+  gap: 12px;
+  padding-block: 10px;
+  border-top: 1px solid var(--ledger-rule);
+}
+.insight-list dt {
+  color: var(--accent-eyebrow);
+  font: 500 .68rem/1.9 var(--font-mono);
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+.insight-list dd { margin: 0; color: var(--fg-secondary); }
+.insight-compass[data-active] .insight-list dd { font-size: 1.08rem; }
+/* Reserve the tallest panel so the page does not jump between insights. */
+.insight-compass[data-active] .insight-list > li { min-height: 17rem; }
+
+/* ---------- The Compact ---------- */
+.compact-governs .datum-kicker { margin-bottom: 4px; }
+.compact-refusals h3 { max-width: none; margin-bottom: 8px; }
+.compact-refusals ul {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 var(--gutter);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.compact-refusals li {
+  padding-block: 14px;
+  border-top: 1px solid var(--chart-rule);
+}
+.compact-refusals li strong {
+  display: block;
+  margin-bottom: .3em;
+  color: var(--ink-navy);
+  font: 600 1.4rem/1.12 var(--font-display);
+}
+.compact-refusals { border-top-color: var(--signal-orange); }
+
+@media (min-width: 781px) {
+  .room-wisdom .interior-hero h1 { font-size: clamp(2.85rem, 5vw, 4.75rem); }
+}
+@media (max-width: 900px) {
+  .insight-compass { grid-template-columns: 1fr; }
+  .compass-rose { max-width: 420px; }
+}
+@media (max-width: 780px) {
+  .room-wisdom .interior-hero,
+  [data-mode="chart"] .room-wisdom .interior-hero { padding-top: 22px; }
+  .room-wisdom .interior-hero::before {
+    background-position: 50% 100%;
+    background-size: 640px auto;
+    mask-image: linear-gradient(0deg, var(--ink-navy) 4%, transparent 50%);
+  }
+  .wisdom-intro .lead { font-size: 1rem; }
+  .compass-rose .pt-name { font-size: .92rem; }
+  .compass-rose .pt-num { width: 34px; height: 34px; }
+  .insight-list dl > div { grid-template-columns: 1fr; gap: 0; }
+  .insight-compass[data-active] .insight-list > li { min-height: 21rem; }
+  .compact-refusals ul { grid-template-columns: 1fr; }
+}
+
+/* ---------- Wisdom's tuning of the descending chart (shared system in interiors.css) ---------- */
+:root:not([data-mode="chart"]) .room-wisdom .interior-hero { background: none; }
+:root:not([data-mode="chart"]) .room-wisdom .interior-hero::after {
+  z-index: -2;
+  background: radial-gradient(ellipse at 80% 70%, var(--harbor-water), transparent 64%);
+  mask-image: linear-gradient(180deg, #000 50%, transparent 100%);
+}
+:root:not([data-mode="chart"]) .room-wisdom .interior-hero::before {
+  mask-image:
+    linear-gradient(95deg, transparent 30%, rgb(11 25 38 / .25) 52%, #000 86%),
+    linear-gradient(180deg, #000 55%, transparent 100%);
+  mask-composite: intersect;
+}
+.room-wisdom main > .band { --chart-size: 900px; --chart-opacity: .3; }
+.room-wisdom #insights { --chart-at: right -520px top -380px; }
+.room-wisdom #compact { --chart-at: left -520px top 120px; }
+@media (max-width: 780px) {
+  :root:not([data-mode="chart"]) .room-wisdom .interior-hero::before {
+    mask-image: linear-gradient(0deg, transparent 0, #000 16%, transparent 52%);
+    mask-composite: add;
+  }
+}

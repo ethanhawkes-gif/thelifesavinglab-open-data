@@ -1,0 +1,558 @@
+<!--
+DIRECTION CONTRACT — The Lifesaving Lab (prototype/cinematic-v2/index.html · refinement of cinematic-v1)
+THESIS: Turn a 1908 Portsmouth Harbor life-saving station into a live North Atlantic night-to-dawn Three.js watch, refusing both generic nonprofit coastal templates and dark-mode AI-SaaS neon clichés.
+OWN-WORLD: Abyssal Sea (#08141E), Harbor Slate (#162938), Cold Tide contours (#6FA6BC), Watch Lamp Brass (#F5D48A), Signal Orange (#C84210 / #EE6328 ≤8%), Barlow Condensed + Public Sans + JetBrains Mono, 2px instrument geometry, zero ghost shadows, full Daylight Chart Mode (#EDF2F5).
+STORY: Visitor grasps in 5s that we train young leaders and build practical offshore tools to save lives at sea, sees honest non-additive counts and harbor rescue geography, and routes to their room in ≤2 clicks.
+FIRST VIEWPORT: Top 43°04′N/VHF Ch 16 bar, slim sticky nav, monumental left headline + Signal Orange CTA over water-level Gerstner swells, architectural 1908 Wood Island Station with sweeping cupola beacon on right, anchored by live NOAA Buoy 44007 barograph strip + 3D/Chart switch.
+FORM: North Atlantic Buoy Telemetry & Sea-State Atlas (#6 on ordered grounded list) · Continuous Deep-Water Watch (Comp B) · direction seed key 5a86f216.
+-->
+<!doctype html>
+<html lang="en" data-mode="3d">
+<head>
+  <meta charset="utf-8">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Lifesaving Lab — Training Young Leaders How to Save Lives at Sea</title>
+  <link rel="icon" type="image/svg+xml" href="assets/lifesaving-lab-mark.svg">
+  <meta name="description" content="Anchored at historic Wood Island Life Saving Station in Portsmouth Harbor and co-created with Applied Wisdom, The Lifesaving Lab trains young leaders and builds open maritime safety research, digitized rescue history, and practical tools with working seafarers and rescue crews.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=JetBrains+Mono:wght@400;500;600&family=Public+Sans:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="atlas-cinematic.css">
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "./vendor/three.module.min.js",
+      "three/addons/": "./vendor/jsm/"
+    }
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- Fixed Full-Viewport Three.js North Atlantic Watch Stage -->
+  <div id="harbor-canvas-wrap" aria-hidden="true">
+    <canvas id="harbor-canvas"></canvas>
+  </div>
+  <div class="harbor-scrim" aria-hidden="true"></div>
+
+  <div class="page-shell">
+
+    <!-- Primary Topic-First Sticky Navigation -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="index.html" aria-current="page">
+          <span class="brand-mark" aria-hidden="true"><svg class="brand-emblem" viewBox="0 0 100 100" aria-hidden="true"><defs><clipPath id="lsl-hd-ec"><circle cx="50" cy="50" r="46"/></clipPath><clipPath id="lsl-hd-tc"><polygon points="24,35 38,35 45,76 17,76"/></clipPath></defs><g clip-path="url(#lsl-hd-ec)"><circle cx="50" cy="50" r="46" fill="var(--logo-disc)"/><polygon points="37,27 99,11.5 99,51.5" fill="var(--logo-cut)"/><polygon points="41.5,27 99,15 99,47.5" fill="var(--logo-signal)"/><polygon points="22.5,34 39.5,34 46.5,78 15.5,78" fill="var(--logo-cut)"/><g clip-path="url(#lsl-hd-tc)"><rect x="14" y="34" width="34" height="44" fill="var(--logo-signal)"/><polygon points="14,52 48,39 48,48.5 14,61.5" fill="var(--logo-cut)"/><polygon points="14,72 48,59 48,66 14,79" fill="var(--logo-cut)"/></g><rect x="20.5" y="31.5" width="21" height="4.2" rx="1.2" fill="var(--logo-cut)"/><rect x="23.5" y="21.5" width="15" height="10.5" fill="var(--logo-cut)"/><rect x="27.2" y="23.4" width="7.6" height="7.4" rx="0.6" fill="var(--logo-disc)"/><polygon points="31,12.5 21,22 41,22" fill="var(--logo-cut)"/><circle cx="31" cy="11.5" r="1.4" fill="var(--logo-cut)"/><path d="M 0,68 C 12,75 24,72 38,63 C 54,52 74,50 100,62 L 100,100 L 0,100 Z" fill="var(--logo-disc)"/><path d="M 0,65.5 C 12,72 24,69 37.5,60 C 54,49 74,47.5 100,60 L 100,65 C 75,53.5 56,55 40.5,65 C 25.5,74.5 12,77 0,70 Z" fill="var(--logo-cut)"/><path d="M 2,77.5 C 16,84.5 30,81.5 44.5,72 C 61,61.5 79,60 100,71.5 L 100,76.5 C 80,66 63,67.5 47.5,77 C 31.5,87 16,89.5 2,82 Z" fill="var(--logo-cut)"/><path d="M 10,89 C 24,93.5 38,90.5 52,83 C 67,74.5 82,73.5 98,82.5 L 98,87.5 C 82,79.5 68,80.5 54.5,88 C 40,95.5 24,97.5 10,93 Z" fill="var(--logo-cut)"/></g></svg></span>
+          <span class="brand-text">
+            <span class="brand-name">The Lifesaving Lab</span>
+            <span class="brand-sub">Portsmouth Harbor · Est. 2026</span>
+          </span>
+        </a>
+
+        <div class="header-controls">
+          <nav class="primary-nav" aria-label="Primary navigation">
+            <a href="youth-lab.html">Youth Lab</a>
+            <a href="evidence.html">Evidence &amp; Archive</a>
+            <a href="solver.html">Situation Solver</a>
+            <a href="wisdom.html">Applied Wisdom</a>
+            <a href="about.html">About</a>
+            <a class="nav-cta" href="support.html">Support</a>
+          </nav>
+
+          <div class="mode-toggle" role="group" aria-label="Display mode">
+            <button type="button" data-set-mode="3d" aria-pressed="true">3D Ocean</button>
+            <button type="button" data-set-mode="chart" aria-pressed="false">Chart Mode</button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+
+      <!-- ACT 1 · BAND 1: HERO (5-SECOND GRUNT TEST OVER LIVE 1908 WOOD ISLAND WATCH) -->
+      <section class="band-hero" id="watch-hero">
+        <div class="container hero-main">
+          <div class="grid-12">
+            <div class="col-7">
+              <h1>Training young leaders how to save lives at sea.</h1>
+              <p class="lead">Students run staged rescue drills from the Wood Island Life Saving Station out of Portsmouth Harbor, a restored 1908 lifesaving station.</p>
+              <div class="actions">
+                <a class="btn btn-primary" href="#how-it-works">See How It Works</a>
+                <a class="btn" href="youth-lab.html">Inside the Youth Lab</a>
+              </div>
+            </div>
+
+            <div class="col-5 hero-visual-col">
+              <button type="button" class="hero-cond-gauge" id="conditions-toggle" aria-label="Simulated sea conditions: Clear Night. Activate to change.">
+                <svg class="cond-dial" viewBox="0 0 44 44" width="44" height="44" aria-hidden="true">
+                  <circle cx="22" cy="22" r="19" fill="none" stroke="currentColor" stroke-width="1.2" opacity="0.45"/>
+                  <circle cx="22" cy="22" r="15.5" fill="none" stroke="currentColor" stroke-width="0.6" stroke-dasharray="1.5 2.5" opacity="0.38"/>
+                  <g class="dial-ticks" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" opacity="0.72">
+                    <line x1="22" y1="5" x2="22" y2="8.5" transform="rotate(-115 22 22)"/>
+                    <line x1="22" y1="5" x2="22" y2="8.5" transform="rotate(-38 22 22)"/>
+                    <line x1="22" y1="5" x2="22" y2="8.5" transform="rotate(38 22 22)"/>
+                    <line x1="22" y1="5" x2="22" y2="8.5" transform="rotate(115 22 22)"/>
+                  </g>
+                  <g class="dial-needle">
+                    <line x1="22" y1="25" x2="22" y2="9.5" stroke="var(--signal-orange-bright, #EE6328)" stroke-width="1.8" stroke-linecap="round"/>
+                    <circle cx="22" cy="22" r="2.6" fill="currentColor"/>
+                    <circle cx="22" cy="22" r="1.1" fill="var(--signal-orange-bright, #EE6328)"/>
+                  </g>
+                </svg>
+                <span class="cond-readout">
+                  <span class="cond-key">Sea State <span class="baro-sim-tag">SIM</span></span>
+                  <span class="cond-val-row"><span class="cond-val" id="conditions-label">Clear Night</span><span class="cond-cycle" aria-hidden="true">↻</span></span>
+                  <span class="cond-pips" aria-hidden="true">
+                    <span data-pip="clear"></span>
+                    <span data-pip="overcast"></span>
+                    <span data-pip="fog"></span>
+                    <span data-pip="heavy"></span>
+                  </span>
+                </span>
+              </button>
+              <figure class="chart-station-plate" aria-label="Wood Island Life Saving Station front elevation, drawn from WILSSA photographs of the restored 1908 station">
+                <svg viewBox="0 0 420 250" width="420" height="250" fill="none" aria-hidden="true">
+                  <!-- Hydrographic water contours -->
+                  <path d="M12 212 Q 105 200, 210 212 T 408 206" stroke="#6FA6BC" stroke-width="1.1"/>
+                  <path d="M12 224 Q 112 214, 215 224 T 408 220" stroke="#6FA6BC" stroke-width="0.9" opacity="0.68"/>
+                  <path d="M12 236 Q 118 228, 222 236 T 408 232" stroke="#6FA6BC" stroke-width="0.8" opacity="0.4"/>
+                  <!-- Whaleback Light on the horizon (Fl (2) W 10s) -->
+                  <path d="M379 200 L389 200 L387 176 L381 176 Z" fill="#E3EBF0" stroke="#0B1926" stroke-width="1"/>
+                  <rect x="381" y="170" width="6" height="6" fill="#F5D48A" stroke="#0B1926" stroke-width="0.9"/>
+                  <path d="M380 170 L384 166 L388 170" stroke="#0B1926" stroke-width="0.9"/>
+                  <circle cx="384" cy="173" r="11" stroke="#C84210" stroke-width="1" stroke-dasharray="3 3"/>
+                  <path d="M370 200 Q 384 196, 398 200" stroke="#384E60" stroke-width="0.8"/>
+                  <!-- Cut-granite seawall + ledges -->
+                  <rect x="40" y="180" width="300" height="24" fill="#E3EBF0" stroke="#0B1926" stroke-width="1.3"/>
+                  <g stroke="#384E60" stroke-width="0.6"><line x1="40" y1="192" x2="340" y2="192"/><line x1="70" y1="180" x2="70" y2="192"/><line x1="112" y1="180" x2="112" y2="192"/><line x1="156" y1="180" x2="156" y2="192"/><line x1="214" y1="180" x2="214" y2="192"/><line x1="262" y1="180" x2="262" y2="192"/><line x1="306" y1="180" x2="306" y2="192"/><line x1="92" y1="192" x2="92" y2="204"/><line x1="134" y1="192" x2="134" y2="204"/><line x1="188" y1="192" x2="188" y2="204"/><line x1="238" y1="192" x2="238" y2="204"/><line x1="284" y1="192" x2="284" y2="204"/></g>
+                  <path d="M24 206 Q 32 198, 42 204 M336 204 Q 350 198, 362 206" stroke="#0B1926" stroke-width="1"/>
+                  <!-- Outbuilding -->
+                  <rect x="56" y="156" width="34" height="24" fill="#F7FAFC" stroke="#0B1926" stroke-width="1.2"/>
+                  <path d="M52 156 L73 144 L94 156 Z" fill="#EDF2F5" stroke="#0B1926" stroke-width="1.2"/>
+                  <rect x="76" y="164" width="7" height="16" fill="#DCE6EC" stroke="#0B1926" stroke-width="0.9"/>
+                  <!-- Lookout tower (rear, rising through the roof) with watch-room windows and pyramidal roof -->
+                  <rect x="150" y="52" width="30" height="42" fill="#F7FAFC" stroke="#0B1926" stroke-width="1.3"/>
+                  <rect x="154" y="58" width="6" height="9" fill="#F5D48A" stroke="#0B1926" stroke-width="0.9"/>
+                  <rect x="162" y="58" width="6" height="9" fill="#F5D48A" stroke="#0B1926" stroke-width="0.9"/>
+                  <rect x="170" y="58" width="6" height="9" fill="#F5D48A" stroke="#0B1926" stroke-width="0.9"/>
+                  <line x1="149" y1="72" x2="181" y2="72" stroke="#0B1926" stroke-width="1"/>
+                  <path d="M144 52 L165 36 L186 52 Z" fill="#EDF2F5" stroke="#0B1926" stroke-width="1.4"/>
+                  <line x1="165" y1="36" x2="165" y2="28" stroke="#0B1926" stroke-width="1.1"/>
+                  <!-- Observation deck railing -->
+                  <g stroke="#0B1926" stroke-width="0.9"><line x1="180" y1="84" x2="216" y2="84"/><line x1="186" y1="84" x2="186" y2="94"/><line x1="196" y1="84" x2="196" y2="94"/><line x1="206" y1="84" x2="206" y2="94"/><line x1="216" y1="84" x2="216" y2="94"/></g>
+                  <!-- Side-gabled roof (ridge parallel to front), chimneys -->
+                  <path d="M114 132 L306 132 L298 94 L122 94 Z" fill="#EDF2F5" stroke="#0B1926" stroke-width="1.5"/>
+                  <g stroke="#384E60" stroke-width="0.5" opacity="0.6"><line x1="120" y1="104" x2="300" y2="104"/><line x1="118" y1="114" x2="302" y2="114"/><line x1="116" y1="124" x2="304" y2="124"/></g>
+                  <rect x="106" y="80" width="9" height="100" fill="#E3EBF0" stroke="#0B1926" stroke-width="1.2"/>
+                  <rect x="240" y="82" width="8" height="13" fill="#E3EBF0" stroke="#0B1926" stroke-width="1.1"/>
+                  <!-- Shed dormer + two gabled dormers -->
+                  <rect x="136" y="106" width="50" height="16" fill="#F7FAFC" stroke="#0B1926" stroke-width="1.1"/>
+                  <line x1="133" y1="106" x2="189" y2="104" stroke="#0B1926" stroke-width="1.3"/>
+                  <rect x="144" y="109" width="10" height="10" fill="#F5D48A" stroke="#0B1926" stroke-width="0.8"/>
+                  <rect x="168" y="109" width="10" height="10" fill="#DCE6EC" stroke="#0B1926" stroke-width="0.8"/>
+                  <path d="M210 122 L210 106 L220 97 L230 106 L230 122 Z" fill="#F7FAFC" stroke="#0B1926" stroke-width="1.1"/>
+                  <rect x="215" y="108" width="10" height="11" fill="#DCE6EC" stroke="#0B1926" stroke-width="0.8"/>
+                  <path d="M252 122 L252 106 L262 97 L272 106 L272 122 Z" fill="#F7FAFC" stroke="#0B1926" stroke-width="1.1"/>
+                  <rect x="257" y="108" width="10" height="11" fill="#F5D48A" stroke="#0B1926" stroke-width="0.8"/>
+                  <!-- Shingled walls -->
+                  <rect x="118" y="132" width="184" height="48" fill="#F7FAFC" stroke="#0B1926" stroke-width="1.5"/>
+                  <g stroke="#384E60" stroke-width="0.5" opacity="0.5"><line x1="118" y1="142" x2="302" y2="142"/><line x1="118" y1="152" x2="302" y2="152"/><line x1="118" y1="162" x2="302" y2="162"/><line x1="118" y1="172" x2="302" y2="172"/></g>
+                  <!-- Signboard + two boat-room doors -->
+                  <rect x="128" y="134" width="64" height="8" fill="#F7FAFC" stroke="#0B1926" stroke-width="0.9"/>
+                  <text x="160" y="140.3" text-anchor="middle" fill="#0B1926" font-family="Georgia, serif" font-size="5" font-weight="700">U.S. LIFE SAVING STATION</text>
+                  <rect x="130" y="145" width="29" height="35" fill="#DCE6EC" stroke="#0B1926" stroke-width="1.3"/>
+                  <rect x="161" y="145" width="29" height="35" fill="#DCE6EC" stroke="#0B1926" stroke-width="1.3"/>
+                  <line x1="144.5" y1="145" x2="144.5" y2="180" stroke="#0B1926" stroke-width="0.9"/>
+                  <line x1="175.5" y1="145" x2="175.5" y2="180" stroke="#0B1926" stroke-width="0.9"/>
+                  <!-- Surfboat on its launch carriage -->
+                  <path d="M128 174 Q 144 182, 160 174 Z" fill="#F7FAFC" stroke="#0B1926" stroke-width="1"/>
+                  <!-- Windows + entry porch -->
+                  <rect x="202" y="150" width="10" height="14" fill="#DCE6EC" stroke="#0B1926" stroke-width="1"/>
+                  <rect x="222" y="148" width="11" height="16" fill="#F5D48A" stroke="#0B1926" stroke-width="1"/>
+                  <rect x="240" y="148" width="11" height="16" fill="#DCE6EC" stroke="#0B1926" stroke-width="1"/>
+                  <path d="M262 152 L306 156" stroke="#0B1926" stroke-width="1.6"/>
+                  <line x1="266" y1="154" x2="266" y2="180" stroke="#0B1926" stroke-width="1.1"/>
+                  <line x1="302" y1="156" x2="302" y2="180" stroke="#0B1926" stroke-width="1.1"/>
+                  <rect x="279" y="160" width="9" height="20" fill="#DCE6EC" stroke="#0B1926" stroke-width="1"/>
+                  <!-- Flag mast with lattice platform -->
+                  <line x1="330" y1="180" x2="330" y2="70" stroke="#0B1926" stroke-width="1.3"/>
+                  <rect x="324" y="114" width="12" height="4" fill="none" stroke="#0B1926" stroke-width="0.9"/>
+                  <line x1="320" y1="96" x2="340" y2="96" stroke="#0B1926" stroke-width="1"/>
+                  <rect x="331" y="70" width="14" height="8" fill="#EDF2F5" stroke="#0B1926" stroke-width="0.9"/>
+                  <!-- North arrow, registration brackets, scale bar -->
+                  <g stroke="#0B1926" stroke-width="1.1"><line x1="392" y1="22" x2="392" y2="62"/><path d="M386 32 L392 20 L398 32" fill="#0B1926"/><line x1="384" y1="44" x2="400" y2="44"/></g>
+                  <text x="392" y="74" text-anchor="middle" fill="#0B1926" font-family="JetBrains Mono, monospace" font-size="9" font-weight="600">N</text>
+                  <path d="M16 16 H44 M16 16 V44 M404 16 H376 M404 16 V44" stroke="#0B1926" stroke-width="1" opacity="0.5"/>
+                  <path d="M24 246 H104 M24 242 V248 M64 243 V248 M104 242 V248" stroke="#384E60" stroke-width="1"/>
+                  <text x="112" y="248" fill="#384E60" font-family="JetBrains Mono, monospace" font-size="8">FRONT ELEVATION · AFTER WILSSA PHOTOS · APPROX.</text>
+                </svg>
+                <figcaption>
+                  <strong>WOOD ISLAND LIFE SAVING STATION · EST. 1908</strong>
+                  <span>43°04′ N 70°42′ W · Chart Mode Architectural Plate</span>
+                </figcaption>
+              </figure>
+            </div>
+          </div>
+        </div>
+
+        <!-- Anchored NOAA Buoy 44007 Sea-State Barograph Strip -->
+        <div class="container">
+          <div class="barograph-strip" aria-label="Simulated Gulf of Maine reference sea state">
+            <div class="barograph-grid">
+              <div class="baro-cell">
+                <span class="baro-key">Simulated Sea State <span class="baro-sim-tag">SIM</span></span>
+                <span class="baro-val">NOAA BUOY 44007</span>
+              </div>
+              <div class="baro-cell baro-wave-cell">
+                <canvas id="barograph-canvas" aria-hidden="true"></canvas>
+              </div>
+              <div class="baro-cell">
+                <span class="baro-key">Water Temp</span>
+                <span class="baro-val">46°F SEA</span>
+              </div>
+              <div class="baro-cell">
+                <span class="baro-key">Swell Height</span>
+                <span class="baro-val" id="baro-swell">4.2 FT</span>
+              </div>
+              <div class="baro-cell">
+                <span class="baro-key">Wave Period</span>
+                <span class="baro-val" id="baro-period">8.1 SEC</span>
+              </div>
+              <div class="baro-cell">
+                <span class="baro-key">Watch Guard</span>
+                <span class="baro-val">VHF CH 16</span>
+              </div>
+              <div class="baro-cell">
+                <span class="baro-key">Scroll Depth</span>
+                <span class="baro-val"><a href="#why-it-matters" style="text-decoration: none;">↓ STAND WATCH</a></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ACT 2 · BAND 2: WHY IT MATTERS (AERIAL SEARCH-DATUM RINGS + NON-ADDITIVE LEDGER) -->
+      <section class="band band-datum" id="why-it-matters">
+        <div class="container">
+          <div class="grid-12">
+            <div class="col-8 instrument-plate" data-reveal>
+              <p class="datum-kicker">01 · Why It Matters</p>
+              <h2>Too many lives are lost at sea.</h2>
+              <ul class="watch-list">
+                <li>Hundreds of thousands of people drown worldwide each year, including more than 100,000 commercial fishers working cold, unforgiving waters.</li>
+                <li>Every rescue and investigation leaves vital knowledge behind. We turn those lessons into practical action for future rescue efforts.</li>
+                <li>Cold water leaves no margin. Offshore, a crew needs tested steps that work without cell service.</li>
+              </ul>
+            </div>
+            <aside class="col-4 scene-note datum-note" aria-label="Scene note">
+              <span>Illustrative · Surfboat &amp; Person in Water</span>
+              <small>A surfboat crew pulls toward a drifting swimmer inside an expanding-square search from the last known position.</small>
+            </aside>
+          </div>
+
+          <div class="stat-ledger" aria-label="Sourced global and U.S. drowning figures" data-reveal>
+            <div class="stat-cell">
+              <div>
+                <div class="stat-num">~300,000</div>
+                <div class="stat-label">Drowning deaths worldwide (2021). At-sea share not broken out.</div>
+              </div>
+              <div class="stat-source">WHO · 2024 Global Status Report</div>
+            </div>
+            <div class="stat-cell">
+              <div>
+                <div class="stat-num">100,000+</div>
+                <div class="stat-label">Commercial fishers estimated to die each year globally.</div>
+              </div>
+              <div class="stat-source">FISH Safety Foundation</div>
+            </div>
+            <div class="stat-cell">
+              <div>
+                <div class="stat-num">~4,200</div>
+                <div class="stat-label">Migrants dead or missing on major sea routes (2025).</div>
+              </div>
+              <div class="stat-source">IOM Missing Migrants Project</div>
+            </div>
+            <div class="stat-cell">
+              <div>
+                <div class="stat-num">556</div>
+                <div class="stat-label">U.S. recreational boating deaths (2024). 87% of drowning victims wore no life jacket.</div>
+              </div>
+              <div class="stat-source">U.S. Coast Guard</div>
+            </div>
+          </div>
+
+          <div class="explainer-bar" data-reveal>
+            <div>
+              <div class="badge-row">
+                <span class="badge live">4-Minute Explainer</span>
+              </div>
+              <h3>Wisdom Under Pressure</h3>
+              <p class="small">An animated walkthrough of a sample rescue scenario, what goes wrong at sea, and how the Lab plans to address it. Includes audio and captions.</p>
+              <div class="actions" style="margin-top: 18px;">
+                <a class="btn btn-primary" href="assets/wisdom-under-pressure-explainer.html">Play the Explainer</a>
+                <a class="btn" href="youth-lab.html#explainer-transcript">Read the Full Story</a>
+              </div>
+            </div>
+            <div class="explainer-parts" aria-label="Explainer chapters">
+              <div class="explainer-part-row"><span>Part 01</span> The problem: missing counts and a boat that misses its night check-in</div>
+              <div class="explainer-part-row"><span>Part 02</span> Our approach: a clear four-step response order and student drills off Kittery Point</div>
+              <div class="explainer-part-row"><span>Part 03</span> The Solver: a lifesaving support tool that learns from every drill and rescue to get better over time</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ACT 3 · BAND 3: HOW THE LAB WORKS (3D PORTSMOUTH HARBOR BATHYMETRY STAGE) -->
+      <section class="band band-harbor" id="how-it-works">
+        <div class="container">
+          <div class="harbor-header-row" data-reveal>
+            <div class="harbor-intro-plate">
+              <p class="datum-kicker">02 · How the Lab Works</p>
+              <h2>We teach young people to lead and help people stay safe at sea.</h2>
+            </div>
+            <div class="harbor-intro-plate">
+              <p class="lead">Students tackle real maritime safety problems at Wood Island. Working crews and rescuers help shape and test what they build, and everything we learn is shared openly for the next cohort and crew.</p>
+            </div>
+          </div>
+
+          <!-- Open Panoramic 3D Bathymetry Aperture + Interactive Harbor Layer Switcher -->
+          <div class="harbor-aperture" id="harbor-aperture" tabindex="0" aria-label="Interactive 3D map of Portsmouth Harbor from NOAA elevation data. Drag or use arrow keys to orbit; choose a site below for its readout.">
+            <div class="harbor-markers" id="harbor-markers" aria-hidden="true"></div>
+            <aside class="pin-readout" id="pin-readout" aria-live="polite" hidden></aside>
+            <nav class="harbor-site-nav" aria-label="Portsmouth Harbor sites">
+              <p class="harbor-site-heading">Harbor Sites · Real GPS</p>
+              <ol class="harbor-site-index" id="harbor-site-index"></ol>
+            </nav>
+            <div class="harbor-layer-controls" role="group" aria-label="Highlight Portsmouth Harbor 3D layers">
+              <button type="button" class="layer-btn" data-layer="all" aria-pressed="true"><span class="dot"></span>All Harbor Layers</button>
+              <button type="button" class="layer-btn" data-layer="youth" aria-pressed="false"><span class="dot"></span>Kittery Point Drill</button>
+              <button type="button" class="layer-btn" data-layer="archive" aria-pressed="false"><span class="dot"></span>1908–1940 Rescue Pins</button>
+              <button type="button" class="layer-btn" data-layer="solver" aria-pressed="false"><span class="dot"></span>Offshore MOB Loop</button>
+            </div>
+            <span class="harbor-legend-note">Real NOAA NCEI CUDEM Topobathy · Portsmouth Harbor &amp; Kittery Point · Drag to Orbit</span>
+          </div>
+
+          <!-- Three Pillar Instrument Plates -->
+          <div class="pillar-grid" data-reveal>
+            <article class="pillar-plate" data-pillar="youth">
+              <div class="pillar-body">
+                <div class="badge-row">
+                  <span class="role-tag">Step 01 · The Engine</span>
+                  <span class="badge">In Development · June 2027</span>
+                </div>
+                <h3>Train young leaders on real problems</h3>
+                <p class="small">Each June at Wood Island, 24 students (ages 18–24) gather for two days of hands-on training. On Day 1 they size real safety problems and demo pilots to local mariners; on Day 2 they run shore command for a staged drone and sea-robot rescue off Kittery Point.</p>
+              </div>
+              <div class="pillar-foot">
+                <a href="youth-lab.html">Inside the Youth Lab →</a>
+                <span class="pillar-index">01</span>
+              </div>
+            </article>
+
+            <article class="pillar-plate" data-pillar="archive">
+              <div class="pillar-body">
+                <div class="badge-row">
+                  <span class="role-tag">Step 02 · The Honest Record</span>
+                  <span class="badge live">Live Today</span>
+                  <span class="badge preview">Archive Preview</span>
+                </div>
+                <h3>Publish the open evidence &amp; station history</h3>
+                <p class="small">An open Evidence Ledger and Prevention Decision Tree separate proven safety measures from untested ideas. The Wood Island Reading Room makes the station’s 1908–1948 logs searchable.</p>
+              </div>
+              <div class="pillar-foot">
+                <a href="evidence.html">Explore the Ledger &amp; Archive →</a>
+                <a href="map/">See the world drowning map →</a>
+                <a href="kernel.html">See what prevents drowning →</a>
+                <span class="pillar-index">02</span>
+              </div>
+            </article>
+
+            <article class="pillar-plate" data-pillar="solver">
+              <div class="pillar-body">
+                <div class="badge-row">
+                  <span class="role-tag">Step 03 · The Feedback Loop</span>
+                  <span class="badge">In Development</span>
+                  <span class="badge preview">v0.1 Prototype</span>
+                </div>
+                <h3>Build the Situation at Sea Solver with working crews</h3>
+                <p class="small">A system of people and technology for decisions at sea: a crew aboard, shore command and rescuers working one call order. First test: Gulf of Maine lobster crews and a person overboard.</p>
+              </div>
+              <div class="pillar-foot">
+                <a href="solver.html">See How the Solver Works →</a>
+                <span class="pillar-index">03</span>
+              </div>
+            </article>
+          </div>
+
+          <div class="loop-strip" data-reveal>
+            <strong>The Compounding Loop · Past → Present → Next Watch</strong>
+            <span>History and evidence ground the work → Students build and test pilots → Crews and rescuers test and improve the tools → Every lesson returns to the open record.</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ACT 4 · BAND 4: THE STANDARD (PRE-DAWN BRIDGE HORIZON + COMPASS BEARING SCALE) -->
+      <section class="band band-standard" id="the-standard">
+        <div class="container">
+          <div class="compass-rule" aria-hidden="true">
+            <div class="compass-track" id="compass-track">
+            <div class="compass-scale"></div>
+            <div class="compass-ticks" id="compass-ticks">
+              <span>240° WSW</span>
+              <span>270° W</span>
+              <span>300° WNW</span>
+              <span>330° NNW</span>
+              <span class="north-mark">000° N · WATCH BEARING</span>
+              <span>030° NNE</span>
+              <span>060° ENE</span>
+              <span>090° E</span>
+              <span>120° ESE</span>
+            </div>
+            </div>
+          </div>
+
+          <div class="standard-header" data-reveal>
+            <p class="datum-kicker">03 · The Standard</p>
+            <h2>Built for the people who stand the watch.</h2>
+            <p class="lead">Trained rescue teams work an emergency in order: calm the crew, fix the location, hear the bad news first, build the full picture. Those habits are Applied Wisdom, and they govern every drill and tool here.</p>
+            <div class="actions">
+              <a class="btn btn-primary" href="wisdom.html">Read Applied Wisdom at Sea</a>
+            </div>
+          </div>
+
+          <div class="principles-row" data-reveal>
+            <div class="principle-col">
+              <p class="principle-num">01 · 1908 Heritage Anchor</p>
+              <h3>Grounded in a working station</h3>
+              <p class="small">Based at the 1908 Wood Island Life Saving Station in Kittery, Maine.</p>
+            </div>
+            <div class="principle-col">
+              <p class="principle-num">02 · Real-World Review</p>
+              <h3>Judged on the moment, not hindsight</h3>
+              <p class="small">Working fishermen and rescuers review each decision against what was known at the time, not how things turned out later.</p>
+            </div>
+            <div class="principle-col">
+              <p class="principle-num">03 · Human Command</p>
+              <h3>Technology assists. People decide.</h3>
+              <p class="small">Software helps read station logs, organize accident timelines, and test ideas. People stay in charge of every call, and working mariners review every tool before it goes aboard.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ACT 5 · BAND 5: STEP ONTO THE WATCH (ASYMMETRIC WATCH DIRECTORY — 5 AUDIENCES) -->
+      <section class="band band-audiences" id="step-onto-watch">
+        <div class="container">
+          <div class="grid-12" data-reveal>
+            <div class="col-5">
+              <p class="datum-kicker">04 · Step Onto the Watch</p>
+              <h2>Built with the people who know the water.</h2>
+            </div>
+            <div class="col-7" style="align-self: end;">
+              <p>The Lab is built to complement frontline fishing-safety organizations, harbormasters, maritime educators and rescue services. Pick your path.</p>
+            </div>
+          </div>
+
+          <div class="watch-directory" data-reveal>
+            <article class="watch-entry span-2">
+              <div>
+                <h3>For Students &amp; Faculty</h3>
+                <p class="small">Test your judgment where the clock is real. See the June 2027 field weekend, stipends and selection.</p>
+              </div>
+              <a class="text-link" href="youth-lab.html">View the Youth Lab →</a>
+            </article>
+
+            <article class="watch-entry span-2">
+              <div>
+                <h3>For Working Fishermen &amp; Mariners</h3>
+                <p class="small">Tell us what breaks on a real deck. Test man-overboard steps at the dock, or grade past cases blind.</p>
+              </div>
+              <a class="text-link" href="solver.html#pilot">Help Test the Solver →</a>
+            </article>
+
+            <article class="watch-entry span-2">
+              <div>
+                <h3>For Coast Guard &amp; Rescue Services</h3>
+                <p class="small">Hold our drills and tools to operational standards: no dispatch, manikins only, licensed safety boats and practitioner review.</p>
+              </div>
+              <a class="text-link" href="wisdom.html#compact">Review Standards &amp; Safety →</a>
+            </article>
+
+            <article class="watch-entry span-3">
+              <div>
+                <h3>For Donors &amp; Institutional Partners</h3>
+                <p class="small">The Lab holds no money. Tax-deductible gifts go directly to Wood Island Life Saving Station Association, a 501(c)(3) nonprofit.</p>
+              </div>
+              <a class="text-link" href="support.html">Support the Mission →</a>
+            </article>
+
+            <article class="watch-entry span-3">
+              <div>
+                <h3>For Researchers &amp; Open Contributors</h3>
+                <p class="small">Audit a figure against its source, download the open data, or submit a change for named human review.</p>
+              </div>
+              <a class="text-link" href="about.html#contribute">Open Data &amp; Contributor Guide →</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- ACT 6 · BAND 6: SOLID ABYSSAL FOOTER & PERSISTENT NON-DISPATCH NOTICE -->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="grid-12">
+          <div class="col-4">
+            <a class="footer-brand-lockup" href="index.html" aria-label="The Lifesaving Lab"><svg class="brand-emblem" viewBox="0 0 100 100" aria-hidden="true"><defs><clipPath id="lsl-ft-ec"><circle cx="50" cy="50" r="46"/></clipPath><clipPath id="lsl-ft-tc"><polygon points="24,35 38,35 45,76 17,76"/></clipPath></defs><g clip-path="url(#lsl-ft-ec)"><circle cx="50" cy="50" r="46" fill="var(--logo-disc)"/><polygon points="37,27 99,11.5 99,51.5" fill="var(--logo-cut)"/><polygon points="41.5,27 99,15 99,47.5" fill="var(--logo-signal)"/><polygon points="22.5,34 39.5,34 46.5,78 15.5,78" fill="var(--logo-cut)"/><g clip-path="url(#lsl-ft-tc)"><rect x="14" y="34" width="34" height="44" fill="var(--logo-signal)"/><polygon points="14,52 48,39 48,48.5 14,61.5" fill="var(--logo-cut)"/><polygon points="14,72 48,59 48,66 14,79" fill="var(--logo-cut)"/></g><rect x="20.5" y="31.5" width="21" height="4.2" rx="1.2" fill="var(--logo-cut)"/><rect x="23.5" y="21.5" width="15" height="10.5" fill="var(--logo-cut)"/><rect x="27.2" y="23.4" width="7.6" height="7.4" rx="0.6" fill="var(--logo-disc)"/><polygon points="31,12.5 21,22 41,22" fill="var(--logo-cut)"/><circle cx="31" cy="11.5" r="1.4" fill="var(--logo-cut)"/><path d="M 0,68 C 12,75 24,72 38,63 C 54,52 74,50 100,62 L 100,100 L 0,100 Z" fill="var(--logo-disc)"/><path d="M 0,65.5 C 12,72 24,69 37.5,60 C 54,49 74,47.5 100,60 L 100,65 C 75,53.5 56,55 40.5,65 C 25.5,74.5 12,77 0,70 Z" fill="var(--logo-cut)"/><path d="M 2,77.5 C 16,84.5 30,81.5 44.5,72 C 61,61.5 79,60 100,71.5 L 100,76.5 C 80,66 63,67.5 47.5,77 C 31.5,87 16,89.5 2,82 Z" fill="var(--logo-cut)"/><path d="M 10,89 C 24,93.5 38,90.5 52,83 C 67,74.5 82,73.5 98,82.5 L 98,87.5 C 82,79.5 68,80.5 54.5,88 C 40,95.5 24,97.5 10,93 Z" fill="var(--logo-cut)"/></g></svg><span class="footer-wordmark"><span>The</span><span>Lifesaving</span><span>Lab</span></span></a>
+            <p class="small">Co-created with <strong style="color: var(--sailcloth);">Applied Wisdom for Nonprofits</strong> · Anchored at <strong style="color: var(--sailcloth);">Wood Island Life Saving Station Association</strong> (Kittery, Maine) · Operating in Portsmouth Harbor &amp; the Gulf of Maine.</p>
+          </div>
+          <div class="col-3">
+            <p class="footer-heading">Site Rooms</p>
+            <ul class="footer-links">
+              <li><a href="youth-lab.html">Youth Leadership Lab</a></li>
+              <li><a href="evidence.html">Evidence Ledger &amp; Archive</a></li>
+              <li><a href="map/">World Drowning Map</a></li>
+              <li><a href="kernel.html">Drowning Prevention Kernel</a></li>
+              <li><a href="solver.html">Situation at Sea Solver</a></li>
+              <li><a href="wisdom.html">Applied Wisdom &amp; Compact</a></li>
+              <li><a href="about.html">About &amp; Contributors</a></li>
+              <li><a href="support.html">Support Wood Island</a></li>
+            </ul>
+          </div>
+          <div class="col-3">
+            <p class="footer-heading">Open Data &amp; Schemas</p>
+            <ul class="footer-links mono small">
+              <li><a href="evidence.html#ledger">ledger.json (99 entries)</a></li>
+              <li><a href="evidence.html#tree">tree.json (decision tree)</a></li>
+              <li><a href="assets/solver.yaml">solver.yaml (Open Case Schema v0.1)</a></li>
+              <li><a href="about.html#contribute">llms.txt &amp; Contributor Guide</a></li>
+            </ul>
+          </div>
+          <div class="col-2">
+            <p class="footer-heading">Status Legend</p>
+            <div class="badge-row" style="flex-direction: column; align-items: flex-start;">
+              <span class="badge live">Live Today</span>
+              <span class="badge preview">Preview / Prototype</span>
+              <span class="badge">In Development</span>
+              <span class="badge proposed">Proposed</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <div class="safety-banner">
+            <span><strong>Not an emergency or dispatch service.</strong> The Lifesaving Lab is an open research and teaching initiative. In an active water emergency, hail the U.S. Coast Guard on <strong>VHF Channel 16</strong> or call <strong>911</strong>.</span>
+            <span class="vhf-pill">VHF CH 16 / 911</span>
+          </div>
+          <p class="footer-meta">Code under MIT License · Data &amp; documentation under CC-BY-4.0 · Personal names of recent victims, raw drill recordings, and private grader notes are never published publicly. This site records visits: pages, clicks, scrolling and whether a form was sent, not what you type. Every project on this site is labeled honestly by maturity stage.</p>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script type="module" src="harbor-stage.js"></script>
+</body>
+</html>
