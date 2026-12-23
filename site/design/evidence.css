@@ -1,0 +1,379 @@
+.room-evidence {
+  --postcard-shadow: rgb(5 13 20 / .42);
+  --evidence-chart-opacity: .50;
+  --evidence-chart-blend: screen;
+  --evidence-chart-filter: grayscale(1) brightness(1.32) contrast(1.22) invert(1);
+}
+[data-mode="chart"] .room-evidence {
+  --postcard-shadow: rgb(11 25 38 / .16);
+  --evidence-chart-opacity: .36;
+  --evidence-chart-blend: multiply;
+  --evidence-chart-filter: grayscale(1) brightness(1.36) contrast(1.18);
+}
+.room-evidence .interior-hero,
+[data-mode="chart"] .room-evidence .interior-hero {
+  position: relative;
+  isolation: isolate;
+  background: var(--bg-page);
+}
+.room-evidence .interior-hero::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background: url("assets/portsmouth-harbor-chart-1880.jpg") right 58% / max(76%, 920px) auto no-repeat;
+  filter: var(--evidence-chart-filter);
+  mix-blend-mode: var(--evidence-chart-blend);
+  opacity: var(--evidence-chart-opacity);
+  mask-image: linear-gradient(108deg, transparent 35%, var(--ink-navy) 85%);
+  pointer-events: none;
+}
+.room-evidence .interior-hero > .grid-12 {
+  align-items: center;
+  row-gap: clamp(24px, 4vw, 48px);
+}
+.room-evidence .interior-hero h1 span { display: block; }
+
+.evidence-postcard {
+  min-width: 0;
+  margin: 0;
+  padding: clamp(10px, 1.3vw, 18px);
+  background: color-mix(in srgb, var(--watch-lamp) 12%, var(--chart-white));
+  color: var(--ink-navy);
+  box-shadow: 0 14px 32px var(--postcard-shadow);
+}
+.evidence-postcard img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.evidence-postcard figcaption {
+  padding-top: 10px;
+  font-size: .9rem;
+  line-height: 1.5;
+}
+.evidence-postcard figcaption span {
+  display: block;
+  color: var(--ink-muted);
+}
+.evidence-postcard figcaption a { color: var(--ink-navy); }
+
+.evidence-standard {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 3fr);
+  gap: var(--gutter);
+  align-items: baseline;
+  padding: 18px 20px;
+  border-top: 1px solid var(--ledger-rule);
+  background: var(--bg-panel-solid);
+}
+.evidence-standard p { margin: 0; }
+.evidence-standard .small { max-width: 84ch; }
+.evidence-chart-credit {
+  max-width: none;
+  margin: 0;
+  padding-block: 8px 12px;
+  color: var(--fg-secondary);
+}
+
+.evidence-section {
+  align-items: start;
+  row-gap: clamp(20px, 3vw, 36px);
+}
+.evidence-copy p { max-width: 68ch; }
+.evidence-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+}
+.evidence-actions a:not(.btn) {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+.ledger-sample {
+  margin: 0;
+  border: 1px solid var(--ledger-rule);
+  border-top-color: var(--accent-eyebrow);
+  background: var(--bg-panel-solid);
+}
+.ledger-scope, .ledger-boundary, .ledger-estimate {
+  padding: clamp(16px, 2.6vw, 32px);
+}
+.ledger-scope h3 { margin-bottom: 6px; }
+.evidence-pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.ledger-records {
+  gap: clamp(12px, 2vw, 24px);
+  padding: clamp(12px, 2vw, 24px);
+  border-top: 1px solid var(--ledger-rule);
+}
+.ledger-estimate {
+  --fg-primary: var(--ink-navy);
+  --fg-secondary: var(--ink-muted);
+  --focus-ring: var(--signal-orange);
+
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  border: 1px solid var(--chart-rule);
+  border-top-color: #8a5600;
+  background: color-mix(in srgb, var(--watch-lamp) 12%, var(--chart-white));
+  color: var(--fg-primary);
+  box-shadow: 0 8px 20px var(--postcard-shadow);
+}
+/* The upper margin uses the compass rose from the 1880 chart in the hero. */
+.ledger-estimate::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0 0 auto auto;
+  width: 160px;
+  height: 138px;
+  background: url("assets/portsmouth-harbor-chart-1880.jpg") 90% 76% / 590px auto no-repeat;
+  filter: grayscale(1) brightness(1.26) contrast(1.18);
+  mix-blend-mode: multiply;
+  mask-image: radial-gradient(ellipse at 64% 52%, var(--ink-navy) 24%, transparent 72%);
+  opacity: .40;
+  pointer-events: none;
+}
+.ledger-estimate h4 {
+  margin: 0 0 8px;
+  font: 600 1.55rem/1.16 var(--font-display);
+}
+.ledger-fields { margin: 0 0 16px; }
+.ledger-fields > div, .ledger-source {
+  display: grid;
+  grid-template-columns: minmax(11rem, 1fr) minmax(0, 2fr);
+  align-items: baseline;
+  gap: 12px;
+  padding-block: 10px;
+  border-top: 1px solid var(--chart-rule);
+}
+.ledger-fields dt, .ledger-source span {
+  color: var(--ink-muted);
+  font: 600 .74rem/1.55 var(--font-mono);
+}
+.ledger-fields dd {
+  margin: 0;
+  color: var(--ink-navy);
+}
+.ledger-source {
+  max-width: none;
+  margin: auto 0 0;
+  padding-bottom: 0;
+}
+.ledger-source a { color: var(--ink-navy); }
+.ledger-figure {
+  color: var(--fg-primary);
+  font-family: var(--font-display);
+  font-variant-numeric: tabular-nums;
+}
+.ledger-figure strong {
+  font-size: clamp(2rem, 3.4vw, 2.95rem);
+  line-height: 1;
+}
+.ledger-boundary {
+  max-width: none;
+  margin: 0;
+  padding-block: 16px;
+  border-top: 1px solid var(--ledger-rule);
+  background: var(--bg-panel-hover);
+}
+.ledger-boundary strong { color: var(--fg-primary); }
+
+.tree-sample {
+  --fg-primary: var(--ink-navy);
+  --fg-secondary: var(--ink-muted);
+  --accent-eyebrow: #8a5600;
+
+  display: grid;
+  gap: 6px;
+  color: var(--fg-primary);
+}
+#tree-example { scroll-margin-top: 9rem; }
+.tree-question, .tree-distress, .tree-route {
+  padding: clamp(16px, 2.6vw, 32px);
+}
+.tree-question, .tree-distress {
+  background: color-mix(in srgb, var(--watch-lamp) 12%, var(--chart-white));
+}
+.tree-question { border-top: 1px solid var(--accent-eyebrow); }
+.tree-question h3, .tree-distress h4, .tree-route h4 { margin: 0; }
+
+.tree-distress {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 3fr);
+  align-items: baseline;
+  gap: var(--gutter);
+  padding-block: 16px;
+}
+.tree-distress h4 { color: var(--signal-orange-hover); }
+.tree-distress strong { color: var(--fg-primary); }
+
+.tree-route {
+  position: relative;
+  isolation: isolate;
+  background: color-mix(in srgb, var(--cold-tide) 20%, var(--chart-white));
+}
+.tree-route::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0 0 0 52%;
+  background: url("assets/portsmouth-harbor-chart-1880.jpg") right 31% / max(100%, 560px) auto no-repeat;
+  filter: grayscale(1) brightness(1.36) contrast(1.18);
+  mix-blend-mode: multiply;
+  mask-image: linear-gradient(90deg, transparent, var(--ink-navy) 70%);
+  opacity: .48;
+  pointer-events: none;
+}
+.tree-route .small { margin: 4px 0 16px; }
+.tree-route-steps {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--gutter);
+  max-width: 48rem;
+  margin: 0;
+  padding: 14px 0 0 22px;
+  border-top: 1px solid var(--chart-rule);
+}
+.tree-route-steps li::marker {
+  color: var(--ink-muted);
+  font: 600 .74rem/1.55 var(--font-mono);
+}
+.tree-route-steps > li:first-child {
+  position: relative;
+  padding-inline-end: 32px;
+}
+.tree-route-steps > li:first-child::after {
+  content: "";
+  position: absolute;
+  inset: calc(50% - 4px) 8px auto auto;
+  width: 9px;
+  height: 9px;
+  border-top: 1px solid var(--ink-muted);
+  border-right: 1px solid var(--ink-muted);
+  rotate: 45deg;
+}
+.tree-route-steps p { margin: 4px 0 0; }
+.tree-route-steps .tree-step-question {
+  color: var(--fg-primary);
+  font: 600 1.55rem/1.16 var(--font-display);
+}
+.tree-result {
+  margin-top: 20px;
+  padding: 16px;
+  border-top: 1px solid var(--chart-rule);
+  background: var(--chart-white);
+}
+.tree-result dl {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin: 12px 0 0;
+}
+.tree-result dl > div {
+  padding-top: 10px;
+  border-top: 1px solid var(--chart-rule);
+}
+.tree-result dt { font-weight: 700; }
+.tree-result dd {
+  margin: 4px 0 0;
+  color: var(--fg-secondary);
+}
+
+.evidence-module {
+  border-top: 1px solid var(--ledger-rule);
+}
+.evidence-module summary { padding-block: 12px; }
+.evidence-module .small { max-width: 70ch; }
+.pilots-copy {
+  margin-top: clamp(18px, 3vw, 36px);
+  align-items: start;
+  row-gap: 16px;
+}
+.pilot-context {
+  display: grid;
+  gap: 16px;
+}
+.pilot-context :is(figure, p) { margin: 0; }
+.pilot-context img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.pilot-context figcaption {
+  padding-top: 8px;
+  color: var(--fg-secondary);
+}
+.pilot-record {
+  padding: clamp(16px, 2.6vw, 32px);
+  border-top: 1px solid var(--accent-eyebrow);
+  background: var(--bg-panel-solid);
+}
+.pilot-record dl { margin: 16px 0 20px; }
+.pilot-record dl > div {
+  display: grid;
+  grid-template-columns: minmax(7rem, 1fr) minmax(0, 3fr);
+  gap: 8px 16px;
+  padding-block: 10px;
+  border-top: 1px solid var(--ledger-rule);
+}
+.pilot-record dt {
+  color: var(--fg-primary);
+  font: 600 .74rem/1.55 var(--font-mono);
+}
+.pilot-record dd {
+  margin: 0;
+  color: var(--fg-secondary);
+}
+
+#archive .atlas-table .badge { white-space: nowrap; }
+
+@media (min-width: 781px) {
+  .room-evidence .interior-hero h1 { font-size: clamp(2.85rem, 5vw, 4.75rem); }
+}
+
+@media (max-width: 780px) {
+  .room-evidence :is(.utility-coords, .brand-sub) { display: none; }
+  .room-evidence :is(.header-inner, .site-header.is-scrolled .header-inner) {
+    gap: 4px;
+    padding-block: 6px;
+  }
+  .room-evidence .header-controls { gap: 4px; }
+  .room-evidence .primary-nav { row-gap: 2px; }
+  .room-evidence :where(main, section[id]) { scroll-margin-top: 9rem; }
+  .room-evidence .interior-hero::before {
+    background-position: 56% bottom;
+    background-size: 760px auto;
+    mask-image: linear-gradient(0deg, var(--ink-navy) 16%, transparent 54%);
+  }
+  .evidence-standard { grid-template-columns: 1fr; gap: 6px; }
+  .evidence-pair { grid-template-columns: 1fr; }
+  .ledger-fields > div, .ledger-source {
+    grid-template-columns: minmax(6.5rem, 1fr) minmax(0, 2fr);
+  }
+  .tree-distress, .tree-route-steps { grid-template-columns: 1fr; gap: 8px; }
+  .tree-route::before { inset-inline-start: 32%; opacity: .32; }
+  .tree-route-steps > li:first-child { padding-inline-end: 0; }
+  .tree-route-steps > li:first-child::after { display: none; }
+  .tree-route-steps > li + li { padding-top: 8px; }
+  .tree-result dl, .pilot-record dl > div { grid-template-columns: 1fr; }
+}
+
+/* The descending chart (interiors.css) carries the 1880 survey down the page. */
+.room-evidence {
+  --chart-image: url("assets/portsmouth-harbor-chart-1880.jpg");
+  --chart-filter: var(--evidence-chart-filter);
+  --chart-blend: var(--evidence-chart-blend);
+}
+.room-evidence main > .band { --chart-opacity: .32; }
+/* Keep the survey's printed neatline outside every crop. */
+.room-evidence main > .band:nth-of-type(odd)  { --chart-at: right -320px top -300px; }
+.room-evidence main > .band:nth-of-type(even) { --chart-at: left -500px top -380px; }

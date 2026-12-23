@@ -28,6 +28,11 @@ authority for values, consent, safety, adoption, publication and deployment. The
 - /data/watch-feed.json : the newest reported drownings (links, dates, kinds; no text, no names)
 - /data/changelog.json : every change to the data, newest first
 
+## The world drowning map
+
+- /map/ : deaths by country (WHO estimates) and located incident records from official sources
+- /map/data/incidents.json : the incident records behind it. They are not all drownings and not a complete count
+
 ## The Drowning Prevention Kernel
 
 A map of the ways to stop a drowning. Each entry carries the evidence for it and against it, what would prove it wrong,

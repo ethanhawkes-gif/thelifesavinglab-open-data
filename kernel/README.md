@@ -4,7 +4,7 @@ A map of the ways to stop a drowning. Every hypothesis carries the case for it, 
 wrong, and one next step. People and AI assistants improve it the same way: one small file, checked by machine, ruled on
 by a named person, on the public record.
 
-**Status: 0.2.0, a draft for challenge.** One AI model wrote it in two rounds on 21 December 2026. No practitioner has
+**Status: 0.2.1, a draft for challenge.** One AI model wrote it in two rounds on 21 December 2026. No practitioner has
 reviewed it. Most sources were seen as search extracts and not read in full. The page says so too.
 
 ## What is here

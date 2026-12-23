@@ -1,0 +1,240 @@
+.room-youth-lab {
+  --snapshot-overlap: clamp(44px, 5vw, 72px);
+  --harbor-water: var(--harbor-slate-elev);
+  --harbor-contour-opacity: .76;
+  --youth-shadow: rgb(5 13 20 / .42);
+}
+[data-mode="chart"] .room-youth-lab {
+  --harbor-water: #c8dfe8;
+  --harbor-contour-opacity: .58;
+  --youth-shadow: rgb(11 25 38 / .15);
+}
+
+.room-youth-lab .interior-hero,
+[data-mode="chart"] .room-youth-lab .interior-hero {
+  position: relative;
+  isolation: isolate;
+  background: radial-gradient(ellipse at 80% 95%, var(--harbor-water), transparent 67%), var(--bg-page);
+  padding-block: clamp(28px, 5vw, 72px) calc(32px + var(--snapshot-overlap));
+}
+/* The contours recede behind the copy and become visible along the harbor edge. */
+.room-youth-lab .interior-hero::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background: url("assets/harbor-contours.svg") right 53% / max(100%, 940px) auto no-repeat;
+  mask-image: linear-gradient(95deg, transparent 23%, rgb(11 25 38 / .18) 43%, var(--ink-navy) 75%);
+  opacity: var(--harbor-contour-opacity);
+  pointer-events: none;
+}
+.room-youth-lab .interior-hero > .youth-opening {
+  align-items: center;
+  row-gap: 26px;
+}
+.youth-opening .youth-painting img {
+  outline: 1px solid var(--ledger-rule);
+  outline-offset: -1px;
+  box-shadow: 0 16px 32px var(--youth-shadow);
+}
+.room-youth-lab .interior-hero h1 { max-width: 16ch; }
+.room-youth-lab .interior-hero h1 span {
+  display: block;
+  margin-top: .2em;
+  font-size: .68em;
+  line-height: 1.06;
+}
+.room-youth-lab .actions { flex-wrap: wrap; }
+
+.youth-painting {
+  align-self: center;
+  min-width: 0;
+  margin: 0;
+}
+.youth-painting img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.youth-painting figcaption {
+  margin-top: 8px;
+  color: var(--fg-secondary);
+  font-size: .9rem;
+}
+
+.youth-snapshot {
+  position: relative;
+  margin-top: calc(-1 * var(--snapshot-overlap));
+}
+.youth-snapshot > .container {
+  width: calc(100% - 2 * var(--gutter));
+  max-width: calc(var(--max-w) - 2 * var(--gutter));
+  padding: clamp(18px, 3vw, 36px);
+  border: 1px solid var(--ledger-rule);
+  background: var(--bg-panel-solid);
+  box-shadow: 0 16px 32px var(--youth-shadow);
+}
+.youth-snapshot h2 { font-size: 2rem; }
+.youth-snapshot .text-link { min-height: 44px; }
+.snapshot-groups {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--gutter);
+}
+.snapshot-groups dl {
+  margin: 0;
+  border-top: 1px solid var(--ledger-rule);
+}
+.snapshot-groups dl > div {
+  display: grid;
+  grid-template-columns: minmax(6rem, 1fr) minmax(0, 2fr);
+  gap: 12px;
+  padding-block: 10px;
+}
+.snapshot-groups dl > div + div { border-top: 1px solid var(--ledger-rule); }
+.snapshot-groups dt {
+  color: var(--fg-primary);
+  font: 600 .74rem/1.55 var(--font-mono);
+}
+.snapshot-groups dd {
+  margin: 0;
+  color: var(--fg-secondary);
+  font-size: .9rem;
+}
+.snapshot-groups .badge {
+  margin-top: 4px;
+  white-space: normal;
+}
+
+.youth-section-copy p { max-width: 66ch; }
+.selection-list, .explainer-chapters {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  color: var(--fg-secondary);
+}
+.selection-list li, .explainer-chapters li {
+  padding-block: 14px;
+  border-top: 1px solid var(--ledger-rule);
+}
+.explainer-chapters strong, .youth-outcomes strong {
+  display: block;
+  margin-bottom: .3em;
+  color: var(--fg-primary);
+}
+
+.weekend-intro { align-items: end; }
+.weekend-intro p:not(.datum-kicker) { max-width: 66ch; }
+.drill-safety {
+  isolation: isolate;
+  margin-block: clamp(24px, 4vw, 52px);
+}
+.weekend-painting { grid-column: 1 / -1; }
+.room-youth-lab .day-schedules th {
+  width: 5rem;
+  padding-left: 0;
+}
+
+.selection-list li {
+  display: grid;
+  grid-template-columns: minmax(7rem, 1fr) 3fr;
+  gap: 16px;
+}
+.selection-list strong { color: var(--fg-primary); }
+.youth-section-copy .youth-outcomes {
+  max-width: none;
+  margin: 8px 0 0;
+  padding: 16px 18px;
+  border-top: 1px solid var(--ledger-rule);
+  background: var(--plate);
+}
+.explainer-cover img { box-shadow: 0 9px 22px var(--youth-shadow); }
+#explainer-transcript .grid-12 { row-gap: 16px; }
+.room-youth-lab #explainer-transcript .actions { margin-top: 10px; }
+
+@media (min-width: 781px) {
+  .safety-brief {
+    grid-area: 1 / 1 / 2 / 6;
+    align-self: end;
+    margin-block: clamp(12px, 2vw, 30px);
+  }
+  .weekend-painting {
+    grid-area: 1 / 5 / 2 / -1;
+    align-self: end;
+  }
+  .explainer-cover { grid-area: 1 / 7 / span 2 / -1; }
+  #selection .youth-painting { grid-area: 1 / 1 / 2 / span 5; }
+  #selection .youth-section-copy { grid-area: 1 / 6 / 2 / -1; }
+}
+@media (max-width: 1080px) {
+  .snapshot-groups dl > div { grid-template-columns: 1fr; gap: 4px; }
+}
+@media (max-width: 780px) {
+  .room-youth-lab { --snapshot-overlap: 32px; }
+  .room-youth-lab .interior-hero::before {
+    background-position: 68% 100%;
+    mask-image: linear-gradient(0deg, var(--ink-navy) 4%, transparent 53%);
+  }
+  .room-youth-lab .interior-hero,
+  [data-mode="chart"] .room-youth-lab .interior-hero { padding-top: 22px; }
+  .room-youth-lab .interior-hero > .youth-opening { row-gap: 20px; }
+  .room-youth-lab .interior-hero .breadcrumb { margin-bottom: 12px; }
+  .room-youth-lab .youth-intro .badge-row { margin-bottom: 10px; }
+  .room-youth-lab .youth-intro .lead { font-size: 1rem; }
+  .room-youth-lab .youth-intro .actions { margin-top: 16px; }
+  .room-youth-lab .youth-intro .btn { min-height: 44px; }
+  .snapshot-groups { grid-template-columns: 1fr; gap: 14px; }
+  .snapshot-groups dl > div { grid-template-columns: minmax(5.5rem, 1fr) 2fr; gap: 8px; }
+  .weekend-intro { row-gap: 8px; }
+  .drill-safety { row-gap: 0; }
+  .safety-brief { margin-inline-end: 16px; }
+  .weekend-painting { margin-top: -16px; }
+  .room-youth-lab .day-schedules th { width: 4rem; }
+  .selection-list li { display: block; }
+  .selection-list strong { display: block; margin-bottom: .3em; }
+}
+
+/* ==========================================================================
+   Youth Lab's tuning of the descending chart (shared system in interiors.css).
+   The hero carries its own water glow and contours, so both fade out here,
+   and each section's crop sits in the margin beside its painting.
+   ========================================================================== */
+:root:not([data-mode="chart"]) .room-youth-lab .interior-hero { background: none; }
+:root:not([data-mode="chart"]) .room-youth-lab .interior-hero::after {
+  z-index: -2;
+  background: radial-gradient(ellipse at 80% 70%, var(--harbor-water), transparent 64%);
+  mask-image: linear-gradient(180deg, #000 50%, transparent 100%);
+}
+:root:not([data-mode="chart"]) .room-youth-lab .interior-hero::before {
+  mask-image:
+    linear-gradient(95deg, transparent 23%, rgb(11 25 38 / .18) 43%, #000 75%),
+    linear-gradient(180deg, #000 55%, transparent 100%);
+  mask-composite: intersect;
+}
+.room-youth-lab #leadership {
+  --chart-at: right 0 top -300px;
+  --chart-opacity: .6;
+  --chart-mask: radial-gradient(ellipse 60% 85% at 100% 45%, #000 35%, transparent 80%);
+}
+.room-youth-lab #weekend {
+  --chart-at: right 0 top 0;
+  --chart-opacity: .5;
+  --chart-mask: radial-gradient(ellipse 60% 30% at 100% 0%, #000 30%, transparent 80%);
+}
+.room-youth-lab #selection {
+  --chart-at: left 0 top -450px;
+  --chart-opacity: .6;
+  --chart-mask: radial-gradient(ellipse 55% 85% at 0% 55%, #000 35%, transparent 80%);
+}
+.room-youth-lab #explainer-transcript {
+  --chart-at: right -500px top -100px;
+  --chart-opacity: .5;
+  --chart-mask: radial-gradient(ellipse 55% 85% at 100% 50%, #000 30%, transparent 80%);
+}
+@media (max-width: 780px) {
+  /* On phones the hero contours sit low behind the painting; fade them before the snapshot card. */
+  :root:not([data-mode="chart"]) .room-youth-lab .interior-hero::before {
+    mask-image: linear-gradient(0deg, transparent 0, #000 16%, transparent 58%);
+    mask-composite: add;
+  }
+}

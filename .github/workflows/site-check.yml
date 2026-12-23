@@ -2,9 +2,9 @@ name: site-check
 on:
   push:
     branches: [main]
-    paths: ['site/**', 'estimates/**', 'tasks/**', '.github/workflows/site-check.yml']
+    paths: ['site/**', 'kernel/**', 'estimates/**', 'tasks/**', '.github/workflows/site-check.yml']
   pull_request:
-    paths: ['site/**', 'estimates/**', 'tasks/**']
+    paths: ['site/**', 'kernel/**', 'estimates/**', 'tasks/**']
 permissions:
   contents: read
 jobs:

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <clipPath id="ec"><circle cx="50" cy="50" r="46"/></clipPath>
+    <clipPath id="tc"><polygon points="24,35 38,35 45,76 17,76"/></clipPath>
+  </defs>
+  <g clip-path="url(#ec)">
+    <circle cx="50" cy="50" r="46" fill="#0B1926"/>
+    <polygon points="37,27 99,11.5 99,51.5" fill="#FFFFFF"/>
+    <polygon points="41.5,27 99,15 99,47.5" fill="#EE6328"/>
+    <polygon points="22.5,34 39.5,34 46.5,78 15.5,78" fill="#FFFFFF"/>
+    <g clip-path="url(#tc)">
+      <rect x="14" y="34" width="34" height="44" fill="#EE6328"/>
+      <polygon points="14,52 48,39 48,48.5 14,61.5" fill="#FFFFFF"/>
+      <polygon points="14,72 48,59 48,66 14,79" fill="#FFFFFF"/>
+    </g>
+    <rect x="20.5" y="31.5" width="21" height="4.2" rx="1.2" fill="#FFFFFF"/>
+    <rect x="23.5" y="21.5" width="15" height="10.5" fill="#FFFFFF"/>
+    <rect x="27.2" y="23.4" width="7.6" height="7.4" rx="0.6" fill="#0B1926"/>
+    <polygon points="31,12.5 21,22 41,22" fill="#FFFFFF"/>
+    <circle cx="31" cy="11.5" r="1.4" fill="#FFFFFF"/>
+    <path d="M 0,68 C 12,75 24,72 38,63 C 54,52 74,50 100,62 L 100,100 L 0,100 Z" fill="#0B1926"/>
+    <path d="M 0,65.5 C 12,72 24,69 37.5,60 C 54,49 74,47.5 100,60 L 100,65 C 75,53.5 56,55 40.5,65 C 25.5,74.5 12,77 0,70 Z" fill="#FFFFFF"/>
+    <path d="M 2,77.5 C 16,84.5 30,81.5 44.5,72 C 61,61.5 79,60 100,71.5 L 100,76.5 C 80,66 63,67.5 47.5,77 C 31.5,87 16,89.5 2,82 Z" fill="#FFFFFF"/>
+    <path d="M 10,89 C 24,93.5 38,90.5 52,83 C 67,74.5 82,73.5 98,82.5 L 98,87.5 C 82,79.5 68,80.5 54.5,88 C 40,95.5 24,97.5 10,93 Z" fill="#FFFFFF"/>
+  </g>
+</svg>
