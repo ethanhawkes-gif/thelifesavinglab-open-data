@@ -15,7 +15,7 @@ import { fileURLToPath } from 'node:url';
 import { validate } from '../src/lib/minischema.js';
 import { detectPII } from '../src/lib/pii.js';
 import { canonicalJSON, sha256Hex } from '../src/lib/hash.js';
-import { checkKernel, checkMove, buildQueue, attackPrompt, queuePrompt, tally, claimsOf, gateOf, atlasOf, gapsOf, gapPrompt } from '../src/lib/kernel.js';
+import { MOVE_TYPES, checkKernel, checkMove, buildQueue, attackPrompt, queuePrompt, tally, claimsOf, gateOf, atlasOf, gapsOf, gapPrompt } from '../src/lib/kernel.js';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const DIR = path.join(ROOT, 'kernel');
@@ -49,7 +49,7 @@ export async function ledgerIds() { return new Set((await readJSON(path.join(ROO
 export async function checkAll(k) {
   const schema = await readJSON(path.join(DIR, 'hypothesis.schema.json'));
   const shape = k.hypotheses.flatMap((h) => validate(schema, h).map((p) => `${h.id} ${p.path}: ${p.message}`));
-  const pii = detectPII(k.hypotheses.map((h) => [h.hypothesis, h.why, h.kill, h.next, claimsOf(h).map((c) => c.t)]));
+  const pii = detectPII([k.hypotheses.map((h) => [h.hypothesis, h.why, h.kill, h.next, claimsOf(h).map((c) => c.t)]), k.rulings.map((r) => [r.target, r.claim, r.handle, r.agent, r.reviewer, r.note])]);
   const r = checkKernel(k, { ledgerIds: await ledgerIds() });
   return { ok: !shape.length && !pii.length && r.ok, errors: [...shape, ...(pii.length ? [`possible personal data: ${pii.join(', ')}`] : []), ...r.errors], warnings: r.warnings };
 }
@@ -122,11 +122,16 @@ async function main() {
   } else if (cmd === 'rule') {
     const reviewer = opt('--reviewer'); const decision = opt('--decision'); const note = opt('--note', '');
     if (!reviewer || !['accepted', 'declined', 'needs-work'].includes(decision) || !note) { console.error('--reviewer, --decision accepted|declined|needs-work and --note are required. The reason is part of the record'); process.exit(2); }
+    if (detectPII([reviewer, note]).length) { console.error('the reviewer and the reason are public, and one of them may hold personal data. Reword it and run this again'); process.exit(1); }
     const m = await readJSON(arg); const r = await checkMoveFile(arg, k); if (!r.ok && decision === 'accepted') { report(r); console.error('machine checks failed; it cannot be accepted as it stands'); process.exit(1); }
     const sha = await sha256Hex(canonicalJSON(m)); const p = path.join(DIR, 'rulings.json'); const log = await readJSON(p);
     if (log.rulings.some((x) => x.sha256 === sha)) { console.error('this exact contribution already has a ruling'); process.exit(1); }
-    log.rulings.unshift({ id: 'rule-' + sha.slice(0, 10), type: m.type, target: m.target, claim: m.claim, handle: m.contributor.handle, agent: m.contributor.agent, decision, reviewer, note, ruled: new Date().toISOString().slice(0, 10), kernel_version: k.version, sha256: sha });
-    await writeFile(p, pretty(log)); console.log(`${decision}: ${m.type} on ${m.target}. If the entry changes, edit kernel/hypotheses/ and run build`);
+    // The record is public. If any part of the contribution may be personal data, none of its words are copied, only ids we already hold.
+    const known = new Set([...MOVE_TYPES, 'kernel', ...k.gates.map((g) => g.id), ...k.hypotheses.map((h) => h.id)]); const flagged = detectPII(m).length > 0;
+    const copy = (v) => (!flagged || known.has(v) ? v : 'withheld, may hold personal data');
+    log.rulings.unshift({ id: 'rule-' + sha.slice(0, 10), type: copy(m.type), target: copy(m.target), claim: copy(m.claim), handle: copy(m.contributor.handle), agent: copy(m.contributor.agent), decision, reviewer, note, ruled: new Date().toISOString().slice(0, 10), kernel_version: k.version, sha256: sha });
+    await writeFile(p, pretty(log)); console.log(`${decision}: ${copy(m.type)} on ${copy(m.target)}. Now run build, because rulings are part of the page. If the entry changes, edit kernel/hypotheses/ first`);
+    if (flagged) console.log('it may hold personal data, so none of its words went on record. Do not merge its file');
   } else { console.error('commands: build, check, queue, prompt, gaps, check-move, check-moves, rule'); process.exit(2); }
 }
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) main().catch((e) => { console.error(e.message); process.exit(1); });

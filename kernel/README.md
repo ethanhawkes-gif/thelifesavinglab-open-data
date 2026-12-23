@@ -69,9 +69,11 @@ Who recommends a measure is not evidence that it works. Record the two separatel
 ## Ruling on a contribution
 
 1. Read the move and open its source yourself, or have a different AI model open it and tell you where to look.
-2. Run `check-move`, then `rule`. The reason is required and it is public.
-3. If you accept it, edit the hypothesis file, run `build`, and add a line to `CHANGELOG.md`.
-4. Set `review.state` to `reviewed` once a person has checked every claim in that entry.
+2. Run `check-move`, then `rule`. The reason is required and it is public. If the checks find personal data, the ruling
+   goes on record without the contribution's words. Do not merge that file.
+3. If you accept it, edit the hypothesis file and add a line to `CHANGELOG.md`.
+4. Run `build` after every ruling, because rulings are part of the page.
+5. Set `review.state` to `reviewed` once a person has checked every claim in that entry.
 
 Two habits keep the review honest. The model that drafted an entry never checks it. And every so often, slip in one
 move that you know is false. If it is accepted, fix the review before you accept anything else.
