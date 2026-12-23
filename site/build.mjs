@@ -141,7 +141,7 @@ async function main() {
   if (STAGING) await writeFile(path.join(OUT, '_headers'), '/*\n  X-Robots-Tag: noindex, nofollow, noarchive\n');
   await cp(path.join(SRC, 'llms.txt'), path.join(OUT, 'llms.txt'));
   await writeFile(path.join(OUT, '404.html'), head('Not found · The Life-Saving Lab', DESC, '/404.html') + body.slice(0, body.indexOf('<main')).replace(/href="#(?!app)/g, 'href="/#').replace(/src="img\//g, 'src="/img/').replace(/href="(site\.css)"/g, 'href="/$1"') + '<main id="app"><section class="section"><div class="wrap stack"><p class="eyebrow">Not found</p><h1 class="display h2">There is no page at this address.</h1><p class="lede">The site moved to one page with sections. <a href="/">Start at the front</a>, or open <a href="/#ledger">the ledger</a>, <a href="/#tree">the tree</a>, <a href="/history/">the history</a> or <a href="/bridge/">the span brief</a>.</p></div></section></main>' + FOOT);
-  await writeFile(path.join(OUT, 'sitemap.txt'), ['/', '/evidence.html', '/map/', '/kernel.html', '/innovation.html', ...pages.map((p) => `/${p}/`)].map((p) => ORIGIN + p).join('\n') + '\n');
+  await writeFile(path.join(OUT, 'sitemap.txt'), ['/', '/evidence.html', '/map/', '/kernel.html', '/innovation.html', '/solver.html', '/youth-lab.html', '/wisdom.html', '/about.html', '/support.html', ...pages.map((p) => `/${p}/`)].map((p) => ORIGIN + p).join('\n') + '\n');
   await installCinematic(OUT,[...pages,...REDIRECTS.map(([name]) => name)]);
   await buildInnovation(ROOT, OUT);
   await appendFile(path.join(OUT, '_redirects'), '/kernel /kernel.html 302\n/kernel/ /kernel.html 302\n'); // the short address
