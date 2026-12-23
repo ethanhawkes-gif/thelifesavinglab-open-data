@@ -22,7 +22,7 @@ if not os.path.exists(os.path.join(DIST, 'index.html')):
     sys.exit('site/dist is missing: run node site/build.mjs first')
 
 # Swap the Google Fonts link for local faces so the check is offline and deterministic.
-html = open(os.path.join(DIST, 'index.html'), encoding='utf8').read()
+html = open(os.path.join(DIST, 'open-data.html'), encoding='utf8').read()
 html = re.sub(r'<link rel="stylesheet" href="https://fonts[^>]*>', '', html)
 html = html.replace('</head>', "<style>@font-face{font-family:'Newsreader';src:local('Bitstream Charter'),local('DejaVu Serif')}@font-face{font-family:'Public Sans';src:local('Inter'),local('DejaVu Sans')}@font-face{font-family:'IBM Plex Mono';src:local('DejaVu Sans Mono')}</style></head>", 1)
 open(os.path.join(DIST, 'check.html'), 'w', encoding='utf8').write(html)
@@ -59,6 +59,17 @@ try:
             errors = []
             page.on('console', lambda m: errors.append(m.text) if m.type == 'error' else None)
             page.on('pageerror', lambda e: errors.append('PAGEERROR ' + str(e)))
+            # Before testing the archived app, exercise the actual landing page and its main navigation.
+            page.goto(f'http://127.0.0.1:{PORT}/', wait_until='domcontentloaded')
+            if 'Training Young Leaders How to Save Lives at Sea' not in page.title() or not page.locator('#watch-hero').is_visible():
+                failures.append(f'{width}: the approved cinematic homepage did not render')
+            if page.locator('link[href="atlas-cinematic.css"]').count() != 1:
+                failures.append(f'{width}: release-specific stylesheet missing')
+            for target in ('about', 'solver', 'youth-lab', 'evidence', 'support', 'wisdom'):
+                link = page.locator(f'a[href="{target}.html"]').first
+                if not link.count(): failures.append(f'{width}: homepage has no link to {target}')
+            page.goto(f'http://127.0.0.1:{PORT}/#ledger', wait_until='domcontentloaded')
+            page.wait_for_url('**/open-data.html#ledger')
             for route in ROUTES:
                 page.goto(f'http://127.0.0.1:{PORT}/check.html#{route}'); page.wait_for_timeout(500)
                 o = page.evaluate(OVERFLOW)
@@ -88,7 +99,7 @@ try:
         page = browser.new_page()
         for old, dest in REDIRECTS.items():
             page.goto(f'http://127.0.0.1:{PORT}/{old}'); page.wait_for_timeout(600)
-            if not page.url.endswith('/' + dest) and not page.url.endswith('/index.html' + dest): failures.append(f'redirect /{old} landed on {page.url}, expected {dest}')
+            if not page.url.endswith('/' + dest) and not page.url.endswith('/index.html' + dest) and not page.url.endswith('/open-data.html' + dest): failures.append(f'redirect /{old} landed on {page.url}, expected {dest}')
         page.close()
 
         # The tools: the register keeps a row and refuses personal data; the lend checker passes the example bundle.
