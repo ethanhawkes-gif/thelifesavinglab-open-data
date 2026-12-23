@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
+import { sinceRelease } from '../site/cinematic.mjs';
 
 // The site mirrors a few checks in plain browser scripts (it loads no modules). These tests keep the mirrors honest.
 const pii = await readFile('src/lib/pii.js', 'utf8');
@@ -34,4 +35,12 @@ test('the site carries the same bundle rules as the library', () => {
     assert.ok(lend.includes(snippet), `lend.js validator lacks: ${snippet}`);
     assert.ok(mini.includes(snippet), `minischema.js lacks: ${snippet}`);
   }
+});
+
+test('the later changes to the live site are applied to the approved files, and nothing else is touched', async () => {
+  const old = '<h2>Train young leaders. Share the evidence. Support crews at sea.</h2>'; const mobile = await readFile('site/cinematic-mobile.css', 'utf8');
+  assert.equal(sinceRelease('index.html', Buffer.from(`<main>${old}</main>`)).toString(), '<main><h2>We teach young people to lead and help people stay safe at sea.</h2></main>');
+  assert.equal(sinceRelease('atlas-cinematic.css', Buffer.from('a{}\n')).toString(), 'a{}\n' + mobile);
+  const photo = Buffer.from([0xff, 0xd8, 0x00]); assert.equal(sinceRelease('assets/hero-poster.jpg', photo), photo);
+  assert.throws(() => sinceRelease('index.html', Buffer.from('<main></main>')), /must appear once, not 0/); assert.throws(() => sinceRelease('index.html', Buffer.from(old + old)), /must appear once, not 2/);
 });

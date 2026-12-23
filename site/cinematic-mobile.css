@@ -1,0 +1,31 @@
+
+/* Keep the verified upstream stylesheet intact; these rules apply only at its mobile breakpoint. */
+@media (max-width: 780px) {
+  :root { overflow-x: clip; overscroll-behavior-x: none; }
+  body { overflow-x: clip; }
+
+  /* The harbor's nowrap rows must not set the width of the page. */
+  .harbor-aperture { grid-template-columns: minmax(0, 1fr); touch-action: pan-y pinch-zoom; }
+  .harbor-site-nav,
+  .harbor-site-index,
+  .harbor-layer-controls,
+  .harbor-legend-note,
+  .pin-readout { min-width: 0; max-width: 100%; overflow-wrap: anywhere; }
+
+  /* Make every map control visible and tappable without a hidden swipe row. */
+  .harbor-site-index,
+  :root[data-mode="chart"] .harbor-site-index {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 9rem), 1fr));
+    gap: 4px 12px;
+  }
+  .harbor-layer-controls { flex-wrap: wrap; }
+  .harbor-site-index,
+  .harbor-layer-controls { overflow: visible; -webkit-mask-image: none; mask-image: none; }
+  .harbor-site-index button,
+  :root[data-mode="chart"] .harbor-site-index button {
+    width: 100%; min-height: 40px; white-space: normal;
+  }
+  .harbor-site-index button .pin-dot { flex-shrink: 0; }
+  .harbor-layer-controls .layer-btn { max-width: 100%; min-height: 40px; white-space: normal; }
+}

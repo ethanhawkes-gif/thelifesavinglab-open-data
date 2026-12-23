@@ -21,6 +21,8 @@ its data (`.github/workflows/site-check.yml`) and keeps the screenshots for a we
 
 The domain serves the approved Cinematic V2 site. Its files are frozen by byte count and SHA-256 in `cinematic-files.json`. The build verifies the original published bytes before packaging them as local Cloudflare assets; browsers do not proxy through Vercel. A future change to the preview cannot silently change production. An already verified local copy can be provided with `CINEMATIC_SOURCE_DIR`; otherwise the builder tries the release host, then the identical bytes already at production. A missing or changed dependency aborts the build. There is no analytics, registrar, DNS, form or backend change in the cutover.
 
+Two of those files changed on the live site after the freeze: one heading on the home page, and mobile rules at the end of `atlas-cinematic.css`. The build makes the same two changes after it has verified the bytes (`sinceRelease` in `cinematic.mjs`, `cinematic-mobile.css`), and prints the digest of the result.
+
 The former home and its tools remain at `/open-data.html`. Bookmarked legacy hashes still reach the old application, and directory routes (for example `/about/`) remain distinct from the new flat pages (`/about.html`). To verify a release, test both domain names, the homepage's distinctive title, the new navigation/CSS/JS, a legacy route and a missing page; a 200 alone does not establish which site is live. Record the active Worker version before promotion so the deployment can be rolled back without changing DNS.
 
 ## Deploying
