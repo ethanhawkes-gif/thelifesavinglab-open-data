@@ -1,0 +1,92 @@
+{
+ "schema": "lifesavinglab.hypothesis.v1",
+ "id": "playpens",
+ "branch": "g1-barrier",
+ "order": 3,
+ "title": "Playpens handed out on their own",
+ "hypothesis": "If households are given a playpen without a crèche place, fewer toddlers drown.",
+ "why": "A playpen works only while the child is in it. A child who can walk does not want to be, and the adult who needs it most is the busiest.",
+ "for": [
+  {
+   "t": "In a small pilot, families used playpens far more than door barriers, and children were left alone less often.",
+   "basis": "source",
+   "src": [
+    "playpen-2010"
+   ]
+  },
+  {
+   "t": "WHO recommends controlling access to water, the family of measures that playpens belong to.",
+   "basis": "ledger",
+   "ledger": [
+    "who-prevention-measures"
+   ]
+  }
+ ],
+ "against": [
+  {
+   "t": "In the largest program, 22 of 5,981 children given only a playpen drowned: 184 per 100,000 a year, against 46 in the crèche-only group. Ages differ and families chose, but the authors could not show a benefit and say risk may have been higher.",
+   "basis": "source",
+   "src": [
+    "solid-2020"
+   ]
+  },
+  {
+   "t": "Most playpen-only homes (84%) were not using it on most visits. Of the 22 children who died, 5 had been using one at the last visit.",
+   "basis": "source",
+   "src": [
+    "solid-2020"
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "t": "Beside a crèche, playpens sat with the lowest rate in the study (10 per 100,000). That may be the families and not the playpen.",
+   "basis": "source",
+   "src": [
+    "solid-2020"
+   ]
+  }
+ ],
+ "watch": [
+  {
+   "name": "Shared play yard",
+   "stage": "idea",
+   "what": "One fenced yard for five homes, with the adults taking turns.",
+   "basis": "proposed"
+  }
+ ],
+ "kill": "A controlled study finds clearly fewer deaths, or fewer unwatched minutes, in homes given only a playpen.",
+ "next": {
+  "move": "Take playpens out of grade A in the Lab’s decision tree. Keep covers and emptied buckets there.",
+  "who": "The Lab’s reviewer",
+  "when": "This week, one pull request",
+  "window": "now",
+  "cost": {
+   "low": 0,
+   "high": 0
+  },
+  "stop": "A reviewer finds the study was misread here."
+ },
+ "evidence": {
+  "level": 2,
+  "direction": "against",
+  "note": "The one large program that included them could not show a benefit."
+ },
+ "reach": {
+  "band": 4,
+  "basis": "The same children as crèches: under 5, near water at home."
+ },
+ "lane": "rethink",
+ "lab": "lead",
+ "ages": [
+  "0-4"
+ ],
+ "protect": [
+  "P"
+ ],
+ "review": {
+  "state": "draft",
+  "by": null,
+  "on": null
+ }
+}

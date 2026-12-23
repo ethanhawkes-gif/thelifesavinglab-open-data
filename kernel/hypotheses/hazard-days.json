@@ -1,0 +1,135 @@
+{
+ "schema": "lifesavinglab.hypothesis.v1",
+ "id": "hazard-days",
+ "branch": "g1-warn",
+ "order": 3,
+ "title": "Staff or close the water on the days that kill",
+ "hypothesis": "If beaches, rivers, quarries and ice get extra staff, flags or closure on the few high-hazard days each year, deaths on those days fall.",
+ "why": "Drowning is bunched: the first hot weekend, a heavy-surf day, the spring melt. A fixed schedule guards the wrong days.",
+ "for": [
+  {
+   "t": "In UK data that WHO cites, drowning deaths rise 7.2% for each extra degree Celsius, and risk is nearly five times higher on days above 25 °C than on days below 10 °C.",
+   "basis": "source",
+   "src": [
+    "who-protect-2026"
+   ]
+  },
+  {
+   "t": "Rip currents played a part in almost half of Australia’s 66 beach drowning deaths in the year to mid-2026.",
+   "basis": "source",
+   "src": [
+    "rip-ai-2026"
+   ]
+  },
+  {
+   "t": "A US forecast already gives rip-current risk hour by hour, up to six days ahead.",
+   "basis": "source",
+   "src": [
+    "noaa-rip"
+   ]
+  },
+  {
+   "t": "In Queensland, drownings attended by ambulance run 57% higher in heatwaves (rate ratio 1.57, 1.47–1.68).",
+   "basis": "source",
+   "src": [
+    "wcdp-2025"
+   ],
+   "at": "p. 25"
+  }
+ ],
+ "against": [
+  {
+   "t": "No study of extra staffing on forecast days turned up in this build.",
+   "basis": "gap"
+  }
+ ],
+ "practice": [
+  {
+   "t": "Red and yellow flags around a zone that a lifeguard can actually watch.",
+   "basis": "lead"
+  }
+ ],
+ "watch": [
+  {
+   "name": "A forecast of the next bad day",
+   "stage": "prototype",
+   "what": "Ocean City, Maryland trained a model on beach incidents from 2000 to 2022 and is testing it on later summers.",
+   "basis": "source",
+   "src": [
+    "wcdp-2025"
+   ],
+   "at": "p. 275"
+  },
+  {
+   "name": "Rip cameras on six beaches",
+   "stage": "in use",
+   "what": "Japan’s AI rip detection was right 70% to 80% of the time across six beaches.",
+   "basis": "source",
+   "src": [
+    "wcdp-2025"
+   ],
+   "at": "p. 264"
+  },
+  {
+   "name": "Rip spotter on your phone",
+   "stage": "pilot",
+   "what": "Photograph the surf and see the rip marked. About 80% correct, going on trial at some New South Wales beaches this summer.",
+   "basis": "source",
+   "src": [
+    "rip-ai-2026"
+   ]
+  },
+  {
+   "name": "Webcams that tap a lifesaver’s wrist",
+   "stage": "in use",
+   "what": "In Japan, cameras flag a forming rip and alert lifesavers’ watches and beachgoers’ phones.",
+   "basis": "source",
+   "src": [
+    "rip-japan-2026"
+   ]
+  },
+  {
+   "name": "Rosters called by the forecast",
+   "stage": "idea",
+   "what": "A heat or surf threshold calls in extra lifeguards and river patrols the day before.",
+   "basis": "proposed"
+  }
+ ],
+ "kill": "Places that add staff on forecast days have the same death rate on those days as matched places that do not.",
+ "next": {
+  "move": "Match ten years of drownings in Maine and New Hampshire to daily heat, surf and river flow. How many fell on days a forecast would have flagged?",
+  "who": "Lab students with two state agencies",
+  "when": "Eight weeks",
+  "window": "90d",
+  "cost": {
+   "low": 0,
+   "high": 0
+  },
+  "stop": "State records do not give the date and the water."
+ },
+ "evidence": {
+  "level": 1,
+  "direction": "for",
+  "note": "The bunching is measured. Whether acting on it saves anyone is not."
+ },
+ "reach": {
+  "band": 2,
+  "basis": "High-income countries see about 24,000 drowning deaths a year (WHO 2021). The share on high-hazard days is a judgment."
+ },
+ "lane": "prove",
+ "lab": "lead",
+ "ages": [
+  "5-14",
+  "15-29",
+  "30+"
+ ],
+ "protect": [
+  "T2",
+  "P"
+ ],
+ "review": {
+  "state": "draft",
+  "by": null,
+  "on": null
+ }
+}

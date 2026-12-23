@@ -1,0 +1,84 @@
+{
+ "schema": "lifesavinglab.hypothesis.v1",
+ "id": "flood-roads",
+ "branch": "g1-warn",
+ "order": 2,
+ "title": "Close the flooded road before the car arrives",
+ "hypothesis": "If low crossings that flood are closed by a gate that drops by itself, drivers never get to make the wrong decision.",
+ "why": "Moving water can float a car before it looks deep. The driver has seconds, and no way to judge depth.",
+ "for": [
+  {
+   "t": "In one review of European and American floods, a third of flood drownings (32.8%) happened in vehicles.",
+   "basis": "source",
+   "src": [
+    "flood-behaviour-2020"
+   ]
+  },
+  {
+   "t": "In US flash floods, more than half of deaths are tied to motor vehicles, by a review of cars in water.",
+   "basis": "source",
+   "src": [
+    "submersion-review"
+   ]
+  }
+ ],
+ "against": [
+  {
+   "t": "No evaluation of automatic gates turned up in this build.",
+   "basis": "gap"
+  },
+  {
+   "t": "Slogans ask for good judgment at the worst moment, so the gate has to do the judging.",
+   "basis": "reasoned"
+  }
+ ],
+ "practice": [
+  {
+   "t": "Counties in Texas that use crossing sensors, lights and a public map of closed roads.",
+   "basis": "lead"
+  }
+ ],
+ "watch": [
+  {
+   "name": "Closed roads, live in the map app",
+   "stage": "pilot",
+   "what": "Crossing sensors feed navigation, so the route changes before the driver sees water.",
+   "basis": "lead"
+  }
+ ],
+ "kill": "Drivers go around closed gates as often as they drive into open water.",
+ "next": {
+  "move": "For one state, list the crossings with more than one vehicle death and price a gate for each.",
+  "who": "A state emergency office, with an assistant doing the first pass",
+  "when": "One month",
+  "window": "90d",
+  "cost": {
+   "low": 0,
+   "high": 0
+  },
+  "stop": "Deaths do not repeat at the same crossings."
+ },
+ "evidence": {
+  "level": 1,
+  "direction": "for",
+  "note": "The share of deaths is counted. No gate was tested in what was read."
+ },
+ "reach": {
+  "band": 2,
+  "basis": "About a third of flood drownings in one review. The Lab’s flood band is 3,000 to 8,000 deaths a year."
+ },
+ "lane": "prove",
+ "lab": "watch",
+ "ages": [
+  "15-29",
+  "30+"
+ ],
+ "protect": [
+  "T2"
+ ],
+ "review": {
+  "state": "draft",
+  "by": null,
+  "on": null
+ }
+}

@@ -1,0 +1,92 @@
+{
+ "schema": "lifesavinglab.hypothesis.v1",
+ "id": "sinking-car",
+ "branch": "g3-hold",
+ "order": 3,
+ "title": "Getting out of a sinking car",
+ "hypothesis": "If drivers know to open a window and leave in the first minute, and cars allow it, fewer people drown inside them.",
+ "why": "Water pressure holds a door shut until the car is nearly full. A window still opens while its motor works.",
+ "for": [
+  {
+   "t": "In tests, cars floated for 15 to 63 seconds before water reached the side window. Three men and a child manikin got out through one window in 51 seconds.",
+   "basis": "source",
+   "src": [
+    "car-sinking-2010"
+   ]
+  },
+  {
+   "t": "Do not open the door. In one test it cut the time to go fully under from 150 seconds to 30.",
+   "basis": "source",
+   "src": [
+    "car-sinking-2010"
+   ]
+  },
+  {
+   "t": "A paper from the US vehicle-safety agency’s 2026 conference says people usually have less than a minute.",
+   "basis": "source",
+   "src": [
+    "nhtsa-esv-2026"
+   ]
+  }
+ ],
+ "against": [
+  {
+   "t": "People forget instructions they have never practiced.",
+   "basis": "reasoned"
+  },
+  {
+   "t": "No study with deaths as the outcome turned up in this build.",
+   "basis": "gap"
+  }
+ ],
+ "practice": [
+  {
+   "t": "Driver courses that teach: belts off, window open, out, children first.",
+   "basis": "lead"
+  }
+ ],
+ "watch": [
+  {
+   "name": "Windows that open themselves",
+   "stage": "idea",
+   "what": "A water sensor that lowers the windows before the power fails.",
+   "basis": "proposed"
+  }
+ ],
+ "kill": "Recovery records show most victims were unconscious before the car filled.",
+ "next": {
+  "move": "Put the one-minute rule on a card at a driving school: belts off, window open, out, children first. A month later, ask what comes first.",
+  "who": "A driving school, with the Lab’s card",
+  "when": "Spring 2027",
+  "window": "90d",
+  "cost": {
+   "low": 0,
+   "high": 200
+  },
+  "stop": "Fewer than half remember the first step. Rewrite the card."
+ },
+ "evidence": {
+  "level": 1,
+  "direction": "for",
+  "note": "Measured with real cars. No effect on deaths was read."
+ },
+ "reach": {
+  "band": 2,
+  "basis": "About 400 people a year in North America, 5% to 11% of its drownings. No world count."
+ },
+ "lane": "prove",
+ "lab": "support",
+ "ages": [
+  "15-29",
+  "30+"
+ ],
+ "protect": [
+  "E",
+  "T1"
+ ],
+ "review": {
+  "state": "draft",
+  "by": null,
+  "on": null
+ }
+}

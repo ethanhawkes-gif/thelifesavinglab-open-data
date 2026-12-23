@@ -1,0 +1,77 @@
+{
+ "schema": "lifesavinglab.hypothesis.v1",
+ "id": "crew-recovery",
+ "branch": "g4-recover",
+ "order": 1,
+ "title": "Getting a cold, heavy person back on deck",
+ "hypothesis": "If crews practice lifting a limp person aboard with a sling, hoist or net, more recoveries succeed in time.",
+ "why": "A soaked adult is more than one person can lift over a rail, and after about ten minutes in cold water the casualty cannot help.",
+ "for": [
+  {
+   "t": "Federal researchers reviewing fatal falls recommend alarms, recovery devices and rescue training together.",
+   "basis": "source",
+   "src": [
+    "mmwr-2018"
+   ]
+  }
+ ],
+ "against": [
+  {
+   "t": "In those fatal cases, 30 people were recovered within an hour and still died. A file of deaths cannot show how many recoveries worked.",
+   "basis": "source",
+   "src": [
+    "ishn-2018"
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "t": "Regular drills with a weighted manikin, in the gear the crew really wears.",
+   "basis": "lead"
+  }
+ ],
+ "watch": [
+  {
+   "name": "The trap hauler as a hoist",
+   "stage": "idea",
+   "what": "A lobster boat already has a winch. Rig a sling to it and the hardest lift gets a machine.",
+   "basis": "proposed"
+  }
+ ],
+ "kill": "After two drills, crews are no faster at lifting the manikin than crews who only read the card.",
+ "next": {
+  "move": "Time three crews lifting a weighted manikin by hand, with a sling and with the trap hauler. Repeat a month later.",
+  "who": "The Lab with three crews, at the dock",
+  "when": "Spring 2027",
+  "window": "90d",
+  "cost": {
+   "low": 500,
+   "high": 1500
+  },
+  "stop": "The hauler rig is not safe in calm water. Drop it."
+ },
+ "evidence": {
+  "level": 1,
+  "direction": "for",
+  "note": "Expert advice and arithmetic."
+ },
+ "reach": {
+  "band": 2,
+  "basis": "A judgment: falls that somebody aboard sees."
+ },
+ "lane": "prove",
+ "lab": "lead",
+ "ages": [
+  "15-29",
+  "30+"
+ ],
+ "protect": [
+  "O",
+  "R"
+ ],
+ "review": {
+  "state": "draft",
+  "by": null,
+  "on": null
+ }
+}

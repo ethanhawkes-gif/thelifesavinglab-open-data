@@ -1,0 +1,91 @@
+{
+ "schema": "lifesavinglab.hypothesis.v1",
+ "id": "workforce",
+ "branch": "s-deliver",
+ "order": 2,
+ "title": "Enough trained people, paid and kept",
+ "hypothesis": "If crèche carers, swim teachers and lifeguards are paid, trained and retained, quality survives growth.",
+ "why": "Every measure in this tree is somebody’s job. When that person leaves, the measure leaves too.",
+ "for": [
+  {
+   "t": "The largest crèche program ran through several organizations, and intensity varied between them.",
+   "basis": "source",
+   "src": [
+    "solid-2020"
+   ]
+  },
+  {
+   "t": "Carers do leave. A study in Bangladesh followed 270 crèche carers who had quit, to learn why.",
+   "basis": "source",
+   "src": [
+    "wcdp-2025"
+   ],
+   "at": "p. 120"
+  }
+ ],
+ "against": [
+  {
+   "t": "No study linking pay or turnover to drowning turned up in this build.",
+   "basis": "gap"
+  }
+ ],
+ "practice": [
+  {
+   "t": "Short certificates that stack, and older adults recruited as lifeguards.",
+   "basis": "lead"
+  }
+ ],
+ "watch": [
+  {
+   "name": "Practice with a simulated parent",
+   "stage": "idea",
+   "what": "New instructors rehearse hard conversations with a voice assistant before they meet a family.",
+   "basis": "proposed"
+  }
+ ],
+ "kill": "Programs with high turnover hold the same attendance and skill scores as stable ones.",
+ "next": {
+  "move": "Track what the 24 Youth Lab students do with it a year later. Publish it, whatever it shows.",
+  "who": "The Lab",
+  "when": "June 2028",
+  "window": "multi",
+  "cost": {
+   "low": 0,
+   "high": 0
+  },
+  "stop": "Fewer than half reply."
+ },
+ "evidence": {
+  "level": 0,
+  "direction": "for",
+  "note": "Plausible and unmeasured."
+ },
+ "reach": {
+  "band": null,
+  "basis": "Holds up Gates 1, 3, 4 and 5."
+ },
+ "multiplies": [
+  "g1",
+  "g3",
+  "g4",
+  "g5"
+ ],
+ "lane": "sustain",
+ "lab": "lead",
+ "ages": [
+  "0-4",
+  "5-14",
+  "15-29",
+  "30+"
+ ],
+ "protect": [
+  "C",
+  "E",
+  "R"
+ ],
+ "review": {
+  "state": "draft",
+  "by": null,
+  "on": null
+ }
+}

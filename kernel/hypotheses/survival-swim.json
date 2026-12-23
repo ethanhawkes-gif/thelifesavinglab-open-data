@@ -1,0 +1,126 @@
+{
+ "schema": "lifesavinglab.hypothesis.v1",
+ "id": "survival-swim",
+ "branch": "g3-skill",
+ "order": 1,
+ "title": "Survival swimming for school-age children",
+ "hypothesis": "If children in high-burden areas learn to surface, float, breathe and reach an edge, far fewer drown, and they keep the skill.",
+ "why": "A child near the bank does not need to be a swimmer. They need one breath and a few meters.",
+ "for": [
+  {
+   "t": "Children who finished the lessons drowned 93% less often than matched children who had not (Bangladesh, 2006–2010), at about a tenth of the crèche’s cost per healthy year gained.",
+   "basis": "ledger",
+   "ledger": [
+    "rahman-anchal-2012"
+   ]
+  },
+  {
+   "t": "88% of people trained ten or more years earlier still had the skill.",
+   "basis": "source",
+   "src": [
+    "jhu-2025"
+   ]
+  },
+  {
+   "t": "A 2025 update of WHO’s review, now 33 studies, still concludes that training may reduce drowning deaths.",
+   "basis": "source",
+   "src": [
+    "criel-2025"
+   ]
+  }
+ ],
+ "against": [
+  {
+   "t": "“May” is the review’s own word. It rates the certainty of the evidence from high to very low.",
+   "basis": "source",
+   "src": [
+    "criel-2025"
+   ]
+  },
+  {
+   "t": "Families who sign up may already be more careful, and a child who feels able may go in more often.",
+   "basis": "reasoned"
+  },
+  {
+   "t": "Nearly all of this comes from Bangladesh. What lessons do for school-age children in richer countries did not turn up in this build.",
+   "basis": "gap"
+  },
+  {
+   "t": "Reach is the hard part. Viet Nam’s survival swimming reached about 373,000 children, 3.9% of those it is meant for.",
+   "basis": "source",
+   "src": [
+    "wcdp-2025"
+   ],
+   "at": "p. 260"
+  }
+ ],
+ "practice": [
+  {
+   "t": "Viet Nam has set a goal that 60% of children aged 6 to 15 know basic swimming by the end of the decade.",
+   "basis": "source",
+   "src": [
+    "who-status-2024"
+   ]
+  },
+  {
+   "t": "Local instructors, a bamboo platform in the village pond, small groups.",
+   "basis": "lead"
+  },
+  {
+   "t": "Quang Tri, Viet Nam: 88.2% of 3,230 children finished the course.",
+   "basis": "source",
+   "src": [
+    "wcdp-2025"
+   ],
+   "at": "p. 284"
+  }
+ ],
+ "watch": [
+  {
+   "name": "Pools that travel",
+   "stage": "in use",
+   "what": "Portable pools and pond platforms where no pool exists.",
+   "basis": "lead"
+  },
+  {
+   "name": "Second opinion on every lesson",
+   "stage": "idea",
+   "what": "Instructors film the final test, an assistant checks it against the standard, a supervisor samples.",
+   "basis": "proposed"
+  }
+ ],
+ "kill": "Where places are given by lottery, children who got lessons drown at more than two thirds the rate of children still waiting.",
+ "next": {
+  "move": "Where there are more children than places, draw lots. Follow both groups for three years.",
+  "who": "A national program with a university evaluator",
+  "when": "Start with the next enrollment",
+  "window": "multi",
+  "cost": {
+   "low": null,
+   "high": null
+  },
+  "stop": "The waiting list clears within a year."
+ },
+ "evidence": {
+  "level": 3,
+  "direction": "for",
+  "note": "One large matched comparison in Bangladesh, and a review that stops at “may”."
+ },
+ "reach": {
+  "band": 4,
+  "basis": "Ages 5 to 14 are about 19% of drowning deaths (review by Criel and colleagues, 2025)."
+ },
+ "lane": "scale",
+ "lab": "watch",
+ "ages": [
+  "5-14"
+ ],
+ "protect": [
+  "E"
+ ],
+ "review": {
+  "state": "draft",
+  "by": null,
+  "on": null
+ }
+}

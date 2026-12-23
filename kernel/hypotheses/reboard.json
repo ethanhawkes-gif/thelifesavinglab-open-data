@@ -1,0 +1,97 @@
+{
+ "schema": "lifesavinglab.hypothesis.v1",
+ "id": "reboard",
+ "branch": "g3-hold",
+ "order": 2,
+ "title": "A way back aboard",
+ "hypothesis": "If every small boat has a step or ladder that a tired person in the water can reach and climb, a fall stops being fatal for people who are alone.",
+ "why": "The side of a boat is higher than a cold arm can lift a soaked body, and useful grip lasts about ten minutes. A fixed ladder turns a rescue into a climb.",
+ "for": [
+  {
+   "t": "A lobsterman who went in while mooring in 2016 could not get back into his own boat. His oilskins had filled with water. He was rescued.",
+   "basis": "source",
+   "src": [
+    "niosh-163"
+   ]
+  },
+  {
+   "t": "Of 204 fatal falls, 83 were seen by someone. The other 121 people went in unseen.",
+   "basis": "source",
+   "src": [
+    "mmwr-2018"
+   ]
+  }
+ ],
+ "against": [
+  {
+   "t": "A ladder is no help if the boat motors away. It needs an engine stop beside it.",
+   "basis": "reasoned"
+  },
+  {
+   "t": "No outcome study of re-boarding ladders turned up in this build.",
+   "basis": "gap"
+  }
+ ],
+ "practice": [
+  {
+   "t": "Small-craft codes in some countries that require a means of getting back aboard.",
+   "basis": "lead"
+  }
+ ],
+ "watch": [
+  {
+   "name": "One-pull rope ladder",
+   "stage": "in use",
+   "what": "A pouch at the waterline that drops a ladder with one tug from the water.",
+   "basis": "lead"
+  },
+  {
+   "name": "Ladder, engine stop and beacon as one kit",
+   "stage": "idea",
+   "what": "Three cheap parts that only work for a solo crew when they are fitted together.",
+   "basis": "proposed"
+  },
+  {
+   "name": "Ice picks on a cord",
+   "stage": "in use",
+   "what": "The same idea for thin ice: something to pull yourself out with.",
+   "basis": "lead"
+  }
+ ],
+ "kill": "On a licensed trainer’s sea-survival course, fewer than half of the suited trainees can climb the ladder after ten minutes in the water.",
+ "next": {
+  "move": "Fit ladder, engine stop and beacon to three lobster boats. At the dock, time each step with a weighted manikin.",
+  "who": "The Lab with three captains",
+  "when": "Before June 2027",
+  "window": "90d",
+  "cost": {
+   "low": 2000,
+   "high": 6000
+  },
+  "stop": "Captains say the kit gets in the way of hauling."
+ },
+ "evidence": {
+  "level": 1,
+  "direction": "for",
+  "note": "Case files and arithmetic. Nobody has tested it, as far as this build found."
+ },
+ "reach": {
+  "band": 3,
+  "basis": "Fishing deaths are put at 24,000 to more than 100,000 a year. How many are falls overboard is not known."
+ },
+ "lane": "prove",
+ "lab": "lead",
+ "ages": [
+  "15-29",
+  "30+"
+ ],
+ "protect": [
+  "O",
+  "T1"
+ ],
+ "review": {
+  "state": "draft",
+  "by": null,
+  "on": null
+ }
+}

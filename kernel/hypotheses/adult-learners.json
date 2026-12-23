@@ -1,0 +1,114 @@
+{
+ "schema": "lifesavinglab.hypothesis.v1",
+ "id": "adult-learners",
+ "branch": "g3-skill",
+ "order": 3,
+ "title": "Adults who never learned",
+ "hypothesis": "If adults who cannot swim are offered free, private beginner lessons that start with floating, the age groups with the most deaths finally get a skill.",
+ "why": "Programs teach children because children are easy to gather. More than half of drowning deaths are at 15 or older.",
+ "for": [
+  {
+   "t": "People 15 and older are 57% of drowning deaths. That is what is left after about 24% under 5 and 19% aged 5 to 14.",
+   "basis": "source",
+   "src": [
+    "criel-2025"
+   ],
+   "ledger": [
+    "who-age-under5"
+   ]
+  },
+  {
+   "t": "In Canada, 35% of people call themselves weak swimmers or non-swimmers.",
+   "basis": "source",
+   "src": [
+    "wcdp-2025"
+   ],
+   "at": "p. 228"
+  },
+  {
+   "t": "In a survey for the Ocean Women project, 36% of women could not swim, against 7% of men.",
+   "basis": "source",
+   "src": [
+    "wcdp-2025"
+   ],
+   "at": "p. 231"
+  },
+  {
+   "t": "It can be taught. In a small randomized trial in Hong Kong (15 people), training added about 16 seconds of treading water, against 1 without it.",
+   "basis": "source",
+   "src": [
+    "wcdp-2025"
+   ],
+   "at": "p. 259"
+  }
+ ],
+ "against": [
+  {
+   "t": "Skill is not the only driver in adults. People who can swim drown too, with cold, current or drink.",
+   "basis": "reasoned"
+  },
+  {
+   "t": "No outcome study of adult lessons turned up in this build.",
+   "basis": "gap"
+  }
+ ],
+ "practice": [
+  {
+   "t": "The Maldives: seven women trained as instructors have taught more than 111 women and children to swim.",
+   "basis": "source",
+   "src": [
+    "wcdp-2025"
+   ],
+   "at": "p. 233"
+  }
+ ],
+ "watch": [
+  {
+   "name": "Float first, strokes later",
+   "stage": "idea",
+   "what": "A single session that teaches only floating and rolling over.",
+   "basis": "proposed"
+  },
+  {
+   "name": "Learn at work",
+   "stage": "idea",
+   "what": "Employers of fishers, ferry crews and canal-side farm workers pay for lessons as safety gear.",
+   "basis": "proposed"
+  }
+ ],
+ "kill": "Six months after a beginner course, adults float no better and spend more time in risky water.",
+ "next": {
+  "move": "Run one float-first day for adult non-swimmers with certified instructors at a local pool. Retest at six months.",
+  "who": "A town recreation department, with the Lab counting",
+  "when": "Fall 2027",
+  "window": "year",
+  "cost": {
+   "low": 1000,
+   "high": 3000
+  },
+  "stop": "Fewer than ten adults sign up."
+ },
+ "evidence": {
+  "level": 1,
+  "direction": "for",
+  "note": "The need is counted and the skill can be taught. No effect on drowning was read."
+ },
+ "reach": {
+  "band": 4,
+  "basis": "57% of deaths are at 15 or older. How many of them could not swim is not known."
+ },
+ "lane": "prove",
+ "lab": "support",
+ "ages": [
+  "15-29",
+  "30+"
+ ],
+ "protect": [
+  "E"
+ ],
+ "review": {
+  "state": "draft",
+  "by": null,
+  "on": null
+ }
+}

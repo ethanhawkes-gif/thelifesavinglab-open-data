@@ -1,0 +1,78 @@
+{
+ "schema": "lifesavinglab.hypothesis.v1",
+ "id": "risk-maps",
+ "branch": "s-know",
+ "order": 3,
+ "title": "Maps that say which village, which week",
+ "hypothesis": "If water maps, homes and seasons can predict where children will drown, crèches and fences go to the right villages first.",
+ "why": "Risk is local. Two villages a mile apart can differ because one has a pond at every door.",
+ "for": [
+  {
+   "t": "A 2026 preprint finds that satellite measures, above all how close people live to water, track drowning death rates within countries.",
+   "basis": "source",
+   "src": [
+    "sat-2026"
+   ]
+  }
+ ],
+ "against": [
+  {
+   "t": "It compares regions, not villages, and nothing read here tests it as a way to choose where to work.",
+   "basis": "reasoned"
+  }
+ ],
+ "practice": [
+  {
+   "t": "No program that chooses villages by map turned up in this build.",
+   "basis": "gap"
+  }
+ ],
+ "watch": [
+  {
+   "name": "Doors to ponds",
+   "stage": "idea",
+   "what": "Distance from each mapped building to the nearest mapped water, computed for a whole district in an afternoon.",
+   "basis": "proposed"
+  }
+ ],
+ "kill": "The map’s top tenth of villages holds less than a quarter of the next year’s deaths.",
+ "next": {
+  "move": "Predict one district that has a full death census. Seal the file. Open it a year later.",
+  "who": "A university partner, with assistants doing the mapping",
+  "when": "One year",
+  "window": "year",
+  "cost": {
+   "low": 0,
+   "high": 10000
+  },
+  "stop": "No partner holds a village-level census."
+ },
+ "evidence": {
+  "level": 1,
+  "direction": "for",
+  "note": "An association across regions, in a preprint."
+ },
+ "reach": {
+  "band": null,
+  "basis": "Aims Gate 1 and Gate 3 measures."
+ },
+ "multiplies": [
+  "g1",
+  "g3"
+ ],
+ "lane": "prove",
+ "lab": "support",
+ "ages": [
+  "0-4",
+  "5-14"
+ ],
+ "protect": [
+  "C",
+  "P"
+ ],
+ "review": {
+  "state": "draft",
+  "by": null,
+  "on": null
+ }
+}

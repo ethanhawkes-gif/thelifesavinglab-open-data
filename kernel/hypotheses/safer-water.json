@@ -1,0 +1,89 @@
+{
+ "schema": "lifesavinglab.hypothesis.v1",
+ "id": "safer-water",
+ "branch": "g1-remove",
+ "order": 3,
+ "title": "A safer place to swim when it is hot",
+ "hypothesis": "If towns open free, guarded, shaded places to swim on hot days, fewer people go into rivers, canals and quarries.",
+ "why": "People will go to water in a heat wave. A ban takes away permission and leaves the heat. A better place takes away the reason to go.",
+ "for": [
+  {
+   "t": "In UK data that WHO cites, drowning risk is nearly five times higher on days above 25 °C than on days below 10 °C. The demand is predictable.",
+   "basis": "source",
+   "src": [
+    "who-protect-2026"
+   ]
+  }
+ ],
+ "against": [
+  {
+   "t": "No study of free or longer pool opening with drowning as the outcome turned up in this build.",
+   "basis": "gap"
+  },
+  {
+   "t": "A crowded new swimming place brings risk of its own, and some people will still choose the river.",
+   "basis": "reasoned"
+  }
+ ],
+ "practice": [
+  {
+   "t": "Rosario, Argentina marks out a swimming zone on its river. About 92,000 people have used it.",
+   "basis": "source",
+   "src": [
+    "wcdp-2025"
+   ],
+   "at": "p. 163"
+  }
+ ],
+ "watch": [
+  {
+   "name": "Pool hours that follow the thermometer",
+   "stage": "idea",
+   "what": "Above a set temperature, public pools stay open late and free.",
+   "basis": "proposed"
+  },
+  {
+   "name": "A pool in the river",
+   "stage": "in use",
+   "what": "A floating pool with a floor and a guard, moored where people already swim.",
+   "basis": "lead"
+  }
+ ],
+ "kill": "On matched hot days, towns with free late pools see as many river and quarry drownings as towns without.",
+ "next": {
+  "move": "For the last three summers in one hot state, compare open-water drownings on hot days in towns that kept pools open late and towns that did not.",
+  "who": "An assistant for the pool hours, a person for the death records",
+  "when": "Two months",
+  "window": "90d",
+  "cost": {
+   "low": 0,
+   "high": 0
+  },
+  "stop": "Too few deaths to compare, even across a whole state."
+ },
+ "evidence": {
+  "level": 1,
+  "direction": "for",
+  "note": "The demand is measured. Whether a better place draws it away is not."
+ },
+ "reach": {
+  "band": null,
+  "basis": "How many people drown while cooling off is not published."
+ },
+ "lane": "prove",
+ "lab": "support",
+ "ages": [
+  "5-14",
+  "15-29",
+  "30+"
+ ],
+ "protect": [
+  "P",
+  "T2"
+ ],
+ "review": {
+  "state": "draft",
+  "by": null,
+  "on": null
+ }
+}

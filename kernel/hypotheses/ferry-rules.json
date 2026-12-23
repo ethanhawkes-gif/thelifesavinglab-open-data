@@ -1,0 +1,85 @@
+{
+ "schema": "lifesavinglab.hypothesis.v1",
+ "id": "ferry-rules",
+ "branch": "g2-craft",
+ "order": 1,
+ "title": "Ferries that are counted, inspected and held back",
+ "hypothesis": "If passengers are counted at the dock and overloaded or unfit vessels are refused departure, mass sinkings become rare.",
+ "why": "An overloaded hull loses the stability that keeps it upright. The decision that kills is made at the dock, by somebody who could have counted.",
+ "for": [
+  {
+   "t": "One industry estimate puts ferry deaths at 800 to 1,000 a year, and possibly twice that.",
+   "basis": "ledger",
+   "ledger": [
+    "ferry-wfsa"
+   ]
+  },
+  {
+   "t": "WHO recommends setting and enforcing ferry rules.",
+   "basis": "ledger",
+   "ledger": [
+    "who-prevention-measures"
+   ]
+  }
+ ],
+ "against": [
+  {
+   "t": "No yearly world count of water-transport deaths exists, so nobody can show whether the rules are working.",
+   "basis": "ledger",
+   "ledger": [
+    "water-transport-other"
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "t": "A passenger count and a go or no-go decision at the dock, every departure.",
+   "basis": "lead"
+  }
+ ],
+ "watch": [
+  {
+   "name": "Public passenger count",
+   "stage": "idea",
+   "what": "A camera counts heads at boarding and shows the number beside the limit, on a board everyone can read.",
+   "basis": "proposed"
+  }
+ ],
+ "kill": "Routes with an enforced count lose vessels as often per crossing as routes without.",
+ "next": {
+  "move": "Close the open board task: get current totals from the ferry safety association’s database (ferry-database-totals).",
+  "who": "Anyone with an assistant and an hour",
+  "when": "Now",
+  "window": "now",
+  "cost": {
+   "low": 0,
+   "high": 0
+  },
+  "stop": "The association does not reply in a month."
+ },
+ "evidence": {
+  "level": 1,
+  "direction": "for",
+  "note": "Standard practice in many places. No effect study was read in this build."
+ },
+ "reach": {
+  "band": 2,
+  "basis": "800 to about 2,000 deaths a year by one old estimate."
+ },
+ "lane": "sustain",
+ "lab": "support",
+ "ages": [
+  "0-4",
+  "5-14",
+  "15-29",
+  "30+"
+ ],
+ "protect": [
+  "T1"
+ ],
+ "review": {
+  "state": "draft",
+  "by": null,
+  "on": null
+ }
+}

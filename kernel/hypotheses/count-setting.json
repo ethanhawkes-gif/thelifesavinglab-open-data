@@ -1,0 +1,102 @@
+{
+ "schema": "lifesavinglab.hypothesis.v1",
+ "id": "count-setting",
+ "branch": "s-know",
+ "order": 1,
+ "title": "Write down where, doing what, wearing what",
+ "hypothesis": "If countries record place, activity and flotation for each drowning, money moves to the gates that failed.",
+ "why": "You cannot aim at a total. “Drowned” does not say whether a fence, a jacket or a forecast would have helped.",
+ "for": [
+  {
+   "t": "Of the countries that answered WHO, 31% record where a drowning happened and 27% record the activity.",
+   "basis": "ledger",
+   "ledger": [
+    "who-data-gaps"
+   ]
+  },
+  {
+   "t": "A news watch can be a real count. In Portugal, one built from press reports matched official figures to an average of 97%.",
+   "basis": "source",
+   "src": [
+    "wcdp-2025"
+   ],
+   "at": "p. 179"
+  }
+ ],
+ "against": [
+  {
+   "t": "A better count saves nobody until somebody acts on it.",
+   "basis": "reasoned"
+  }
+ ],
+ "practice": [
+  {
+   "t": "The US boating database records vessel, activity and jacket use for each reported accident.",
+   "basis": "ledger",
+   "ledger": [
+    "uscg-bard"
+   ]
+  },
+  {
+   "t": "Spain’s national report counts drownings from the press, at least 4,025 so far, and puts the data in a public app.",
+   "basis": "source",
+   "src": [
+    "wcdp-2025"
+   ],
+   "at": "p. 183"
+  }
+ ],
+ "watch": [
+  {
+   "name": "Assistants that code the file",
+   "stage": "pilot",
+   "what": "An assistant reads reports and fills the fields, a person checks a sample. The Lab’s watch already queues reports.",
+   "basis": "source",
+   "src": [
+    "lab-repo"
+   ]
+  }
+ ],
+ "kill": "Five years after adding the fields, no country that did so has moved any money.",
+ "next": {
+  "move": "Test the Lab’s hourly news watch. Ask Maine and New Hampshire for their drowning counts by month, and report what share the news caught.",
+  "who": "The Lab with two state offices",
+  "when": "First quarter of 2027, then every quarter",
+  "window": "90d",
+  "cost": {
+   "low": 0,
+   "high": 0
+  },
+  "stop": "Neither state will share monthly counts."
+ },
+ "evidence": {
+  "level": 0,
+  "direction": "for",
+  "note": "The gap is documented. That closing it saves lives is an assumption."
+ },
+ "reach": {
+  "band": null,
+  "basis": "Works through all five gates."
+ },
+ "multiplies": [
+  "g1",
+  "g2",
+  "g3",
+  "g4",
+  "g5"
+ ],
+ "lane": "prove",
+ "lab": "lead",
+ "ages": [
+  "0-4",
+  "5-14",
+  "15-29",
+  "30+"
+ ],
+ "protect": [],
+ "review": {
+  "state": "draft",
+  "by": null,
+  "on": null
+ }
+}

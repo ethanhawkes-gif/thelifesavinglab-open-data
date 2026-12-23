@@ -1,0 +1,93 @@
+{
+ "schema": "lifesavinglab.hypothesis.v1",
+ "id": "solver",
+ "branch": "g4-recover",
+ "order": 2,
+ "title": "Decision support for crew and shore",
+ "hypothesis": "If crew, shore and rescuers follow one call order and share one picture, the right help starts sooner and fewer steps are missed.",
+ "why": "Under stress people lose the order, not the facts. A fixed sequence frees attention. But no tool can speed up a call nobody has made.",
+ "for": [
+  {
+   "t": "Checklists are credited with fewer missed steps in surgery and aviation.",
+   "basis": "lead"
+  }
+ ],
+ "against": [
+  {
+   "t": "In the Lab’s own early tests, AI output invented crew who were not aboard and suggested unsafe steps for someone working alone.",
+   "basis": "source",
+   "src": [
+    "lab-solver"
+   ]
+  },
+  {
+   "t": "121 of 204 fatal falls had no witness. A tool cannot help until somebody notices.",
+   "basis": "source",
+   "src": [
+    "mmwr-2018"
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "t": "Four steps in order: calm, location, how serious, full picture. Graded blind by working crews.",
+   "basis": "source",
+   "src": [
+    "lab-solver"
+   ]
+  }
+ ],
+ "watch": [
+  {
+   "name": "Voice checklist, no signal needed",
+   "stage": "idea",
+   "what": "Reads the next step aloud, so that hands stay free.",
+   "basis": "proposed"
+  },
+  {
+   "name": "A board that shows its age",
+   "stage": "prototype",
+   "what": "Every field carries the time it was last confirmed. The Lab has drafted this.",
+   "basis": "source",
+   "src": [
+    "lab-solver"
+   ]
+  }
+ ],
+ "kill": "Graded blind, crews do no better with the Solver than with a laminated card. Then ship the card.",
+ "next": {
+  "move": "Run one drill three ways: with nothing, with a laminated card, and with the Solver. Crews score the plans without knowing which is which.",
+  "who": "The Lab with lobster crews and rescuers",
+  "when": "June 2027",
+  "window": "june",
+  "cost": {
+   "low": 0,
+   "high": 0
+  },
+  "stop": "Any unsafe suggestion reaches a crew."
+ },
+ "evidence": {
+  "level": 0,
+  "direction": "mixed",
+  "note": "A prototype with no result yet."
+ },
+ "reach": {
+  "band": 1,
+  "basis": "A judgment: falls that somebody sees, with a crew aboard and a link to shore."
+ },
+ "lane": "prove",
+ "lab": "lead",
+ "ages": [
+  "15-29",
+  "30+"
+ ],
+ "protect": [
+  "O",
+  "R"
+ ],
+ "review": {
+  "state": "draft",
+  "by": null,
+  "on": null
+ }
+}

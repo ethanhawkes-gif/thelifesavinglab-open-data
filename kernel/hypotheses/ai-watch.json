@@ -1,0 +1,126 @@
+{
+ "schema": "lifesavinglab.hypothesis.v1",
+ "id": "ai-watch",
+ "branch": "g4-notice",
+ "order": 3,
+ "title": "Cameras and wearables that spot a drowning",
+ "hypothesis": "If a machine flags a struggling or motionless swimmer within seconds, help starts sooner and fewer die.",
+ "why": "Human attention fades and a camera’s does not. But an alert is worth only what the nearest person does with it, and false alarms teach people to ignore it.",
+ "for": [
+  {
+   "t": "The mechanism is sound where someone is seconds away and looking elsewhere.",
+   "basis": "reasoned"
+  },
+  {
+   "t": "Brisbane announced a trial at two busy public pools in August 2026, with alerts to lifeguards’ watches.",
+   "basis": "source",
+   "src": [
+    "brisbane-2026"
+   ]
+  },
+  {
+   "t": "A Japanese system tested on more than 100 children in a pool reached 0.91 precision and 0.92 recall, by its developers’ own count.",
+   "basis": "source",
+   "src": [
+    "wcdp-2025"
+   ],
+   "at": "p. 274"
+  }
+ ],
+ "against": [
+  {
+   "t": "A 2026 review found that reported accuracy comes mostly from simulations and prototypes, with little independent testing in the field.",
+   "basis": "source",
+   "src": [
+    "ai-scoping-2026"
+   ]
+  },
+  {
+   "t": "In one 2026 test in the Philippines, as a science magazine reports it, the system was slower than lifeguards and caught 85% against their 100%.",
+   "basis": "source",
+   "src": [
+    "ucl-2026"
+   ]
+  },
+  {
+   "t": "Under 1% of Canada’s drowning deaths are in lifeguard-supervised settings, and that is where systems like Brisbane’s go.",
+   "basis": "ledger",
+   "ledger": [
+    "canada-location-lifeguard-supervised-2018-22"
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "t": "A second pair of eyes for a lifeguard, never a replacement for one.",
+   "basis": "reasoned"
+  }
+ ],
+ "watch": [
+  {
+   "name": "A side-by-side test",
+   "stage": "pilot",
+   "what": "Denmark planned to compare lifeguards with and without AI cameras in summer 2025. We have not seen results.",
+   "basis": "source",
+   "src": [
+    "wcdp-2025"
+   ],
+   "at": "p. 267"
+  },
+  {
+   "name": "Home pools have a standard now",
+   "stage": "in use",
+   "what": "A US test standard for home-pool cameras (ASTM F3698) came out in 2024, by one seller’s account. Ask for the test report.",
+   "basis": "source",
+   "src": [
+    "astm-seller-2026"
+   ]
+  },
+  {
+   "name": "Open water from the air",
+   "stage": "prototype",
+   "what": "Finding a swimmer in trouble by drone. Early and unproven.",
+   "basis": "source",
+   "src": [
+    "ai-scoping-2026"
+   ]
+  }
+ ],
+ "kill": "In a blinded, independent test at working pools, alerts beat the lifeguards’ own detection and sound by mistake less than once an hour.",
+ "next": {
+  "move": "Write an open test: hidden manikin drops, time to alert, false alarms per hour. Invite any vendor. Publish every result.",
+  "who": "The Lab with one pool operator",
+  "when": "One season",
+  "window": "season",
+  "cost": {
+   "low": 1000,
+   "high": 5000
+  },
+  "stop": "No vendor agrees to publish."
+ },
+ "evidence": {
+  "level": 1,
+  "direction": "mixed",
+  "note": "Plenty of prototypes, little independent field evidence."
+ },
+ "reach": {
+  "band": 1,
+  "basis": "Guarded pools hold a very small share of deaths. Unguarded home pools hold more."
+ },
+ "lane": "rethink",
+ "lab": "lead",
+ "ages": [
+  "0-4",
+  "5-14",
+  "15-29",
+  "30+"
+ ],
+ "protect": [
+  "R"
+ ],
+ "review": {
+  "state": "draft",
+  "by": null,
+  "on": null
+ }
+}

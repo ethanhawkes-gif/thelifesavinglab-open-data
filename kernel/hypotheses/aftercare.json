@@ -1,0 +1,85 @@
+{
+ "schema": "lifesavinglab.hypothesis.v1",
+ "id": "aftercare",
+ "branch": "g5-after",
+ "order": 1,
+ "title": "Survivors, families and rescuers afterwards",
+ "hypothesis": "If survivors get follow-up, and families, crews and rescuers get support, long-term harm falls and what they know reaches the next person.",
+ "why": "For every death, several people came close. They know which gate failed, and almost nobody asks them.",
+ "for": [
+  {
+   "t": "Ontario counts 3.6 emergency visits for non-fatal drowning for every water-related death.",
+   "basis": "ledger",
+   "ledger": [
+    "ontario-nonfatal-ed-ratio-2014-2023"
+   ]
+  },
+  {
+   "t": "In the United States, for every child who dies, seven more get emergency care.",
+   "basis": "ledger",
+   "ledger": [
+    "cdc-children-nonfatal-ed-7"
+   ]
+  }
+ ],
+ "against": [
+  {
+   "t": "No global count of survivors exists, so nobody can say how large this need is.",
+   "basis": "ledger",
+   "ledger": [
+    "who-nonfatal"
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "t": "Peer support run by families, and by lifeboat crews.",
+   "basis": "lead"
+  }
+ ],
+ "watch": [
+  {
+   "name": "Ask the survivor which gate failed",
+   "stage": "idea",
+   "what": "A ten-question account, coded to the five gates, anonymous, and only if they want to give it.",
+   "basis": "proposed"
+  }
+ ],
+ "kill": "Fifty volunteered accounts add no case or hypothesis that is not already here.",
+ "next": {
+  "move": "Draft the ten questions with a clinician and a bereaved-family group. Test with five people who offer.",
+  "who": "The Lab, with people who know this work",
+  "when": "Three months",
+  "window": "90d",
+  "cost": {
+   "low": 0,
+   "high": 1000
+  },
+  "stop": "Anyone is worse off for having been asked."
+ },
+ "evidence": {
+  "level": 0,
+  "direction": "for",
+  "note": "The need is partly counted. No program was read here."
+ },
+ "reach": {
+  "band": null,
+  "basis": "About harm after survival, not deaths."
+ },
+ "lane": "invent",
+ "lab": "support",
+ "ages": [
+  "0-4",
+  "5-14",
+  "15-29",
+  "30+"
+ ],
+ "protect": [
+  "R"
+ ],
+ "review": {
+  "state": "draft",
+  "by": null,
+  "on": null
+ }
+}

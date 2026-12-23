@@ -1,0 +1,113 @@
+{
+ "schema": "lifesavinglab.hypothesis.v1",
+ "id": "reach-throw",
+ "branch": "g4-reach",
+ "order": 1,
+ "title": "Reach or throw: kit and habit for bystanders",
+ "hypothesis": "If something that floats is always within reach at known spots, and people throw it rather than jump in, more victims get flotation and fewer rescuers die.",
+ "why": "The bystander is often the only rescuer inside the time limit. Their instinct is to go in, and that can kill them.",
+ "for": [
+  {
+   "t": "67 people died trying to rescue someone on Australia’s coast in 15 years.",
+   "basis": "source",
+   "src": [
+    "bystander-au-2020"
+   ]
+  },
+  {
+   "t": "Of 225 rescues reported in China’s press in 2013, 14 were classed as drownings of victim and rescuer.",
+   "basis": "source",
+   "src": [
+    "bystander-cn-2015"
+   ]
+  }
+ ],
+ "against": [
+  {
+   "t": "A Red Cross review found little research on which rescue equipment works in untrained hands, and none that ranks one type over another.",
+   "basis": "source",
+   "src": [
+    "redcross-equip"
+   ]
+  },
+  {
+   "t": "In fatal falls from US fishing boats, a life ring was used in 19 and most often failed to recover the person.",
+   "basis": "source",
+   "src": [
+    "ishn-2018"
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "t": "Rings and poles checked monthly, each with a location number for the emergency call.",
+   "basis": "lead"
+  },
+  {
+   "t": "Australia is writing national guidance for public rescue equipment.",
+   "basis": "source",
+   "src": [
+    "wcdp-2025"
+   ],
+   "at": "p. 149"
+  },
+  {
+   "t": "Ireland trains surfers, who are already in the water, to help with rescues.",
+   "basis": "source",
+   "src": [
+    "wcdp-2025"
+   ],
+   "at": "p. 173"
+  }
+ ],
+ "watch": [
+  {
+   "name": "A board that opens with a code",
+   "stage": "in use",
+   "what": "Throw bags in a cabinet. The emergency dispatcher gives the code, so the kit is there and help is coming.",
+   "basis": "lead"
+  },
+  {
+   "name": "A ring that reports itself missing",
+   "stage": "pilot",
+   "what": "A small sensor tells the harbor when a ring is taken.",
+   "basis": "lead"
+  }
+ ],
+ "kill": "In blind dock trials, two minutes of teaching makes no difference to whether untrained people hit a target at 10 meters.",
+ "next": {
+  "move": "Run a throwing trial: ring, throw bag and jerrycan on a line, at 10 and 20 meters. Draw lots for who gets a two-minute lesson first. Publish the hit rates.",
+  "who": "The June 2027 students, with a manikin as the target",
+  "when": "One day",
+  "window": "june",
+  "cost": {
+   "low": 200,
+   "high": 1000
+  },
+  "stop": "None. A null result is worth publishing."
+ },
+ "evidence": {
+  "level": 1,
+  "direction": "for",
+  "note": "The danger to rescuers is counted. Which kit works is an admitted gap."
+ },
+ "reach": {
+  "band": null,
+  "basis": "How many drownings had a bystander within throwing range is not counted."
+ },
+ "lane": "prove",
+ "lab": "lead",
+ "ages": [
+  "5-14",
+  "15-29",
+  "30+"
+ ],
+ "protect": [
+  "R"
+ ],
+ "review": {
+  "state": "draft",
+  "by": null,
+  "on": null
+ }
+}

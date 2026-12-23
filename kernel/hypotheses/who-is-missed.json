@@ -1,0 +1,104 @@
+{
+ "schema": "lifesavinglab.hypothesis.v1",
+ "id": "who-is-missed",
+ "branch": "s-deliver",
+ "order": 4,
+ "title": "Design for the people programs miss",
+ "hypothesis": "If measures are built with the groups who drown most, uptake rises where the deaths are.",
+ "why": "A program that reaches the easy half moves the average and misses the deaths.",
+ "for": [
+  {
+   "t": "Men and boys die at more than twice the rate of women and girls.",
+   "basis": "ledger",
+   "ledger": [
+    "who-sex"
+   ]
+  },
+  {
+   "t": "The rate in low-income countries is 5.8 per 100,000, against 1.7 in high-income ones.",
+   "basis": "ledger",
+   "ledger": [
+    "who-income-low",
+    "who-income-high"
+   ]
+  }
+ ],
+ "against": [
+  {
+   "t": "Averages hide small groups, and targeting can stigmatize them.",
+   "basis": "reasoned"
+  }
+ ],
+ "practice": [
+  {
+   "t": "Let the group choose the messenger and the meeting place.",
+   "basis": "lead"
+  },
+  {
+   "t": "Bangladesh: women who teach swimming were offered menstrual cups. Use rose from 76% to 91% over the season.",
+   "basis": "source",
+   "src": [
+    "wcdp-2025"
+   ],
+   "at": "p. 234"
+  },
+  {
+   "t": "Bangladesh: ten children with disabilities graduated from survival swimming in 2023.",
+   "basis": "source",
+   "src": [
+    "wcdp-2025"
+   ],
+   "at": "p. 235"
+  }
+ ],
+ "watch": [
+  {
+   "name": "Missing-from-the-evidence tag",
+   "stage": "idea",
+   "what": "Each hypothesis here names who its studies left out.",
+   "basis": "proposed"
+  }
+ ],
+ "kill": "Sessions designed with a group reach no more of that group than the standard ones.",
+ "next": {
+  "move": "Go through this kernel and write, for each hypothesis, who is missing from its evidence.",
+  "who": "Anyone with an assistant, one gate at a time",
+  "when": "Now",
+  "window": "now",
+  "cost": {
+   "low": 0,
+   "high": 0
+  },
+  "stop": "None."
+ },
+ "evidence": {
+  "level": 0,
+  "direction": "for",
+  "note": "The unequal toll is counted. The design effect was not read here."
+ },
+ "reach": {
+  "band": null,
+  "basis": "Works through all five gates."
+ },
+ "multiplies": [
+  "g1",
+  "g2",
+  "g3",
+  "g4",
+  "g5"
+ ],
+ "lane": "prove",
+ "lab": "support",
+ "ages": [
+  "0-4",
+  "5-14",
+  "15-29",
+  "30+"
+ ],
+ "protect": [],
+ "review": {
+  "state": "draft",
+  "by": null,
+  "on": null
+ }
+}

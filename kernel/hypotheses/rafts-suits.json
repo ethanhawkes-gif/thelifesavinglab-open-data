@@ -1,0 +1,76 @@
+{
+ "schema": "lifesavinglab.hypothesis.v1",
+ "id": "rafts-suits",
+ "branch": "g3-worn",
+ "order": 3,
+ "title": "Suits and rafts for crews far from help",
+ "hypothesis": "If offshore crews have suits and a raft they have practiced with, cold stops being what kills them before help arrives.",
+ "why": "Offshore, help takes longer than an unprotected body lasts. A suit changes the clock.",
+ "for": [
+  {
+   "t": "After US rules brought in suits, rafts, beacons and drills, fewer Alaska fishers were lost when their boats capsized or sank.",
+   "basis": "source",
+   "src": [
+    "niosh-97-163"
+   ]
+  }
+ ],
+ "against": [
+  {
+   "t": "The fishing-vessel treaty that takes effect on 24 February 2027 covers boats of 24 meters and over. Most fishing deaths are on smaller ones.",
+   "basis": "ledger",
+   "ledger": [
+    "cape-town-agreement"
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "t": "Monthly drills: every crew member into a suit, against the clock.",
+   "basis": "lead"
+  }
+ ],
+ "watch": [
+  {
+   "name": "Shared raft pool",
+   "stage": "idea",
+   "what": "Small boats rent serviced rafts by the season in place of buying one.",
+   "basis": "proposed"
+  }
+ ],
+ "kill": "Boats with practiced crews lose as many people per sinking as boats with the gear still in its bag.",
+ "next": {
+  "move": "Map which Gulf of Maine boats fall below every rule: length, gear carried, crew size.",
+  "who": "The Lab with a fishing-safety group",
+  "when": "Two months",
+  "window": "90d",
+  "cost": {
+   "low": 0,
+   "high": 0
+  },
+  "stop": "Registers do not list length or gear."
+ },
+ "evidence": {
+  "level": 2,
+  "direction": "for",
+  "note": "A before-and-after change in one state, with several measures arriving together."
+ },
+ "reach": {
+  "band": null,
+  "basis": "Sinkings far offshore are part of the fishing toll. The share was not read here."
+ },
+ "lane": "sustain",
+ "lab": "support",
+ "ages": [
+  "15-29",
+  "30+"
+ ],
+ "protect": [
+  "O"
+ ],
+ "review": {
+  "state": "draft",
+  "by": null,
+  "on": null
+ }
+}

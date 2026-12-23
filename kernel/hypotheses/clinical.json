@@ -1,0 +1,90 @@
+{
+ "schema": "lifesavinglab.hypothesis.v1",
+ "id": "clinical",
+ "branch": "g5-care",
+ "order": 1,
+ "title": "Hospital care for lungs, cold and brain",
+ "hypothesis": "If hospitals treat oxygen first and know when cold buys time, more of those who arrive alive go home well.",
+ "why": "After the rescue, the injury is to lungs and brain. Cold can slow the damage, and it can also fool a clinician into stopping too soon.",
+ "for": [
+  {
+   "t": "Published cases describe recovery after long submersion in icy water, mostly in children.",
+   "basis": "lead"
+  }
+ ],
+ "against": [
+  {
+   "t": "If most deaths happen before hospital, the ceiling here is low, however good the care.",
+   "basis": "reasoned"
+  }
+ ],
+ "practice": [
+  {
+   "t": "Published drowning care pathways for emergency departments.",
+   "basis": "lead"
+  }
+ ],
+ "watch": [
+  {
+   "name": "Better breaths in cardiac arrest",
+   "stage": "pilot",
+   "what": "A randomized trial registered in March 2026 is testing how best to ventilate people in cardiac arrest.",
+   "basis": "source",
+   "src": [
+    "optivo-2026"
+   ]
+  },
+  {
+   "name": "Rewarming the blood directly",
+   "stage": "in use",
+   "what": "Heart-lung bypass for selected people whose hearts stopped in the cold.",
+   "basis": "lead"
+  },
+  {
+   "name": "A country that kept records",
+   "stage": "in use",
+   "what": "A registered Danish study follows six years of cardiac arrests from drowning.",
+   "basis": "source",
+   "src": [
+    "denmark-registry"
+   ]
+  }
+ ],
+ "kill": "Registries show that almost nobody who arrives with a pulse goes on to die or be disabled.",
+ "next": {
+  "move": "Find one registry that records time under water and outcome. A six-year Danish study is a place to start.",
+  "who": "An assistant for the search, a clinician for the reading",
+  "when": "One month",
+  "window": "90d",
+  "cost": {
+   "low": 0,
+   "high": 0
+  },
+  "stop": "No registry shares tables."
+ },
+ "evidence": {
+  "level": 1,
+  "direction": "for",
+  "note": "Only leads so far, plus a trial under way."
+ },
+ "reach": {
+  "band": null,
+  "basis": "The share of deaths that happen after arrival was not read here."
+ },
+ "lane": "sustain",
+ "lab": "watch",
+ "ages": [
+  "0-4",
+  "5-14",
+  "15-29",
+  "30+"
+ ],
+ "protect": [
+  "R"
+ ],
+ "review": {
+  "state": "draft",
+  "by": null,
+  "on": null
+ }
+}

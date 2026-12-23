@@ -1,0 +1,1026 @@
+{
+ "schema": "lifesavinglab.kernel.v1",
+ "name": "Drowning Prevention Kernel",
+ "version": "0.2.0",
+ "status": "draft for challenge",
+ "drafted": "2026-12-21",
+ "drafted_by": "Claude Opus 5.6, two rounds in one day, at the request of the Lab",
+ "human_review": "none yet",
+ "license": "CC BY 4.0 (data and text), MIT (code). Sources keep their own terms.",
+ "repo": "https://github.com/ethanhawkes-gif/thelifesavinglab-open-data",
+ "site": "https://thelifesavinglab.org/",
+ "scope": "Unintentional drowning, everywhere, for planning before an incident. Never for an active emergency.",
+ "chain": "Every drowning passes five gates in order: a person meets the water, loses control, loses their airway, is not reached in time, and is not revived. Close any one gate and the death does not happen.",
+ "filing_rule": "Each hypothesis is filed once, at the first gate it changes. The system layer sits beside the gates: it makes them hold for more people, for longer, and no death is counted there.",
+ "gates": [
+  {
+   "id": "g1",
+   "n": 1,
+   "name": "Apart",
+   "short": "Keep people and dangerous water apart",
+   "question": "Did they have to meet this water at all?",
+   "split": "You can keep the person under care, put something in the way, take away the water or the reason to go, or warn people off at the wrong time and place. We could not find a fifth way."
+  },
+  {
+   "id": "g2",
+   "n": 2,
+   "name": "Control",
+   "short": "Stay in control on and near the water",
+   "question": "They met the water. What made them lose control?",
+   "split": "Control is lost when the craft or gear fails, the footing fails, or the body fails."
+  },
+  {
+   "id": "g3",
+   "n": 3,
+   "name": "Afloat",
+   "short": "Keep the airway above water",
+   "question": "They are in trouble. What keeps the airway up?",
+   "split": "The airway stays up because of what the body can do, what it is wearing, or what it can hold or climb."
+  },
+  {
+   "id": "g4",
+   "n": 4,
+   "name": "Rescue",
+   "short": "Get them out in time",
+   "question": "Who notices, reaches and recovers them in time?",
+   "split": "A rescue is three steps in order: somebody notices, something reaches them, and they are brought out."
+  },
+  {
+   "id": "g5",
+   "n": 5,
+   "name": "Revive",
+   "short": "Bring them back",
+   "question": "They are out and not breathing. What happens next?",
+   "split": "By time: the first minutes on scene, then care on the way and in hospital, then the months after."
+  },
+  {
+   "id": "s",
+   "n": 0,
+   "name": "System",
+   "short": "Make every gate hold, for everyone, for good",
+   "question": "Why does a measure that works not reach the next person?",
+   "split": "A measure reaches people when someone knows the problem, someone is responsible, someone pays, someone delivers it, and someone learns from the result."
+  }
+ ],
+ "branches": [
+  {
+   "id": "g1-care",
+   "gate": "g1",
+   "name": "Care",
+   "says": "Someone is minding the person"
+  },
+  {
+   "id": "g1-barrier",
+   "gate": "g1",
+   "name": "Barrier",
+   "says": "Something stands in the way"
+  },
+  {
+   "id": "g1-remove",
+   "gate": "g1",
+   "name": "Remove",
+   "says": "The water, or the reason to go, is gone"
+  },
+  {
+   "id": "g1-warn",
+   "gate": "g1",
+   "name": "Warn",
+   "says": "Wrong time, wrong place"
+  },
+  {
+   "id": "g2-craft",
+   "gate": "g2",
+   "name": "Craft",
+   "says": "The boat or gear fails, or should not have gone"
+  },
+  {
+   "id": "g2-footing",
+   "gate": "g2",
+   "name": "Footing",
+   "says": "A person falls or slips in"
+  },
+  {
+   "id": "g2-body",
+   "gate": "g2",
+   "name": "Body",
+   "says": "The person is no longer able"
+  },
+  {
+   "id": "g3-skill",
+   "gate": "g3",
+   "name": "Skill",
+   "says": "What the body can do"
+  },
+  {
+   "id": "g3-worn",
+   "gate": "g3",
+   "name": "Worn",
+   "says": "What the body is wearing"
+  },
+  {
+   "id": "g3-hold",
+   "gate": "g3",
+   "name": "Hold",
+   "says": "What there is to hold or climb"
+  },
+  {
+   "id": "g4-notice",
+   "gate": "g4",
+   "name": "Notice",
+   "says": "Somebody, or something, knows"
+  },
+  {
+   "id": "g4-reach",
+   "gate": "g4",
+   "name": "Reach",
+   "says": "Flotation or a rescuer gets there"
+  },
+  {
+   "id": "g4-recover",
+   "gate": "g4",
+   "name": "Recover",
+   "says": "They are brought out"
+  },
+  {
+   "id": "g5-scene",
+   "gate": "g5",
+   "name": "On scene",
+   "says": "The first minutes"
+  },
+  {
+   "id": "g5-care",
+   "gate": "g5",
+   "name": "In care",
+   "says": "Ambulance and hospital"
+  },
+  {
+   "id": "g5-after",
+   "gate": "g5",
+   "name": "After",
+   "says": "The months that follow"
+  },
+  {
+   "id": "s-know",
+   "gate": "s",
+   "name": "Know",
+   "says": "Someone can see the problem"
+  },
+  {
+   "id": "s-govern",
+   "gate": "s",
+   "name": "Govern",
+   "says": "Someone is responsible"
+  },
+  {
+   "id": "s-pay",
+   "gate": "s",
+   "name": "Pay",
+   "says": "Someone funds it, and keeps funding it"
+  },
+  {
+   "id": "s-deliver",
+   "gate": "s",
+   "name": "Deliver",
+   "says": "Someone does it, and people take it up"
+  },
+  {
+   "id": "s-learn",
+   "gate": "s",
+   "name": "Learn",
+   "says": "Someone checks, and changes course"
+  }
+ ],
+ "levels": [
+  {
+   "level": 0,
+   "name": "Idea",
+   "means": "Nobody has tested it on drowning, in anything read so far."
+  },
+  {
+   "level": 1,
+   "name": "Mechanism",
+   "means": "Physics, physiology, simulation, a share of deaths, or expert agreement."
+  },
+  {
+   "level": 2,
+   "name": "Signal",
+   "means": "A link with drowning, a before-and-after change, or a proven stepping stone such as wear rates. Not yet a comparison we would lean on."
+  },
+  {
+   "level": 3,
+   "name": "Compared",
+   "means": "People with the measure were compared with people without it, on drowning or on survival after it. Real limits remain."
+  },
+  {
+   "level": 4,
+   "name": "Settled",
+   "means": "Fair comparisons, running at the same time, agree in more than one place."
+  }
+ ],
+ "level_rule": "A level counts only what has been read, extracted or entered in the ledger. A lead never raises a level. That is why some widely trusted measures sit low: bring the study and move them.",
+ "bases": [
+  {
+   "id": "source",
+   "name": "Sourced",
+   "means": "Cites a page. The source says whether the page was read or only seen as a search extract."
+  },
+  {
+   "id": "ledger",
+   "name": "Ledger",
+   "means": "Cites a row in the Lab’s evidence ledger, with its grade and its do-not-add rule."
+  },
+  {
+   "id": "reasoned",
+   "name": "Reasoned",
+   "means": "Argument or arithmetic. Not evidence."
+  },
+  {
+   "id": "lead",
+   "name": "Lead",
+   "means": "Remembered by the model that drafted this, not looked up. Carries no figure. Check it before you use it."
+  },
+  {
+   "id": "gap",
+   "name": "Not found",
+   "means": "Did not turn up in this build’s 40 lookups. That is not the same as not existing."
+  }
+ ],
+ "lanes": [
+  {
+   "id": "scale",
+   "name": "Scale",
+   "means": "Good reason to act now. Pay for delivery, and measure as it grows."
+  },
+  {
+   "id": "prove",
+   "name": "Prove",
+   "means": "Plausible, with thin evidence. Run a fair test before spending more."
+  },
+  {
+   "id": "invent",
+   "name": "Invent",
+   "means": "A real need with no workable answer yet."
+  },
+  {
+   "id": "sustain",
+   "name": "Sustain",
+   "means": "Accepted practice. Protect the budget and check that it is really done."
+  },
+  {
+   "id": "rethink",
+   "name": "Rethink",
+   "means": "Popular, with little support in what was read. Stop, change or retest."
+  }
+ ],
+ "reach_bands": [
+  {
+   "band": 1,
+   "name": "Up to 1,000 deaths a year"
+  },
+  {
+   "band": 2,
+   "name": "1,000 to 10,000"
+  },
+  {
+   "band": 3,
+   "name": "10,000 to 50,000"
+  },
+  {
+   "band": 4,
+   "name": "More than 50,000"
+  }
+ ],
+ "reach_rule": "Reach is the size of the group whose deaths a measure could touch, not deaths it would prevent. Every band is a judgment (grade D). Bands overlap, so they are never added together.",
+ "stages": [
+  "idea",
+  "prototype",
+  "pilot",
+  "in use"
+ ],
+ "protect": [
+  {
+   "id": "P",
+   "name": "Physical infrastructure"
+  },
+  {
+   "id": "R",
+   "name": "Rescue and resuscitation"
+  },
+  {
+   "id": "O",
+   "name": "Occupational safety"
+  },
+  {
+   "id": "T1",
+   "name": "Transport safety"
+  },
+  {
+   "id": "E",
+   "name": "Education"
+  },
+  {
+   "id": "C",
+   "name": "Child care"
+  },
+  {
+   "id": "T2",
+   "name": "Threat preparedness"
+  }
+ ],
+ "windows": [
+  {
+   "id": "now",
+   "name": "Now"
+  },
+  {
+   "id": "30d",
+   "name": "Within 30 days"
+  },
+  {
+   "id": "90d",
+   "name": "Within 90 days"
+  },
+  {
+   "id": "june",
+   "name": "June 2027 field weekend"
+  },
+  {
+   "id": "season",
+   "name": "Summer 2027"
+  },
+  {
+   "id": "year",
+   "name": "Within a year"
+  },
+  {
+   "id": "multi",
+   "name": "Longer"
+  }
+ ],
+ "rules": [
+  [
+   "One death, five gates",
+   "Every hypothesis has one home. If it fits two gates, split it. If a real drowning fits none, the tree is wrong."
+  ],
+  [
+   "A figure you remember is not a figure you found",
+   "Every number cites a source or a ledger row. Leads carry no numbers."
+  ],
+  [
+   "Say what would prove you wrong",
+   "No hypothesis is accepted without a kill test and a stopping rule."
+  ],
+  [
+   "Who recommends it is not whether it works",
+   "Endorsement and evidence are recorded separately."
+  ],
+  [
+   "Never add across sources",
+   "The ledger’s do-not-add rules apply here. Reach bands are never summed."
+  ],
+  [
+   "No claim of lives saved",
+   "Costs and reach are planning judgments, and are marked as such."
+  ],
+  [
+   "Nothing is deleted",
+   "A retired hypothesis keeps its id and gains a reason. Disagreement stays on the record."
+  ],
+  [
+   "The one who drafts does not check",
+   "An AI model never verifies its own work. Use a different model family, then a person."
+  ],
+  [
+   "A named person decides",
+   "Assistants draft, search and attack. Only a named reviewer changes the record."
+  ],
+  [
+   "Not for emergencies",
+   "In distress on the water: VHF channel 16 or 911. In crisis: call or text 988."
+  ]
+ ],
+ "strains": [
+  [
+   "Rescuers",
+   "A would-be rescuer who drowns starts a chain of their own. We file “reach or throw” at Gate 4, where the first chain is, and count it once."
+  ],
+  [
+   "Lifeguards",
+   "They keep people apart, notice, reach and revive. We file the claim that matters most, noticing in time, at Gate 4, and let other gates carry the rest."
+  ],
+  [
+   "Cold",
+   "Some people die of cold or injury at sea without drowning. They are outside this tree and should be counted somewhere."
+  ],
+  [
+   "Intent",
+   "Deaths by intent are not accidents and are not in these gates. They belong with suicide prevention, which has its own experts and evidence."
+  ],
+  [
+   "Training",
+   "A survival course touches every gate after the first. We file it at Gate 2, where trouble on a boat begins."
+  ]
+ ],
+ "method": {
+  "lookups": 40,
+  "text": "One AI model drafted this in two rounds on 21 December 2026. It read the Lab’s site, ledger, tree and repository, made 40 web searches and page reads, and reasoned from first principles for the rest. Most sources were seen as search extracts and not read in full. No practitioner has reviewed it."
+ },
+ "designs": [
+  {
+   "id": "trial",
+   "name": "Trials",
+   "means": "Lots were drawn, or conditions were controlled."
+  },
+  {
+   "id": "compare",
+   "name": "Compared",
+   "means": "With and without, or before and after."
+  },
+  {
+   "id": "review",
+   "name": "Reviews",
+   "means": "Many studies read together."
+  },
+  {
+   "id": "count",
+   "name": "Counts",
+   "means": "Surveys, registers and models."
+  },
+  {
+   "id": "program",
+   "name": "Programs",
+   "means": "People doing it, at some scale."
+  },
+  {
+   "id": "tool",
+   "name": "Tools",
+   "means": "Devices, software and models."
+  },
+  {
+   "id": "guide",
+   "name": "Guidance",
+   "means": "Guidelines, standards and strategies."
+  }
+ ],
+ "ledger_designs": {
+  "rahman-anchal-2012": "compare",
+  "cummings-pfd-2011": "compare",
+  "cochrane-pool-fencing": "review",
+  "who-prevention-measures": "guide",
+  "cape-town-agreement": "guide",
+  "giesbrecht-1-10-1": "guide",
+  "hf-radar-search-area": "tool"
+ },
+ "goal": {
+  "target": 35,
+  "by": 2035,
+  "ledger": [
+   "who-age-under5",
+   "who-age-under30"
+  ],
+  "src": [
+   "criel-2025"
+  ],
+  "ages": [
+   {
+    "id": "0-4",
+    "name": "Under 5",
+    "share": 24,
+    "start": 60
+   },
+   {
+    "id": "5-14",
+    "name": "5 to 14",
+    "share": 19,
+    "start": 60
+   },
+   {
+    "id": "15-29",
+    "name": "15 to 29",
+    "share": 14,
+    "start": 0
+   },
+   {
+    "id": "30+",
+    "name": "30 and older",
+    "share": 43,
+    "start": 0
+   }
+  ]
+ },
+ "roles": [
+  {
+   "id": "child",
+   "name": "I look after a young child",
+   "ids": [
+    "arms-reach",
+    "pool-fence",
+    "breaths-first"
+   ],
+   "first": "Empty the bath, the buckets and the paddling pool. If you have a pool, check that the gate shuts and latches by itself."
+  },
+  {
+   "id": "older",
+   "name": "I look out for an older adult",
+   "ids": [
+    "hot-baths",
+    "wandering",
+    "medical-risk"
+   ],
+   "first": "On cold days, warm the bathroom before the bath, and agree that somebody checks after a few minutes."
+  },
+  {
+   "id": "fisher",
+   "name": "I work on a boat",
+   "ids": [
+    "crew-training",
+    "fisher-jackets",
+    "reboard"
+   ],
+   "first": "Find the next hands-on survival course near you and book the whole crew."
+  },
+  {
+   "id": "boater",
+   "name": "I boat or paddle for fun",
+   "ids": [
+    "wear-laws",
+    "cold-shock",
+    "reboard"
+   ],
+   "first": "Put the jacket on before you leave the dock. Tell somebody ashore when you will be back."
+  },
+  {
+   "id": "harbor",
+   "name": "I run a harbor or a town",
+   "ids": [
+    "local-teams",
+    "water-edge",
+    "reach-throw"
+   ],
+   "first": "Walk the edge at low tide. Write down every place where a person in the water could not get out."
+  },
+  {
+   "id": "beach",
+   "name": "I run a beach, a river or a lake",
+   "ids": [
+    "lifeguards",
+    "hazard-days",
+    "safer-water"
+   ],
+   "first": "List the hottest and roughest days of last summer. Were you staffed on them?"
+  },
+  {
+   "id": "teacher",
+   "name": "I teach",
+   "ids": [
+    "survival-swim",
+    "float-first",
+    "adult-learners"
+   ],
+   "first": "With a certified instructor, find out how many of one class can float for 30 seconds and get out."
+  },
+  {
+   "id": "health",
+   "name": "I work in health care",
+   "ids": [
+    "medical-risk",
+    "breaths-first",
+    "hot-baths"
+   ],
+   "first": "Ask your next patient with epilepsy how they bathe, and whether anybody is in the house."
+  },
+  {
+   "id": "ministry",
+   "name": "I run a national program",
+   "ids": [
+    "creches",
+    "survival-swim",
+    "local-teams"
+   ],
+   "first": "Choose the districts. Then draw lots for which ones start first, so that you learn whether it works."
+  },
+  {
+   "id": "funder",
+   "name": "I fund things",
+   "ids": [
+    "fair-tests",
+    "crew-training",
+    "why-it-fell"
+   ],
+   "first": "Pay for the comparison group in something you already fund."
+  },
+  {
+   "id": "research",
+   "name": "I do research",
+   "ids": [
+    "why-it-fell",
+    "lmic-barriers",
+    "adult-learners"
+   ],
+   "first": "Open one source we saw only as an extract. Tell us what we got wrong."
+  },
+  {
+   "id": "maker",
+   "name": "I build things",
+   "ids": [
+    "reboard",
+    "everyday-float",
+    "exposure"
+   ],
+   "first": "Before you design anything, stand on a dock with a crew. Ask what they stopped using last season, and why."
+  }
+ ],
+ "people": [
+  {
+   "name": "World Conference on Drowning Prevention 2027",
+   "what": "Rome, 25 to 28 November 2027. Nine themes, among them technology, lifeguarding, inclusion, data and climate. The 2025 meeting drew more than 500 delegates from 55 countries.",
+   "src": [
+    "wcdp-2027"
+   ],
+   "use": "Take the June results there."
+  },
+  {
+   "name": "WHO Global Alliance for Drowning Prevention",
+   "what": "United Nations agencies and others behind the first global strategy. The International Life Saving Federation joined in May 2026.",
+   "src": [
+    "ils-alliance-2026",
+    "who-strategy-2025"
+   ],
+   "use": "Ask where an open kernel would help."
+  },
+  {
+   "name": "Bloomberg Philanthropies",
+   "what": "The largest named donor we found: 104 million US dollars so far, including 60 million through 2027. It works in five countries and ten US states. Maine and New Hampshire are not on the list.",
+   "src": [
+    "forbes-2025"
+   ],
+   "use": "Read what it funds next door before you ask."
+  },
+  {
+   "name": "The field’s own priority list",
+   "what": "A 2023 expert process drafted 75 priorities and agreed on 50. Better systems for measuring drowning came first among the research priorities.",
+   "src": [
+    "delphi-2023"
+   ],
+   "use": "Counting is where a small lab can add most."
+  }
+ ],
+ "changes": [
+  {
+   "kind": "Added",
+   "t": "A survival course for fishing crews enters at level 3. None of the 114 Alaska fishers who died in 1991–1994 had taken one.",
+   "ids": [
+    "crew-training"
+   ]
+  },
+  {
+   "kind": "Added",
+   "t": "Thailand’s graded local teams, and a card that a harbor town could copy.",
+   "ids": [
+    "local-teams"
+   ]
+  },
+  {
+   "kind": "Corrected",
+   "t": "We said nobody measures time on the water. The US Coast Guard did, in 2018, state by state.",
+   "ids": [
+    "exposure"
+   ]
+  },
+  {
+   "kind": "Disputed",
+   "t": "We said drowning hardly fell in Africa. That is one model. The other has it down by half since 1990.",
+   "ids": [
+    "why-it-fell"
+   ]
+  },
+  {
+   "kind": "Warned",
+   "t": "The best life jacket trial asked people whether they wear one. On the same lake, 31.9% said yes and 0.7% were seen in one.",
+   "ids": [
+    "fisher-jackets"
+   ]
+  },
+  {
+   "kind": "Challenged",
+   "t": "We wrote that gentle edges are safer. For babies, an experiment points the other way.",
+   "ids": [
+    "remove-hazard"
+   ]
+  },
+  {
+   "kind": "Softened",
+   "t": "Signs and campaigns moved from “against” to “mixed”. Better design is understood better.",
+   "ids": [
+    "signs"
+   ]
+  },
+  {
+   "kind": "Sourced",
+   "t": "Twelve statements that the first draft only remembered now cite a source.",
+   "ids": [
+    "wandering",
+    "medical-risk",
+    "sinking-car",
+    "flood-roads"
+   ]
+  }
+ ],
+ "summary": {
+  "headline": "{n} ways to stop a drowning. {compared} put to the test. {settled} settled.",
+  "dek": "This is a map of what could stop someone drowning, with the evidence for and against each. It is a draft, and it is built to be proved wrong. Tap a petal, then show us where it fails.",
+  "bottom_line": "We know enough to act for children, and we are mostly guessing about adults. Grow crèches, survival swimming and life jacket rules now, and build a fair test into each one. At sea, start with a hands-on survival course. In Alaska, none of the 114 fishers who died over four years had taken one. The Lab should bring that course to its own harbor this winter, then work on jackets and getting back aboard.",
+  "situation": [
+   {
+    "t": "About 300,000 people drown each year by WHO’s count, which leaves out floods, shipwrecks and deaths by intent. The Lab’s own range runs from about 260,000 to 416,000.",
+    "src": [
+     "lab-repo"
+    ],
+    "ledger": [
+     "who-ghe-2021",
+     "icd-definition"
+    ]
+   },
+   {
+    "t": "The world’s first drowning strategy, from November 2025, asks for 35% fewer drownings by 2035. The death rate took 21 years to fall 38%. A similar fall in ten is about twice the pace.",
+    "src": [
+     "who-strategy-2025"
+    ],
+    "ledger": [
+     "who-trend-2000-2021"
+    ]
+   },
+   {
+    "t": "Where the fall happened is disputed. WHO has Africa down 3% since 2000. The other world model has it down by half since 1990.",
+    "src": [
+     "sdh-2023"
+    ],
+    "ledger": [
+     "who-trend-2000-2021"
+    ]
+   },
+   {
+    "t": "The money is concentrated. The largest donor we found has put in 104 million US dollars, in five countries and ten US states. Maine and New Hampshire are not among them.",
+    "src": [
+     "forbes-2025"
+    ]
+   },
+   {
+    "t": "There are fewer people counting and testing. The US cut its health agency’s drowning team in 2025, as it was preparing to report what works.",
+    "src": [
+     "npr-2025"
+    ]
+   }
+  ],
+  "findings": [
+   {
+    "id": "goal",
+    "h": "Children alone cannot get the world to its goal.",
+    "t": "Children under 15 are 43% of drowning deaths. If their deaths fell 60% everywhere, which is what the largest crèche program measured, the world total would fall 26%. The goal is 35%. Yet three of the six measures that reached level 3 are only for children.",
+    "src": [
+     "solid-2020",
+     "criel-2025"
+    ],
+    "ledger": [
+     "who-age-under5",
+     "who-age-under30"
+    ]
+   },
+   {
+    "id": "crew",
+    "h": "At sea, the best-tested measure is a survival course.",
+    "t": "Alaska compared trained and untrained fishers over four years. None of the 114 who died had taken the course, and no boat that lost someone had a trained person aboard. Careful people may be the ones who sign up, so it needs repeating.",
+    "src": [
+     "perkins-1995"
+    ]
+   },
+   {
+    "id": "clock",
+    "h": "Flotation decides whether rescue is possible.",
+    "t": "With the head up, cold water gives roughly an hour. With the head under, there are only minutes. Not one of the 204 US fishers who died after falling overboard between 2000 and 2016 was wearing flotation, and 121 of them went in unseen.",
+    "src": [
+     "mmwr-2018"
+    ],
+    "ledger": [
+     "giesbrecht-1-10-1"
+    ]
+   },
+   {
+    "id": "said",
+    "h": "Ask, and you hear one thing. Look, and you see another.",
+    "t": "A randomized trial in Uganda took the share of boaters who say they wear a jacket from 30.8% to 65.1%. In fishing communities on the same lake, 31.9% said they wore one and 0.7% were seen in one. Count what you can see.",
+    "src": [
+     "uganda-rct-2023",
+     "climate-fishers-2024"
+    ]
+   },
+   {
+    "id": "rules",
+    "h": "Rules and defaults change what people do. Messages alone fade.",
+    "t": "A wear rule on US Army Corps lakes took adult life jacket use from 13.7% to 75.6%, and it was still 68.1% in year three. A campaign in California went from 8.5% to 12.1%, then slid back to 9–10%.",
+    "src": [
+     "usnwsap-wear",
+     "law-scoping-2026"
+    ]
+   },
+   {
+    "id": "popular",
+    "h": "What we read gives little support to three popular measures.",
+    "t": "They are playpens given out alone, signs and campaigns on their own, and AI cameras over guarded pools. The first is grade A in the Lab’s own tree today. The third is mostly untested.",
+    "src": [
+     "solid-2020",
+     "rip-framework-2026",
+     "ai-scoping-2026",
+     "lab-tree"
+    ]
+   },
+   {
+    "id": "indoors",
+    "h": "In rich countries, part of the toll is indoors and almost invisible.",
+    "t": "Japan alone counted 6,909 bathtub drownings in 2023, most of them older adults. We found no tested remedy, and the Lab’s tree has no branch for adults at home.",
+    "src": [
+     "japan-bath-2023",
+     "lab-tree"
+    ]
+   },
+   {
+    "id": "fall",
+    "h": "Drowning fell as countries developed. The next fall has to be on purpose.",
+    "t": "The best study we found ties the fall since 1990 mostly to health spending and income, and it did not look at drowning programs. The two world models even disagree about where drowning fell. At the pace of the last 21 years, ten more would bring a fall of about 20%, not 35%.",
+    "src": [
+     "sdh-2023"
+    ],
+    "ledger": [
+     "who-trend-2000-2021"
+    ]
+   }
+  ],
+  "world": [
+   {
+    "h": "Grow crèches and survival swimming where children drown, and draw lots for who starts first.",
+    "t": "The two best bets for the youngest get bigger, and the argument about whether they work gets settled.",
+    "ids": [
+     "creches",
+     "survival-swim",
+     "fair-tests"
+    ]
+   },
+   {
+    "h": "Train fishing crews, and make wearing flotation the default on small boats.",
+    "t": "Pay for hands-on courses with drills. Require wear, and design jackets with the people who will wear them.",
+    "ids": [
+     "crew-training",
+     "wear-laws",
+     "fisher-jackets"
+    ]
+   },
+   {
+    "h": "Teach that drowning needs breaths first.",
+    "t": "The 2025 guidelines line up on breaths. Many people have only heard of hands-only CPR.",
+    "ids": [
+     "breaths-first",
+     "community-responders"
+    ]
+   },
+   {
+    "h": "Open a program for adults.",
+    "t": "Beginner floating, safer baths for older people, and working fishers. This is where most deaths are and least is tested.",
+    "ids": [
+     "adult-learners",
+     "hot-baths",
+     "fisher-jackets"
+    ]
+   },
+   {
+    "h": "Pay for counting, and find out what drowning programs did.",
+    "t": "Only 27% of countries that answered WHO record what the person was doing. Count what people do, not what they say. Then separate programs from development.",
+    "ids": [
+     "count-setting",
+     "exposure",
+     "why-it-fell"
+    ]
+   }
+  ],
+  "lab": [
+   {
+    "h": "Attack this draft first.",
+    "t": "Give it to a different AI model, a working lifeguard and a lobster captain. Settle five challenges in public within 30 days.",
+    "ids": [
+     "this-kernel"
+    ]
+   },
+   {
+    "h": "Bring a survival course to local crews this winter.",
+    "t": "It is the best-tested measure for people who fish, and it takes about 20 hours. Six months later, count who still drills.",
+    "ids": [
+     "crew-training"
+    ]
+   },
+   {
+    "h": "Correct the Lab’s own records.",
+    "t": "Take playpens out of grade A. Add adults at home and a branch for reviving people. Fix the ledger row that says time on the water is measured nowhere.",
+    "ids": [
+     "playpens",
+     "hot-baths",
+     "exposure"
+    ]
+   },
+   {
+    "h": "Put jackets and getting back aboard ahead of the Solver.",
+    "t": "Fit twenty crews in an order drawn by lot, and count what you see from the pier. Then test the Solver against a laminated card.",
+    "ids": [
+     "fisher-jackets",
+     "reboard",
+     "solver"
+    ]
+   },
+   {
+    "h": "Turn the June weekend into a measurement.",
+    "t": "Timed trials with a manikin: who can throw, how to lift a heavy person aboard, and where a drifting body goes. The kits are on this page.",
+    "ids": [
+     "reach-throw",
+     "crew-recovery",
+     "drift-search"
+    ]
+   }
+  ],
+  "stop": [
+   "Handing out playpens as a stand-alone measure.",
+   "Buying AI pool cameras without an independent test.",
+   "Paying for a campaign with no rule, patrol or product attached.",
+   "Quoting 88% and 93% as if they came from randomized trials.",
+   "Counting life jackets by asking people."
+  ],
+  "change_our_mind": [
+   "A rollout with a proper comparison group finds that crèches do much less than 60%.",
+   "Trained crews die as often as untrained ones in a matched study.",
+   "Adult lessons, or safer baths, are shown to cut deaths. Then they move up at once.",
+   "Development turns out to explain the whole fall since 1990.",
+   "A reader brings one real drowning that fits none of the five gates."
+  ]
+ },
+ "tree_fixes": [
+  {
+   "node": "home-under5",
+   "now": "Doorway barriers and playpens are grade A, together with covers and emptied buckets.",
+   "change": "Keep covers and emptied buckets. Move playpens out of grade A.",
+   "why": "The largest program that used them could not show a benefit and said risk may have been higher.",
+   "src": [
+    "solid-2020"
+   ]
+  },
+  {
+   "node": "water → The home",
+   "now": "Leads only to children under 5.",
+   "change": "Add a leaf for adults at home.",
+   "why": "Japan counted 6,909 bathtub drownings in 2023, most of them older adults. Bathtubs are 15% of Canada’s drowning deaths.",
+   "src": [
+    "japan-bath-2023"
+   ],
+   "ledger": [
+    "canada-location-bathtubs-2018-22"
+   ]
+  },
+  {
+   "node": "grades",
+   "now": "Grade A means “Recommended by WHO”.",
+   "change": "Record who recommends a measure and how well it has been tested as two separate fields.",
+   "why": "A recommendation can rest on low-certainty evidence, as the 2025 review of swim lessons says of its own.",
+   "src": [
+    "criel-2025"
+   ]
+  },
+  {
+   "node": "whole tree",
+   "now": "No branch for what happens after someone is pulled out, beyond caregiver CPR.",
+   "change": "Add a revive branch that starts with breaths.",
+   "why": "The 2025 American and European guidelines both put breaths early for drowning.",
+   "src": [
+    "aha-2025",
+    "erc-2025"
+   ]
+  },
+  {
+   "node": "sea-small-craft, harbor-recreational",
+   "now": "About 70% of US deaths involve an operator with no instruction, marked as an association.",
+   "change": "Add the missing denominator, or say plainly that it is missing.",
+   "why": "Without the share of all operators who had instruction, the 70% says nothing about training.",
+   "src": [],
+   "ledger": [
+    "uscg-boating-2024"
+   ]
+  },
+  {
+   "node": "ledger row exposure-denominators",
+   "now": "It says no one measures how many people are on the water, and that risk per trip is unknown everywhere.",
+   "change": "Say that US recreational boating is measured, and that almost nothing else is.",
+   "why": "The Coast Guard’s 2018 survey counted about 10.2 billion person-hours, state by state. Maine had 107.3 million hours and 4 deaths. New Hampshire had 156.9 million and 5.",
+   "src": [
+    "nrbss-2018"
+   ],
+   "ledger": [
+    "exposure-denominators"
+   ]
+  }
+ ]
+}

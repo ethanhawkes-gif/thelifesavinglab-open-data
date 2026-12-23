@@ -1,0 +1,113 @@
+{
+ "schema": "lifesavinglab.hypothesis.v1",
+ "id": "exposure",
+ "branch": "s-know",
+ "order": 2,
+ "title": "Count the people who did not drown",
+ "hypothesis": "If we count hours on the water, we can tell what is dangerous from what is only popular.",
+ "why": "A rate needs a bottom number. Without one, a crowded safe beach looks worse than an empty deadly one.",
+ "for": [
+  {
+   "t": "It has been done once, for one activity. US boaters spent about 10.2 billion person-hours on the water in 2018, counted state by state.",
+   "basis": "source",
+   "src": [
+    "nrbss-2018"
+   ]
+  },
+  {
+   "t": "It changed the picture. An hour on a canoe, kayak or other human-powered boat is about twice as deadly as the average hour afloat: 13 deaths per 100 million person-hours.",
+   "basis": "source",
+   "src": [
+    "boatus-2020"
+   ]
+  }
+ ],
+ "against": [
+  {
+   "t": "Small places stay noisy. Maine had 4 deaths in 107.3 million hours that year, and New Hampshire 5 in 156.9 million. One bad weekend would change either.",
+   "basis": "source",
+   "src": [
+    "nrbss-2018"
+   ]
+  },
+  {
+   "t": "Beaches, swimming, working boats and other countries are still uncounted, as far as the Lab’s ledger and this build could find.",
+   "basis": "source",
+   "src": [
+    "nrbss-2018"
+   ],
+   "ledger": [
+    "exposure-denominators"
+   ]
+  }
+ ],
+ "practice": [
+  {
+   "t": "The Coast Guard planned its next national boating survey for 2026.",
+   "basis": "source",
+   "src": [
+    "uscg-stats-2023"
+   ]
+  }
+ ],
+ "watch": [
+  {
+   "name": "Counting a beach by video",
+   "stage": "prototype",
+   "what": "A French model counts people on two beaches from video, to within about 70 people.",
+   "basis": "source",
+   "src": [
+    "wcdp-2025"
+   ],
+   "at": "p. 266"
+  },
+  {
+   "name": "Ramp counters",
+   "stage": "prototype",
+   "what": "Cameras or radar that count boats, people and jackets and keep no faces.",
+   "basis": "lead"
+  }
+ ],
+ "kill": "Hand counts and camera counts of the same ramp differ by more than a tenth.",
+ "next": {
+  "move": "Count launches, people and jackets at one Portsmouth ramp for a season: two weekends by hand, the rest by camera.",
+  "who": "The Lab with a harbormaster",
+  "when": "Summer 2027",
+  "window": "season",
+  "cost": {
+   "low": 500,
+   "high": 2000
+  },
+  "stop": "The town objects to the camera. Count by hand."
+ },
+ "evidence": {
+  "level": 1,
+  "direction": "for",
+  "note": "Done once, for US recreational boating. It told a dangerous activity from a popular one."
+ },
+ "reach": {
+  "band": null,
+  "basis": "Works through all five gates."
+ },
+ "multiplies": [
+  "g1",
+  "g2",
+  "g3",
+  "g4",
+  "g5"
+ ],
+ "lane": "invent",
+ "lab": "lead",
+ "ages": [
+  "0-4",
+  "5-14",
+  "15-29",
+  "30+"
+ ],
+ "protect": [],
+ "review": {
+  "state": "draft",
+  "by": null,
+  "on": null
+ }
+}

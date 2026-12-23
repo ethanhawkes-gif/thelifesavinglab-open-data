@@ -1,0 +1,99 @@
+{
+ "schema": "lifesavinglab.hypothesis.v1",
+ "id": "flood-warning",
+ "branch": "g1-warn",
+ "order": 1,
+ "title": "Flood warnings that reach the last house",
+ "hypothesis": "If a warning with one clear action reaches every household hours before the water does, fewer people are in the water when it rises.",
+ "why": "Floodwater is faster than people and full of debris. Survival is decided before it arrives.",
+ "for": [
+  {
+   "t": "Three in four deaths in flood disasters are drownings.",
+   "basis": "ledger",
+   "ledger": [
+    "who-flood-share"
+   ]
+  },
+  {
+   "t": "WHO recommends flood preparedness and early warning.",
+   "basis": "ledger",
+   "ledger": [
+    "who-prevention-measures"
+   ]
+  },
+  {
+   "t": "Bangladesh’s cyclone program is widely credited with cutting storm deaths over decades.",
+   "basis": "lead"
+  }
+ ],
+ "against": [
+  {
+   "t": "Flood drownings sit outside the main WHO count, so success here will not show in the headline number.",
+   "basis": "ledger",
+   "ledger": [
+    "icd-definition"
+   ]
+  },
+  {
+   "t": "A warning without a place to go is only bad news.",
+   "basis": "reasoned"
+  }
+ ],
+ "practice": [
+  {
+   "t": "Volunteers who knock on doors, and shelters people have visited before.",
+   "basis": "lead"
+  }
+ ],
+ "watch": [
+  {
+   "name": "River forecasts where no gauge exists",
+   "stage": "in use",
+   "what": "Machine-learning flood forecasts for rivers that nobody measures.",
+   "basis": "lead"
+  },
+  {
+   "name": "A warning that names the place",
+   "stage": "pilot",
+   "what": "Phone alerts that say where to go, not only what is coming.",
+   "basis": "lead"
+  }
+ ],
+ "kill": "For floods of the same size, districts with working warnings lose as many people as districts without.",
+ "next": {
+  "move": "Finish the open board task that turns yearly flood deaths into a sourced count of flood drownings (flood-series-emdat).",
+  "who": "Anyone with an assistant and an hour",
+  "when": "Now",
+  "window": "now",
+  "cost": {
+   "low": 0,
+   "high": 0
+  },
+  "stop": "The database will not release yearly totals."
+ },
+ "evidence": {
+  "level": 1,
+  "direction": "for",
+  "note": "Widely accepted. No effect study was read in this build, so it stays here until one is."
+ },
+ "reach": {
+  "band": 2,
+  "basis": "The Lab’s own band is 3,000 to 8,000 flood drownings a year (a judgment, ledger row flood-drowning-band)."
+ },
+ "lane": "sustain",
+ "lab": "support",
+ "ages": [
+  "0-4",
+  "5-14",
+  "15-29",
+  "30+"
+ ],
+ "protect": [
+  "T2"
+ ],
+ "review": {
+  "state": "draft",
+  "by": null,
+  "on": null
+ }
+}

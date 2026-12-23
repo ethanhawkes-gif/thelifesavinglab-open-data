@@ -1,0 +1,363 @@
+[
+ {
+  "id": "pond-while-cooking",
+  "story": "A two-year-old slips into the pond behind the house while her mother cooks.",
+  "first": "g1",
+  "ids": [
+   "creches",
+   "home-watch",
+   "lmic-barriers",
+   "playpens",
+   "community-responders"
+  ]
+ },
+ {
+  "id": "propped-gate",
+  "story": "A toddler walks through a pool gate that somebody propped open for a party.",
+  "first": "g1",
+  "ids": [
+   "pool-fence",
+   "arms-reach",
+   "toddler-lessons"
+  ]
+ },
+ {
+  "id": "wanders-to-canal",
+  "story": "A six-year-old with autism leaves home at dawn and heads for the canal.",
+  "first": "g1",
+  "ids": [
+   "wandering",
+   "survival-swim"
+  ]
+ },
+ {
+  "id": "dementia-at-night",
+  "story": "A grandmother with dementia leaves home at night and is found in a drainage ditch.",
+  "first": "g1",
+  "ids": [
+   "wandering",
+   "remove-hazard"
+  ]
+ },
+ {
+  "id": "car-in-canal",
+  "story": "A car misses a bend on a dark road and goes into a canal.",
+  "first": "g1",
+  "ids": [
+   "road-edge",
+   "sinking-car"
+  ]
+ },
+ {
+  "id": "quarry-in-heat",
+  "story": "Four teenagers swim in a flooded quarry on the hottest day of the year. One goes under.",
+  "first": "g1",
+  "ids": [
+   "safer-water",
+   "remove-hazard",
+   "hazard-days",
+   "float-first",
+   "reach-throw",
+   "breaths-first"
+  ]
+ },
+ {
+  "id": "blown-out",
+  "story": "A boy on an inflatable is blown out to sea by an offshore wind.",
+  "first": "g1",
+  "ids": [
+   "hazard-days",
+   "lifeguards",
+   "drones",
+   "sar-capacity"
+  ]
+ },
+ {
+  "id": "dam-release",
+  "story": "A dam opens its gates and the river rises around a family on the rocks.",
+  "first": "g1",
+  "ids": [
+   "flood-warning",
+   "hazard-days"
+  ],
+  "strain": "The warnings we describe go to homes and beaches. People on a riverbank need a siren. This may need its own entry."
+ },
+ {
+  "id": "road-gone-at-night",
+  "story": "A car drives into a flooded low crossing at night and is swept off the road.",
+  "first": "g1",
+  "ids": [
+   "flood-roads",
+   "flood-warning",
+   "sinking-car"
+  ]
+ },
+ {
+  "id": "rip-after-hours",
+  "story": "A visitor is caught in a rip current at 7 pm, an hour after the lifeguards left.",
+  "first": "g1",
+  "ids": [
+   "hazard-days",
+   "signs",
+   "float-first",
+   "lifeguards",
+   "reach-throw",
+   "drones"
+  ]
+ },
+ {
+  "id": "spring-ice",
+  "story": "A snowmobiler goes through spring ice on a lake, alone.",
+  "first": "g1",
+  "ids": [
+   "hazard-days",
+   "reboard",
+   "overdue-alert"
+  ]
+ },
+ {
+  "id": "overloaded-ferry",
+  "story": "A ferry leaves with twice its limit aboard. The life jackets are in a locked chest.",
+  "first": "g2",
+  "ids": [
+   "ferry-rules",
+   "wear-laws",
+   "sar-capacity"
+  ]
+ },
+ {
+  "id": "squall-on-the-lake",
+  "story": "Two fishers are caught by a night squall on a big lake. Neither has a jacket.",
+  "first": "g2",
+  "ids": [
+   "storm-warning",
+   "fisher-jackets",
+   "everyday-float",
+   "sar-capacity"
+  ]
+ },
+ {
+  "id": "trap-line",
+  "story": "A lobsterman working alone is pulled over the side by a trap line. The boat keeps going.",
+  "first": "g2",
+  "ids": [
+   "stay-aboard",
+   "fisher-jackets",
+   "reboard",
+   "overdue-alert"
+  ]
+ },
+ {
+  "id": "engine-fails-offshore",
+  "story": "A rubber boat with sixty people aboard loses its engine sixty miles offshore.",
+  "first": "g2",
+  "ids": [
+   "crossings",
+   "sar-capacity",
+   "drift-search"
+  ]
+ },
+ {
+  "id": "hot-bath",
+  "story": "A grandfather faints in a hot bath on a January night.",
+  "first": "g2",
+  "ids": [
+   "hot-baths",
+   "breaths-first"
+  ]
+ },
+ {
+  "id": "seizure",
+  "story": "A woman with epilepsy has a seizure while swimming lengths.",
+  "first": "g2",
+  "ids": [
+   "medical-risk",
+   "lifeguards",
+   "ai-watch"
+  ]
+ },
+ {
+  "id": "snorkeler",
+  "story": "A tourist goes quiet while snorkeling, face down. Everyone thinks he is looking at fish.",
+  "first": "g2",
+  "ids": [
+   "medical-risk",
+   "lifeguards",
+   "breaths-first"
+  ]
+ },
+ {
+  "id": "underwater-laps",
+  "story": "A strong swimmer over-breathes, swims lengths underwater and blacks out in a guarded pool.",
+  "first": "g2",
+  "ids": [
+   "cold-shock",
+   "lifeguards",
+   "ai-watch",
+   "breaths-first"
+  ]
+ },
+ {
+  "id": "quay-at-night",
+  "story": "A man walking home from a bar slips off an unlit quay into cold water. The wall is sheer.",
+  "first": "g2",
+  "ids": [
+   "water-edge",
+   "alcohol",
+   "float-first",
+   "reach-throw"
+  ]
+ },
+ {
+  "id": "man-overboard-seen",
+  "story": "A deckhand goes over in daylight. The crew sees it but cannot lift him over the rail.",
+  "first": "g2",
+  "ids": [
+   "crew-training",
+   "stay-aboard",
+   "fisher-jackets",
+   "crew-recovery",
+   "solver"
+  ]
+ },
+ {
+  "id": "cannot-say-where",
+  "story": "A teenager sees a swimmer go under and calls for help. She cannot say which beach she is on.",
+  "first": "g4",
+  "ids": [
+   "call-location",
+   "reach-throw"
+  ]
+ },
+ {
+  "id": "rescuer",
+  "story": "A man dives in to save a stranger’s child. The child lives. He does not.",
+  "first": "g4",
+  "ids": [
+   "reach-throw"
+  ],
+  "strain": "He met the water only because of the rescue, so his own chain starts at Gate 1. We file the measure at Gate 4 and count it once."
+ },
+ {
+  "id": "compressions-only",
+  "story": "A boy is pulled out blue. The bystander gives compressions and no breaths.",
+  "first": "g5",
+  "ids": [
+   "breaths-first",
+   "community-responders"
+  ]
+ },
+ {
+  "id": "stray-current",
+  "story": "A swimmer is paralyzed by electric current leaking from a marina dock.",
+  "first": "g1",
+  "ids": [
+   "remove-hazard"
+  ],
+  "strain": "It fits, but only as a line inside another hypothesis. If it is common, it needs its own."
+ },
+ {
+  "id": "bucket",
+  "story": "An eleven-month-old falls head first into a bucket left in the bathroom.",
+  "first": "g1",
+  "ids": [
+   "covers",
+   "home-watch"
+  ]
+ },
+ {
+  "id": "river-before-school",
+  "story": "A girl washing in the river before school steps off a ledge.",
+  "first": "g1",
+  "ids": [
+   "remove-need",
+   "survival-swim",
+   "community-responders"
+  ]
+ },
+ {
+  "id": "canal-to-cool-off",
+  "story": "A farm worker who cannot swim steps into an irrigation canal to cool off.",
+  "first": "g1",
+  "ids": [
+   "remove-hazard",
+   "hazard-days",
+   "adult-learners",
+   "everyday-float"
+  ]
+ },
+ {
+  "id": "rented-kayak",
+  "story": "A man rents a kayak on the first warm day. The wind is offshore and the water is close to freezing.",
+  "first": "g1",
+  "ids": [
+   "hazard-days",
+   "boater-training",
+   "cold-shock",
+   "wear-laws",
+   "float-first",
+   "overdue-alert"
+  ]
+ },
+ {
+  "id": "rock-fisher",
+  "story": "A wave takes a man fishing from the rocks.",
+  "first": "g1",
+  "ids": [
+   "hazard-days",
+   "wear-laws",
+   "reach-throw",
+   "drones"
+  ]
+ },
+ {
+  "id": "boat-goes-down",
+  "story": "A steel fishing boat goes down in February, eighty miles out. The crew has suits aboard and has never put them on.",
+  "first": "g2",
+  "ids": [
+   "crew-training",
+   "seaworthy",
+   "rafts-suits",
+   "overdue-alert",
+   "drift-search",
+   "sar-capacity"
+  ]
+ },
+ {
+  "id": "revived-on-the-beach",
+  "story": "A teenager is revived on the beach and reaches the hospital breathing, and confused.",
+  "first": "g5",
+  "ids": [
+   "clinical",
+   "aftercare"
+  ]
+ },
+ {
+  "id": "diver-out-of-air",
+  "story": "A diver runs out of air twenty meters down.",
+  "first": "g2",
+  "ids": [],
+  "open": "It belongs at Gate 2, where the gear fails. Nobody has written the hypothesis yet."
+ },
+ {
+  "id": "pool-drain",
+  "story": "A girl is held under by the suction of a pool drain.",
+  "first": "g1",
+  "ids": [],
+  "open": "It probably belongs at Gate 1, taking the hazard away. Safer drain covers exist. Nobody has written the entry."
+ },
+ {
+  "id": "shallow-dive",
+  "story": "A teenager dives off a pier into shallow water and breaks his neck.",
+  "first": "g2",
+  "ids": [],
+  "open": "It belongs at Gate 2, where the body fails. Depth marks, edges where nobody dives and a feet-first habit are the candidates. Nobody has written the entry."
+ },
+ {
+  "id": "crisis-at-a-bridge",
+  "story": "Someone in crisis is standing at a bridge.",
+  "first": null,
+  "ids": [],
+  "outside": "This is not an accident, and it is outside these gates. If this is you or someone near you, call or text 988 in the United States. Outside it, call your local emergency number."
+ }
+]

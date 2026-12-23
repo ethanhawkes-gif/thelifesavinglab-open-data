@@ -1,0 +1,97 @@
+{
+ "schema": "lifesavinglab.hypothesis.v1",
+ "id": "remove-hazard",
+ "branch": "g1-remove",
+ "order": 1,
+ "title": "Fill, drain or reshape the places that kill twice",
+ "hypothesis": "If the pits, ditches, culverts and quarries where deaths repeat are filled, drained or given shallow edges, deaths there stop without anyone having to behave differently.",
+ "why": "Taking the hazard away is the only measure that needs no attention from anybody. A steep edge turns a slip into a drowning. For anyone who can stand up, a shallow shelf turns it into wet shoes.",
+ "for": [
+  {
+   "t": "WHO’s 2026 package includes physical infrastructure that supports safe contact with water.",
+   "basis": "source",
+   "src": [
+    "who-protect-2026"
+   ]
+  },
+  {
+   "t": "Injury prevention ranks removing a hazard above guarding it or warning about it.",
+   "basis": "lead"
+  }
+ ],
+ "against": [
+  {
+   "t": "No study of hazard removal with drowning as the outcome turned up in this build.",
+   "basis": "gap"
+  },
+  {
+   "t": "Ponds and pits are also income, irrigation and fish. Owners will not fill them for nothing.",
+   "basis": "reasoned"
+  },
+  {
+   "t": "Gentle is not always safer. In a Portuguese pool experiment with 107 babies, 65% reached the point of going under by a gradual entry, against 30% who fell from an edge.",
+   "basis": "source",
+   "src": [
+    "wcdp-2025"
+   ],
+   "at": "p. 248"
+  }
+ ],
+ "practice": [
+  {
+   "t": "Permits that make diggers backfill or slope a pit before they leave.",
+   "basis": "lead"
+  }
+ ],
+ "watch": [
+  {
+   "name": "Repeat-site list",
+   "stage": "idea",
+   "what": "The Lab’s hourly watch already logs reported drownings. Group them by named place and see which waters repeat.",
+   "basis": "proposed"
+  },
+  {
+   "name": "Stray-current checks",
+   "stage": "in use",
+   "what": "Testing docks for leaking shore power, which can paralyze a swimmer.",
+   "basis": "lead"
+  }
+ ],
+ "kill": "Deaths are scattered: fewer than one in ten happen at a place with an earlier death.",
+ "next": {
+  "move": "Use the watch archive to test whether drownings repeat at the same named places. Publish counts by town, with no positions.",
+  "who": "The Lab, with an assistant coding and a person checking",
+  "when": "Six weeks",
+  "window": "90d",
+  "cost": {
+   "low": 0,
+   "high": 0
+  },
+  "stop": "Place names are too vague to match in more than half of reports."
+ },
+ "evidence": {
+  "level": 1,
+  "direction": "for",
+  "note": "Strong logic, no outcome study read."
+ },
+ "reach": {
+  "band": null,
+  "basis": "Nobody publishes how many drownings happen at repeat sites."
+ },
+ "lane": "prove",
+ "lab": "lead",
+ "ages": [
+  "0-4",
+  "5-14",
+  "15-29",
+  "30+"
+ ],
+ "protect": [
+  "P"
+ ],
+ "review": {
+  "state": "draft",
+  "by": null,
+  "on": null
+ }
+}

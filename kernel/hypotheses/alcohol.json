@@ -1,0 +1,78 @@
+{
+ "schema": "lifesavinglab.hypothesis.v1",
+ "id": "alcohol",
+ "branch": "g2-body",
+ "order": 1,
+ "title": "Alcohol and the water",
+ "hypothesis": "If drinking on and near the water is cut by rules, checks and design, adult drownings fall.",
+ "why": "Alcohol takes judgment, balance and breath control at the same time, and it takes them from the person’s friends as well.",
+ "for": [
+  {
+   "t": "Alcohol is the leading known factor in US recreational boating deaths (20%).",
+   "basis": "ledger",
+   "ledger": [
+    "uscg-boating-2024"
+   ]
+  }
+ ],
+ "against": [
+  {
+   "t": "A share of deaths is not a risk. We also need to know how many boaters who drink come home.",
+   "basis": "reasoned"
+  },
+  {
+   "t": "No evaluation of a water-specific alcohol rule turned up in this build.",
+   "basis": "gap"
+  }
+ ],
+ "practice": [
+  {
+   "t": "Breath testing on the water, run the way road checks are.",
+   "basis": "lead"
+  }
+ ],
+ "watch": [
+  {
+   "name": "Borrow from the roads",
+   "stage": "idea",
+   "what": "Ignition locks for repeat offenders, sober-skipper defaults at rental desks, alcohol-free ramps on holiday weekends.",
+   "basis": "proposed"
+  }
+ ],
+ "kill": "Waters with enforced alcohol limits show the same trend in deaths as matched waters without.",
+ "next": {
+  "move": "Find every place that brought in breath testing on the water, and pull deaths for five years each side.",
+  "who": "An assistant for the search, a person for the reading",
+  "when": "One month",
+  "window": "90d",
+  "cost": {
+   "low": 0,
+   "high": 0
+  },
+  "stop": "Fewer than three places have usable dates."
+ },
+ "evidence": {
+  "level": 1,
+  "direction": "for",
+  "note": "A common factor in deaths. No remedy tested in what was read here."
+ },
+ "reach": {
+  "band": null,
+  "basis": "The share of adult drownings involving alcohol was not read in this build."
+ },
+ "lane": "prove",
+ "lab": "support",
+ "ages": [
+  "15-29",
+  "30+"
+ ],
+ "protect": [
+  "E",
+  "T1"
+ ],
+ "review": {
+  "state": "draft",
+  "by": null,
+  "on": null
+ }
+}

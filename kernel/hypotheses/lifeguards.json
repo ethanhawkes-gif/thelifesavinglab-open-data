@@ -1,0 +1,105 @@
+{
+ "schema": "lifesavinglab.hypothesis.v1",
+ "id": "lifeguards",
+ "branch": "g4-notice",
+ "order": 2,
+ "title": "Lifeguards where people actually swim",
+ "hypothesis": "If trained lifeguards cover the places and hours where people already swim, drowning there becomes rare.",
+ "why": "A lifeguard is notice, reach and breath in one person, already on scene, inside the minutes that count.",
+ "for": [
+  {
+   "t": "The US lifesaving association puts the chance of drowning at a guarded beach at 1 in 18 million.",
+   "basis": "ledger",
+   "ledger": [
+    "usla-guarded-risk"
+   ]
+  },
+  {
+   "t": "Under 1% of Canada’s drowning deaths in 2018–2022 were in lifeguard-supervised settings.",
+   "basis": "ledger",
+   "ledger": [
+    "canada-location-lifeguard-supervised-2018-22"
+   ]
+  },
+  {
+   "t": "Australia has recorded 630 drowning deaths at beaches with no patrol.",
+   "basis": "source",
+   "src": [
+    "wcdp-2025"
+   ],
+   "at": "p. 147"
+  },
+  {
+   "t": "In Bangladesh, one beach service reports 404 rescues involving 745 people.",
+   "basis": "source",
+   "src": [
+    "wcdp-2025"
+   ],
+   "at": "p. 161"
+  }
+ ],
+ "against": [
+  {
+   "t": "Neither is a fair comparison. Guarded water may be safer water, or draw stronger swimmers.",
+   "basis": "reasoned"
+  }
+ ],
+ "practice": [
+  {
+   "t": "A narrow flagged zone, short rotations, and surprise drills with a hidden manikin.",
+   "basis": "lead"
+  },
+  {
+   "t": "UK: a training course made lifeguards better at spotting a swimmer in trouble.",
+   "basis": "source",
+   "src": [
+    "wcdp-2025"
+   ],
+   "at": "p. 153"
+  }
+ ],
+ "watch": [
+  {
+   "name": "Community lifeguards on tourist beaches",
+   "stage": "in use",
+   "what": "Paid local teams on unguarded coasts in low-income countries. Ask what happens when the grant ends.",
+   "basis": "lead"
+  }
+ ],
+ "kill": "Where guards are added in stages, deaths per visitor fall no faster than on the beaches still waiting.",
+ "next": {
+  "move": "Find one coast that added lifeguards in stages and compare the dates.",
+  "who": "An assistant for the search, a person for the analysis",
+  "when": "Six weeks",
+  "window": "90d",
+  "cost": {
+   "low": 0,
+   "high": 0
+  },
+  "stop": "No coast recorded both dates and visitors."
+ },
+ "evidence": {
+  "level": 2,
+  "direction": "for",
+  "note": "Very low death rates where guards are, with no fair comparison."
+ },
+ "reach": {
+  "band": 2,
+  "basis": "A judgment: open swimming places without a guard are not counted anywhere we read."
+ },
+ "lane": "sustain",
+ "lab": "watch",
+ "ages": [
+  "5-14",
+  "15-29",
+  "30+"
+ ],
+ "protect": [
+  "R"
+ ],
+ "review": {
+  "state": "draft",
+  "by": null,
+  "on": null
+ }
+}

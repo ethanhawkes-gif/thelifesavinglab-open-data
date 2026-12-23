@@ -1,0 +1,93 @@
+{
+ "schema": "lifesavinglab.hypothesis.v1",
+ "id": "cold-shock",
+ "branch": "g2-body",
+ "order": 4,
+ "title": "Cold shock and breath-hold blackout",
+ "hypothesis": "If swimmers enter cold water slowly and never over-breathe before holding their breath, sudden collapses in the water fall.",
+ "why": "Cold water forces a gasp. Over-breathing does the opposite: it removes the urge to breathe before oxygen runs out. Either can stop a strong swimmer.",
+ "for": [
+  {
+   "t": "The teaching rule for cold water gives one minute to get breathing under control.",
+   "basis": "ledger",
+   "ledger": [
+    "giesbrecht-1-10-1"
+   ]
+  },
+  {
+   "t": "Case series describe blackouts in trained swimmers and divers.",
+   "basis": "lead"
+  },
+  {
+   "t": "In a UK experiment with 37 people, going into cold water in stages kept breathing at 29.5 liters a minute, against 50.7 for a fast entry.",
+   "basis": "source",
+   "src": [
+    "wcdp-2025"
+   ],
+   "at": "p. 254"
+  }
+ ],
+ "against": [
+  {
+   "t": "Counts are unknown. Many of these deaths are probably recorded simply as drowning.",
+   "basis": "reasoned"
+  }
+ ],
+ "practice": [
+  {
+   "t": "Pools that ban repeated underwater laps and breath-hold contests.",
+   "basis": "lead"
+  },
+  {
+   "t": "Breath-hold training can be run with five layers of safety. One US program reports 12,000 athletes at 40 sites.",
+   "basis": "source",
+   "src": [
+    "wcdp-2025"
+   ],
+   "at": "p. 222"
+  }
+ ],
+ "watch": [
+  {
+   "name": "Today’s water, in minutes",
+   "stage": "idea",
+   "what": "A board at the beach that turns water temperature into minutes of useful movement.",
+   "basis": "proposed"
+  }
+ ],
+ "kill": "Coroner files show that sudden collapses are a negligible share of swimmer deaths.",
+ "next": {
+  "move": "Finish the Lab’s cold-water card and test it dry: a month after reading it once, can people say what to do first?",
+  "who": "The Lab with students",
+  "when": "Spring 2027",
+  "window": "90d",
+  "cost": {
+   "low": 100,
+   "high": 500
+  },
+  "stop": "Fewer than half remember the first step. Rewrite the card."
+ },
+ "evidence": {
+  "level": 1,
+  "direction": "for",
+  "note": "Measured in volunteers. No outcome study was read."
+ },
+ "reach": {
+  "band": null,
+  "basis": "Not coded separately in the counts read here."
+ },
+ "lane": "prove",
+ "lab": "lead",
+ "ages": [
+  "15-29",
+  "30+"
+ ],
+ "protect": [
+  "E"
+ ],
+ "review": {
+  "state": "draft",
+  "by": null,
+  "on": null
+ }
+}

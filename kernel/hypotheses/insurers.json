@@ -1,0 +1,76 @@
+{
+ "schema": "lifesavinglab.hypothesis.v1",
+ "id": "insurers",
+ "branch": "s-pay",
+ "order": 2,
+ "title": "Make somebody’s balance sheet care",
+ "hypothesis": "If insurers, lenders and boat makers earn more when boats and pools are safer, safety gets bought without a campaign.",
+ "why": "Whoever pays for the loss has a reason to prevent it. Today that is mostly the family.",
+ "for": [
+  {
+   "t": "Some fishing insurers give a discount for safety training.",
+   "basis": "lead"
+  }
+ ],
+ "against": [
+  {
+   "t": "Most small-scale fishers and poor households have no insurance at all.",
+   "basis": "reasoned"
+  }
+ ],
+ "practice": [
+  {
+   "t": "No evaluated example turned up in this build.",
+   "basis": "gap"
+  }
+ ],
+ "watch": [
+  {
+   "name": "Kit inside the loan",
+   "stage": "idea",
+   "what": "Jacket, ladder, engine stop and beacon priced into the boat loan, as seat belts are into a car.",
+   "basis": "proposed"
+  }
+ ],
+ "kill": "After two seasons, boats with the discount make as many claims as boats without.",
+ "next": {
+  "move": "Ask three marine insurers in New England what they would discount for, and what proof they would want.",
+  "who": "The Lab, three phone calls",
+  "when": "Two weeks",
+  "window": "30d",
+  "cost": {
+   "low": 0,
+   "high": 0
+  },
+  "stop": "All three say nothing would move the price."
+ },
+ "evidence": {
+  "level": 0,
+  "direction": "for",
+  "note": "An idea with one lead."
+ },
+ "reach": {
+  "band": null,
+  "basis": "Pulls on Gates 2, 3 and 4."
+ },
+ "multiplies": [
+  "g2",
+  "g3",
+  "g4"
+ ],
+ "lane": "invent",
+ "lab": "lead",
+ "ages": [
+  "15-29",
+  "30+"
+ ],
+ "protect": [
+  "O",
+  "T1"
+ ],
+ "review": {
+  "state": "draft",
+  "by": null,
+  "on": null
+ }
+}

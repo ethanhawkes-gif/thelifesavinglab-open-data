@@ -1,0 +1,106 @@
+{
+ "schema": "lifesavinglab.hypothesis.v1",
+ "id": "breaths-first",
+ "branch": "g5-scene",
+ "order": 1,
+ "title": "Breaths first: what CPR classes leave out",
+ "hypothesis": "If bystanders and rescuers give breaths first after a drowning, more people live, with their minds intact.",
+ "why": "A drowned heart stops because the oxygen ran out. Pumping blood with no oxygen in it treats the wrong problem.",
+ "for": [
+  {
+   "t": "The 2025 American guidelines say that giving breaths, by the first means available, is linked to better survival in adults and children after drowning.",
+   "basis": "source",
+   "src": [
+    "aha-2025"
+   ]
+  },
+  {
+   "t": "European guidance starts with five breaths, the American Red Cross with two.",
+   "basis": "source",
+   "src": [
+    "erc-2025",
+    "redcross-drowning"
+   ]
+  }
+ ],
+ "against": [
+  {
+   "t": "The European text says plainly that the number of first breaths lacks scientific evidence.",
+   "basis": "source",
+   "src": [
+    "erc-2025"
+   ]
+  },
+  {
+   "t": "The international review issues breaths-first as good practice and rates related evidence as very low certainty.",
+   "basis": "source",
+   "src": [
+    "ilcor-2025"
+   ]
+  },
+  {
+   "t": "Years of hands-only CPR messages pull the other way.",
+   "basis": "reasoned"
+  }
+ ],
+ "practice": [
+  {
+   "t": "For lifeguards and others with a duty to respond: airway and breaths before compressions.",
+   "basis": "source",
+   "src": [
+    "ilcor-2025"
+   ]
+  }
+ ],
+ "watch": [
+  {
+   "name": "One question from the dispatcher",
+   "stage": "idea",
+   "what": "“Were they in the water?” If yes, the script switches to breaths.",
+   "basis": "proposed"
+  },
+  {
+   "name": "A mask beside every ring",
+   "stage": "idea",
+   "what": "A cheap barrier mask stored with the throw ring.",
+   "basis": "proposed"
+  }
+ ],
+ "kill": "With time under water matched, registries show no difference in good recovery between breaths with compressions and compressions alone.",
+ "next": {
+  "move": "Sit in on ten local CPR classes. Does anyone say drowning is different? Write the missing sentence with a certified instructor.",
+  "who": "The Lab with local instructors",
+  "when": "Eight weeks",
+  "window": "90d",
+  "cost": {
+   "low": 200,
+   "high": 1000
+  },
+  "stop": "Nine of ten already teach it."
+ },
+ "evidence": {
+  "level": 3,
+  "direction": "for",
+  "note": "Survival was compared with and without breaths. The certainty is rated low."
+ },
+ "reach": {
+  "band": null,
+  "basis": "Anyone pulled out without breathing, in any setting. Nobody counts them."
+ },
+ "lane": "scale",
+ "lab": "lead",
+ "ages": [
+  "0-4",
+  "5-14",
+  "15-29",
+  "30+"
+ ],
+ "protect": [
+  "R"
+ ],
+ "review": {
+  "state": "draft",
+  "by": null,
+  "on": null
+ }
+}

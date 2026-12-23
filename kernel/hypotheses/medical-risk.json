@@ -1,0 +1,90 @@
+{
+ "schema": "lifesavinglab.hypothesis.v1",
+ "id": "medical-risk",
+ "branch": "g2-body",
+ "order": 2,
+ "title": "Seizures and heart rhythm: risks the clinic already knows",
+ "hypothesis": "If clinicians give a two-minute water plan to patients with epilepsy or certain heart-rhythm conditions, those patients’ excess drownings fall.",
+ "why": "These deaths have a chart and a doctor. The health system already sees the person at risk.",
+ "for": [
+  {
+   "t": "Epilepsy multiplies drowning risk. A 2022 review found estimates from 3.8 to 82 times.",
+   "basis": "source",
+   "src": [
+    "medical-review-2022"
+   ]
+  },
+  {
+   "t": "Among children who drown, 4.1% have epilepsy, against 0.7% to 1.7% of all children.",
+   "basis": "source",
+   "src": [
+    "aap-2026"
+   ]
+  }
+ ],
+ "against": [
+  {
+   "t": "No trial of clinic advice with drowning as the outcome turned up in this build.",
+   "basis": "gap"
+  }
+ ],
+ "practice": [
+  {
+   "t": "The same review suggests supervised bathing, or a shower in place of a bath.",
+   "basis": "source",
+   "src": [
+    "medical-review-2022"
+   ]
+  }
+ ],
+ "watch": [
+  {
+   "name": "Prompt at diagnosis",
+   "stage": "idea",
+   "what": "The record system reminds the clinician to give the plan once, at the first visit.",
+   "basis": "proposed"
+  },
+  {
+   "name": "Seizure alarms that work when wet",
+   "stage": "prototype",
+   "what": "Wearables that detect a seizure in a bath or pool.",
+   "basis": "lead"
+  }
+ ],
+ "kill": "Patients who get the plan bathe and swim alone as often as patients who do not.",
+ "next": {
+  "move": "Ask one neurology clinic to try a printed water card for six months, then ask patients whether they bathe and swim differently.",
+  "who": "A clinic, with the Lab printing the card",
+  "when": "Six months",
+  "window": "year",
+  "cost": {
+   "low": 0,
+   "high": 300
+  },
+  "stop": "The clinic already does this."
+ },
+ "evidence": {
+  "level": 1,
+  "direction": "for",
+  "note": "The risk is measured. The remedy is advice, and untested in what was read."
+ },
+ "reach": {
+  "band": null,
+  "basis": "About 4% of drowning deaths under 15 involve epilepsy. No figure for adults was read."
+ },
+ "lane": "prove",
+ "lab": "support",
+ "ages": [
+  "5-14",
+  "15-29",
+  "30+"
+ ],
+ "protect": [
+  "E"
+ ],
+ "review": {
+  "state": "draft",
+  "by": null,
+  "on": null
+ }
+}

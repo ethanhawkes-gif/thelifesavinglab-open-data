@@ -1,0 +1,82 @@
+{
+ "schema": "lifesavinglab.hypothesis.v1",
+ "id": "water-edge",
+ "branch": "g2-footing",
+ "order": 2,
+ "title": "Edges that forgive a slip",
+ "hypothesis": "If quays, banks, docks and tanks have light, rails on night routes, grab lines and a ladder every few boat lengths, a slip does not become a death.",
+ "why": "A vertical wall gives a person nothing to hold, and cold water leaves only a few minutes of useful grip.",
+ "for": [
+  {
+   "t": "Slips and falls were the largest group in New Zealand’s 2025 count: 24 of 78 preventable drownings.",
+   "basis": "ledger",
+   "ledger": [
+    "new-zealand-activity-slips-and-falls-2025",
+    "new-zealand-total-2025"
+   ]
+  },
+  {
+   "t": "The teaching rule for cold water gives about ten minutes of useful movement.",
+   "basis": "ledger",
+   "ledger": [
+    "giesbrecht-1-10-1"
+   ]
+  }
+ ],
+ "against": [
+  {
+   "t": "No evaluation of ladders, lines or rails with drowning as the outcome turned up in this build.",
+   "basis": "gap"
+  }
+ ],
+ "practice": [
+  {
+   "t": "Harbor cities that hang chains and ladders along every quay wall.",
+   "basis": "lead"
+  }
+ ],
+ "watch": [
+  {
+   "name": "Night cameras that see heat",
+   "stage": "pilot",
+   "what": "Thermal cameras on canals and harbors that flag a person going in after dark.",
+   "basis": "lead"
+  }
+ ],
+ "kill": "Walls fitted with ladders and lines see as many deaths per fall as walls without.",
+ "next": {
+  "move": "Walk the public edges of Portsmouth and Kittery at high and low tide. Map every ladder, ring, light and gap.",
+  "who": "The June 2027 students, with both towns",
+  "when": "One weekend",
+  "window": "june",
+  "cost": {
+   "low": 0,
+   "high": 200
+  },
+  "stop": "Nothing to map: every edge already has a way out."
+ },
+ "evidence": {
+  "level": 1,
+  "direction": "for",
+  "note": "The deaths are counted in one country. The remedy is untested here."
+ },
+ "reach": {
+  "band": 2,
+  "basis": "About a third of New Zealand’s 2025 count. No world figure."
+ },
+ "lane": "prove",
+ "lab": "lead",
+ "ages": [
+  "15-29",
+  "30+"
+ ],
+ "protect": [
+  "P",
+  "O"
+ ],
+ "review": {
+  "state": "draft",
+  "by": null,
+  "on": null
+ }
+}
