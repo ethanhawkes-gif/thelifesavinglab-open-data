@@ -1,7 +1,7 @@
 // thelifesavinglab.org: everything is a static file from site/dist, except /map/, the world drowning map. The map has its own
 // repository (drowning-watch) and publishes itself. Serving it from there, under this address, keeps one copy of it.
 // Only GET and HEAD go through. No cookies, visitor address or other visitor headers are passed on.
-export const MAP_ORIGIN = 'https://drowning-watch.vercel.app';
+const MAP_ORIGIN = 'https://drowning-watch.vercel.app';
 const PASS = ['content-type', 'cache-control', 'etag', 'last-modified'];
 const down = () => new Response('<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Map unavailable · The Lifesaving Lab</title><body style="font:18px/1.5 system-ui;margin:3rem auto;max-width:36rem;padding:0 1rem"><h1>The map is not loading right now</h1><p>Please try again in a few minutes, or go back to <a href="/">The Lifesaving Lab</a>.</p><p><b>Not an emergency service.</b> In distress on the water: VHF channel 16 or 911.</p></body></html>', { status: 502, headers: { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'no-store' } });
 export async function serveMap(req, get = fetch) {

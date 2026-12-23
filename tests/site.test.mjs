@@ -2,7 +2,8 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import { designFiles } from '../site/cinematic.mjs';
-import worker, { serveMap, MAP_ORIGIN } from '../site/worker.mjs';
+import * as site from '../site/worker.mjs';
+const { default: worker, serveMap } = site; const MAP_ORIGIN = 'https://drowning-watch.vercel.app';
 
 // The site mirrors a few checks in plain browser scripts (it loads no modules). These tests keep the mirrors honest.
 const pii = await readFile('src/lib/pii.js', 'utf8');
@@ -62,4 +63,8 @@ test('the map route serves the map repository, passes no visitor data, and fails
 test('the site build publishes the kernel page with its data, and the agents\u2019 index points at both', async () => {
   const build = await readFile('site/build.mjs', 'utf8'); const llms = await readFile('site/src/llms.txt', 'utf8');
   for (const f of ['kernel.html', 'kernel.json']) { assert.ok(build.includes(`['kernel/${f}', '${f}']`), `build.mjs does not copy ${f}`); assert.ok(llms.includes(`/${f} `), `llms.txt does not name ${f}`); }
+});
+
+test('the Worker exports only functions besides its handler: Cloudflare refuses to start one that exports anything else', () => {
+  for (const [name, v] of Object.entries(site)) if (name !== 'default') assert.equal(typeof v, 'function', `${name} must not be exported`);
 });
