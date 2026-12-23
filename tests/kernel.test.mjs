@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import { loadKernel, ledgerIds, checkAll, render, checkMoveFile, moveFiles } from '../scripts/kernel.mjs';
 import { activeOf, atlasOf, attackPrompt, buildQueue, checkKernel, checkMove, claimsOf, gapPrompt, gapsOf, gateOf, goalFall, looksLive, moveFileName, queuePrompt, tally } from '../src/lib/kernel.js';
-import { numbers, atMost, fisher, upperIfNone, wilson } from '../kernel/kits/numbers.mjs';
+import { numbers, atMost, binom, fisher, powerBoats, powerTwoGroups, rng, smallestGap, upperIfNone, wilson } from '../kernel/kits/numbers.mjs';
 import { validate } from '../src/lib/minischema.js';
 import { detectPII } from '../src/lib/pii.js';
 
@@ -16,6 +16,8 @@ const broken = (edit) => { const c = copy(); edit(c); return checkKernel(c, { le
 const complains = (r, re) => { assert.equal(r.ok, false); assert.ok(r.errors.some((e) => re.test(e)), `no error matches ${re}: ${r.errors.slice(0, 3).join(' | ')}`); };
 const move = (over = {}) => ({ schema: 'lifesavinglab.move.v1', kernel_version: k.version, type: 'challenge', target: 'reboard', stance: 'against', claim: 'A ladder that needs a free hand will not work once cold takes grip strength.', why: 'Grip fails before the legs do.', change: { field: 'none', to: '' }, evidence: [], settles: '', contributor: { handle: 'harbor-rat', agent: 'A person', role: 'lobster crew', ties: 'none' }, made: '2026-12-21', ...over });
 const check = (over) => checkMove(move(over), { kernel: k, schema: moveSchema, validate, detectPII });
+const retired = { state: 'retired', by: 'eh', on: '2027-01-05', note: 'Replaced.' };
+const near = (a, b, by = 1e-9) => assert.ok(Math.abs(a - b) < by, `${a} is not ${b}`);
 const source = (over = {}) => [{ url: 'https://pubmed.ncbi.nlm.nih.gov/20547700/', quote: '', where: 'abstract', ...over }];
 
 test('the kernel passes its own checks', async () => { const r = await checkAll(k); assert.deepEqual(r.errors, []); });
@@ -163,4 +165,108 @@ test('the study kits: the arithmetic is current, the safety lines are there, the
     const rows = x.sheet.trim().split('\n'); assert.equal(rows.length, 2, x.id); assert.equal(rows[0].split(',').length, rows[1].split(',').length, x.id); assert.deepEqual(detectPII(x.sheet), [], x.id);
   }
   for (const id of ['throw', 'aboard', 'drift']) assert.match(k.kits.find((x) => x.id === id).text, /Nobody goes in the water/, id);
+});
+
+test('every other rule in the checker has been seen to fail', () => {
+  const add = (c, id, x) => { get(c, id).for.push({ t: 'A new line.', ...x }); }; const bare = [{ t: 'It stands to reason.', basis: 'reasoned' }];
+  const rules = [
+    [(c) => { c.branches[0].gate = 'g9'; }, /unknown gate g9/],
+    [(c) => { c.branches.push({ ...c.branches[0], id: 'g1-new' }); }, /branch g1-new is empty/],
+    [(c) => { get(c, 'drones').lane = 'maybe'; }, /drones: unknown lane maybe/],
+    [(c) => { get(c, 'drones').next.window = 'someday'; }, /drones: unknown window someday/],
+    [(c) => { get(c, 'drones').protect = ['Z']; }, /drones: unknown PROTECT letter Z/],
+    [(c) => { get(c, 'drones').next.stop = ' '; }, /drones: no stopping rule/],
+    [(c) => { get(c, 'drones').next.cost = { low: 10, high: 5 }; }, /drones: cost low is above high/],
+    [(c) => { get(c, 'drones').multiplies = ['g1']; }, /drones: only system hypotheses multiply gates/],
+    [(c) => add(c, 'drones', { basis: 'ledger' }), /drones: for\[\d+\]: marked ledger but names no row/],
+    [(c) => add(c, 'drones', { basis: 'reasoned', src: ['niosh-163'] }), /drones: for\[\d+\]: reasoned must not cite a source/],
+    [(c) => { get(c, 'signs').for = bare; get(c, 'signs').against = bare; }, /signs: level 2 needs a source or a ledger row/],
+    [(c) => { const h = get(c, 'reboard'); h.evidence.level = 4; h.for = [{ t: 'One study.', basis: 'source', src: ['ki-thesis'] }]; h.against = bare; }, /reboard: level 4 needs at least two separate sources/],
+    [(c) => { get(c, 'drones').lane = 'scale'; }, /drones: scale needs level 2 or higher/],
+    [(c) => { get(c, 'playpens').evidence.direction = 'for'; }, /playpens: rethink needs evidence that is mixed or against/],
+    [(c) => { get(c, 'signs').lane = 'invent'; }, /signs: invent is for needs without a tested answer/],
+    [(c) => { c.atlas[0].src = 'nowhere'; }, /unknown source nowhere/],
+    [(c) => { c.atlas[0].ids = []; }, /bears on nothing/],
+    [(c) => { c.atlas[0].what = 'x'.repeat(161); }, /say it in 160 characters/],
+    [(c) => { c.sources['niosh-163'].design = 'rumor'; }, /source niosh-163: unknown kind rumor/],
+    [(c) => { c.roles[0].ids.pop(); }, /name exactly three/],
+    [(c) => { c.cases.push(c.cases[0]); }, /pond-while-cooking: id used twice/],
+    [(c) => { c.cases.find((x) => x.outside).ids = ['signs']; }, /marked outside the tree but lists hypotheses/],
+    [(c) => { c.cases.find((x) => x.open).ids = ['signs']; }, /marked as an open hole but lists hypotheses/],
+    [(c) => { c.cases[0].ids = ['gone']; }, /pond-while-cooking: unknown hypothesis gone/],
+    [(c) => { c.cases[0].ids.push('defaults'); }, /pond-while-cooking: a case must land on a gate/],
+    [(c) => { c.cases = c.cases.filter((x) => !x.ids.some((id) => gateOf(get(c, id), c) === 'g5')); }, /no stress test reaches g5/],
+  ];
+  for (const [edit, re] of rules) complains(broken(edit), re);
+  assert.ok(broken((c) => { c.cases = c.cases.filter((x) => !x.ids.includes('hot-baths')); }).warnings.some((w) => /no stress test touches: .*hot-baths/.test(w)));
+});
+
+test('reading an entry: what is live, what it claims, which gate it is at, and the odd ones', () => {
+  const c = copy(); get(c, 'signs').review = retired; delete get(c, 'drones').review; const live = activeOf(c).map((h) => h.id);
+  assert.equal(live.length, activeOf(k).length - 1); assert.ok(!live.includes('signs')); assert.ok(live.includes('drones'), 'an entry with no review state is still in play');
+  assert.deepEqual(claimsOf({ for: [{ t: 'a' }, { t: 'b' }], against: [{ t: 'c' }] }).map((x) => `${x.side}[${x.i}] ${x.t}`), ['for[0] a', 'for[1] b', 'against[0] c']); assert.deepEqual(claimsOf({}), []);
+  assert.equal(gateOf(get(k, 'reboard'), k), 'g3'); assert.equal(gateOf({ branch: 'nowhere' }, k), null);
+  assert.ok(ids.has(Object.keys(k.ledger_rows)[0])); assert.equal(ids.has('no-such-row'), false);
+});
+
+test('the queue is in order, and a job leaves it once it is done', () => {
+  const q = buildQueue(k); for (let i = 1; i < q.length; i++) assert.ok(q[i - 1].weight >= q[i].weight, q[i].id);
+  const gone = (kind, does) => { const job = q.find((x) => x.kind === kind); const c = copy(); does(c, job); assert.ok(!buildQueue(c).some((x) => x.id === job.id), job.id); };
+  gone('size', (c, job) => { get(c, job.target).reach.band = 1; }); gone('read', (c, job) => { c.sources[job.source].how = 'read'; });
+  gone('verify', (c, job) => { for (const side of ['for', 'against', 'practice']) for (const x of get(c, job.target)[side]) if (x.t === job.title) Object.assign(x, { basis: 'source', src: ['ki-thesis'] }); });
+});
+
+test('each kind of job gets its own prompt, and a claim shows its source or only its basis', () => {
+  const q = buildQueue(k); const job = (kind) => { const x = q.find((y) => y.kind === kind); return [x, queuePrompt(x, k)]; };
+  const [verify, a] = job('verify'); assert.ok(a.includes(`“${verify.title}”`)); const [read, b] = job('read'); assert.ok(b.includes(k.sources[read.source].url)); assert.match(job('size')[1], /the group at risk, not the deaths it would prevent/);
+  const c = copy(); const s = c.sources['ki-thesis']; get(c, 'reboard').for = [{ t: 'Read it.', basis: 'source', src: ['ki-thesis'] }, { t: 'Counted.', basis: 'ledger', ledger: ['a-row'] }, { t: 'Thought it.', basis: 'reasoned' }]; const p = attackPrompt(get(c, 'reboard'), c);
+  for (const line of [`- Read it. [source · ${s.title} ${s.url}]`, '- Counted. [ledger · ledger row a-row]', '- Thought it. [reasoned]']) assert.ok(p.includes(line), line);
+});
+
+test('the shape the prompts ask for is the shape the checks accept', () => {
+  const p = attackPrompt(get(k, 'reboard'), k); const shape = JSON.parse(p.slice(p.lastIndexOf('\n{\n'))); const want = moveSchema.properties; const same = (a, b) => assert.deepEqual(Object.keys(a).sort(), Object.keys(b).sort());
+  same(shape, want); same(shape.change, want.change.properties); same(shape.evidence[0], want.evidence.items.properties); same(shape.contributor, want.contributor.properties);
+  assert.deepEqual(shape.stance.split(' | '), want.stance.enum); assert.deepEqual(shape.change.field.split(' | '), want.change.properties.field.enum);
+});
+
+test('one new study fills one square, and the prompt for a square names only live entries from its own branch', () => {
+  const own = (g) => activeOf(k).filter((h) => h.branch === g.branch); const g = gapsOf(k).find((x) => own(x).length > 1); const [first, second] = own(g);
+  const c = copy(); c.atlas.push({ ...c.atlas[0], id: 'a-new-study', design: g.design, ids: [second.id] }); assert.deepEqual(gapsOf(c), gapsOf(k).filter((x) => x.branch !== g.branch || x.design !== g.design));
+  const d = copy(); get(d, first.id).review = retired; const p = gapPrompt(g.branch, g.design, d); assert.ok(p.includes(`- ${second.id}: `)); assert.ok(!p.includes(`- ${first.id}: `)); assert.equal(p.match(/^- [a-z0-9-]+: /gm).length, own(g).length - 1);
+});
+
+test('the evidence map takes in a source as soon as a claim cites it, and lets it go when only a retired entry did', () => {
+  const c = copy(); c.sources['new-study'] = { ...c.sources['ki-thesis'], title: 'A new study', gist: undefined, bears_on: undefined }; get(c, 'reboard').for.push({ t: 'A fresh finding.', basis: 'source', src: ['new-study'] });
+  const found = atlasOf(c).filter((x) => x.src === 'new-study'); assert.equal(found.length, 1); assert.deepEqual([found[0].what, found[0].ids], ['A fresh finding.', ['reboard']]);
+  get(c, 'reboard').review = retired; assert.ok(!atlasOf(c).some((x) => x.src === 'new-study'));
+});
+
+test('press sites count with their subdomains, a look-alike does not, and nonsense in place of a move is refused without a crash', () => {
+  const press = (url) => check({ type: 'evidence', evidence: source({ url }) }).warnings.some((w) => /reports findings/.test(w));
+  assert.ok(check({ type: 'evidence', evidence: source({ url: 'page 12 of the report' }) }).errors.some((e) => /must start with http/.test(e)));
+  assert.equal(press('https://news.bbc.co.uk/1'), true); assert.equal(press('https://notbbc.co.uk/1'), false); assert.equal(press('https://netflix.com/1'), false);
+  for (const m of [null, [], 'text', 7, {}]) { const r = checkMove(m, { kernel: k, schema: moveSchema, validate, detectPII }); assert.deepEqual([r.ok, r.live, r.errors.length > 0], [false, false, true], JSON.stringify(m)); }
+  assert.equal(moveFileName(move({ contributor: { ...move().contributor, handle: '' } })), '2026-12-21-reboard-challenge-anonymous.json');
+});
+
+test('a broken shape, a phone number in an entry and an address in a ruling are all reported', async () => {
+  const c = copy(); get(c, 'signs').title = 7; const shape = await checkAll(c); assert.equal(shape.ok, false); assert.ok(shape.errors.some((e) => /^signs \$\.title: must be string/.test(e)), shape.errors[0]);
+  const d = copy(); get(d, 'drones').why += ' Ring 603-555-0142.'; assert.deepEqual((await checkAll(d)).errors, ['possible personal data: phone']);
+  const e = copy(); e.rulings.push({ target: 'signs', claim: 'A claim.', handle: 'a', agent: 'b', reviewer: 'eh', note: 'Ask sam@example.org.' }); assert.deepEqual((await checkAll(e)).errors, ['possible personal data: email']);
+});
+
+test('a cell stays a cell and text stays text, whatever somebody types into an entry', async () => {
+  const c = copy(); const h = get(c, 'signs'); h.title = '=HYPERLINK("http://x","Click, please")'; h.reach.band = null; h.next.cost = { low: null, high: null }; h.for[0].t = '</script><script>alert(1)</script><!--'; c.atlas[0].title = '@SUM(1)';
+  const out = await render(c); const row = out['kernel.csv'].split('\n').find((l) => l.startsWith('signs,'));
+  assert.ok(row.includes(`,"'=HYPERLINK(""http://x"",""Click, please"")",`), 'a formula must not run when the sheet is opened'); assert.match(row, /,unknown,rethink,/, 'a reach nobody sized'); assert.match(row, /,,,[^,]/, 'a cost nobody knows');
+  assert.ok(out['atlas.csv'].includes(",'@SUM(1),")); const led = atlasOf(c).find((x) => x.ledger); assert.ok(out['atlas.csv'].includes(`,ledger:${led.ledger},`));
+  const html = out['kernel.html']; assert.equal(html.match(/<script/g).length, page.match(/<script/g).length); assert.ok(!html.includes('<script>alert(1)'));
+});
+
+test('the numbers behind the study kits hold at the edges', () => {
+  near(binom(2, 4, 0.5), 0.375); assert.deepEqual([binom(0, 5, 0), binom(1, 5, 0), binom(5, 5, 1), binom(4, 5, 1)], [1, 0, 1, 0]); near(atMost(0, 3, 0.5), 0.125); near(atMost(5, 5, 0.3), 1);
+  near(fisher(5, 10, 5, 10), 1); near(fisher(0, 10, 0, 10), 1); near(upperIfNone(1), 0.975); near(wilson(0, 10)[0], 0); near(wilson(10, 10)[1], 1);
+  assert.ok(powerTwoGroups(30, 0.3, 0.7) > 0.8); assert.ok(powerTwoGroups(30, 0.3, 0.3) <= 0.05, 'with no difference, a false alarm at most one time in twenty');
+  assert.ok(powerBoats({ p0: 0.2, p1: 0.2, runs: 200, shuffles: 200 }) < 0.1, 'the same for boats that do not differ'); near(smallestGap(15, 0.3), 0.30672, 1e-4); near(smallestGap(60, 0.3), smallestGap(15, 0.3) / 2); assert.equal(smallestGap(15, 0), 0);
+  const draw = (seed) => { const r = rng(seed); return Array.from({ length: 50 }, r); }; assert.deepEqual(draw(7), draw(7)); assert.notDeepEqual(draw(7), draw(8)); for (const x of draw(0)) assert.ok(x >= 0 && x < 1);
 });
