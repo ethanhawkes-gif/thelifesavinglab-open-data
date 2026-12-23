@@ -2,7 +2,8 @@
 
 ## 0.2.0 · 21 December 2026 · draft for challenge
 
-Second round by the same AI model: 20 more lookups. No human review yet.
+Second round by the same AI model: 20 more lookups. The Lab's owner reviewed it before it was merged. No entry is marked
+as reviewed yet: that takes a person checking every claim in it.
 
 - 67 hypotheses in 21 branches, 36 stress tests, 230 entries in the evidence map, 8 study kits.
 - Added `crew-training` at level 3. In Alaska, none of the 114 fishers who died in 1991–1994 had taken the survival course.
