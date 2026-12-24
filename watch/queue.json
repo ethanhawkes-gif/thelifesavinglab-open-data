@@ -1,8 +1,8 @@
 {
  "schema": "lifesavinglab.watch.queue.v1",
- "generated": "2026-12-24T03:29:55.815Z",
+ "generated": "2026-12-24T11:44:31.818Z",
  "counts": {
-  "reported": 3229,
+  "reported": 3233,
   "read": 0,
   "row-written": 0,
   "matched": 0,
@@ -11,6 +11,34 @@
   "held": 40
  },
  "items": [
+  {
+   "id": "9026209ad85f2d6e",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPb044WERaLTBtTWpzaC04eC1CNE00RGJaQXExdm54d3BzMzhyeHZlSlRDNXJGMDJUTGlMUVQySGdrcTQzWEJlNDJRMU5maUFSbGVkdWRpVmc3OTNwYVJmMEZ4YzRTb0JDS3VXNjhVTE5HZDh6UmNTZl9BWmRYbGVUYV80ZmZmNEF3SmdjajBQTkFUVXdmZnp5S1BXNHVkUFhOY2prZDBZSEpZZkpWeFN6OWF1N2ZOQUhVaDd4b1pEcw?oc=5",
+   "source": "gnews-us",
+   "source_kind": "press",
+   "region": "United States",
+   "kind": "drowning-reported",
+   "published": "2026-12-24T11:25:57.000Z",
+   "first_seen": "2026-12-24T11:44:31.818Z",
+   "stage": "reported",
+   "title_sha256": "3e060a425220e19bcf8cfa604757896415ed55494044ee3000755b8ff3ea9b86",
+   "held": null,
+   "note": null
+  },
+  {
+   "id": "9f6c34f602471df6",
+   "link": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b2d05a7a2d3485b8ba1a4caa6a30f7c&url=https%3A%2F%2Fwww.jacarandafm.com%2Fnews%2Fnews%2Ftwo-children-drown-while-swimming-in-limpopo-river%2F&c=15783960689662916535&mkt=en-us",
+   "source": "bing-news",
+   "source_kind": "press",
+   "region": "World",
+   "kind": "drowning-reported",
+   "published": "2026-12-24T03:44:00.000Z",
+   "first_seen": "2026-12-24T11:44:31.818Z",
+   "stage": "reported",
+   "title_sha256": "82251cf5dbd0796a14e34ef64422bb22a446ae20c989fed71f9c4318e20194ac",
+   "held": null,
+   "note": null
+  },
   {
    "id": "f6bb1967ee8dc9ab",
    "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNTFNZZDdNVUZLQlFfVHBYVkVNeG55dFlYT1hUNHkwQjUyM2QxZGdqRXFrSWJ2eFY0MUVzbG1pRzFDVDBEY1NqUTRvRWN0d2FSeEdMNXJOaGQ3Z1FWczRrUU4tVTlNaUpzVmQtLWpIeHdMblc4Znp1bS15cGhfM1ZDNGx6UHVHN19LbGZIUTAwV01EV2w5TDVVS21XUk9SSzBTUGRaTDNCMTdpcUppSDNETmdSUVJjVFZRYmpHWTF3SzhsV3Nycl9CcElINlNSYTFaSnRTaDFpOTgwZ0R3bGFnVk1Kak1kS0ZUMDVCZ1FNeDFUNHplS2RKcjlRVVpaZTNtanpqVWJsVdIBjAJBVV95cUxQSUkwTmxDaExDR3lkUDJ4b3hLUzVYVmdLTVlPdXRhZWZpdk9mWEVOUm5JbmxHYmFScVJMZEZBZmx1MTBkQk1CNDh4OXBzMmN1dEFadmRfdVl2MTVsT3JZM3pKcVRGRXpNb1BkaXY3R3JFZTBRd21TNXgtSjY0RTFpb2lrQ3I0V1kyZm1kZHJZQmJsQ1pkaGhMUEYzZWdfSkFFYlp3dXROS2xVNF9FT1dNSlRiak51cFQ5UERIUk9NZGFJX254M1hVZ1lyWWNkcGJySUtLcDFxS1dCbUFpVHlCS3lwS2JZZm16anQ5OVBtazc2WXFjLWZscmpfNzVKeGNpQmsxRThEdkRfUkJo?oc=5",
@@ -260,6 +288,20 @@
    "first_seen": "2026-12-23T23:17:17.550Z",
    "stage": "reported",
    "title_sha256": "69d0b01617e0a417e9ca8611def0fa96fd8c9fc597f8bbedd2adad3bd0f42302",
+   "held": null,
+   "note": null
+  },
+  {
+   "id": "b61382cc61423e62",
+   "link": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b2d05a7a2d3485b8ba1a4caa6a30f7c&url=https%3A%2F%2Fwww.cbsnews.com%2Fmiami%2Fnews%2Fvideo-florida-everglades-airboat-capsizes-boaters-rescued-broward%2F&c=11029484659171934337&mkt=en-us",
+   "source": "bing-news",
+   "source_kind": "press",
+   "region": "World",
+   "kind": "rescue",
+   "published": "2026-12-23T17:41:00.000Z",
+   "first_seen": "2026-12-24T11:44:31.818Z",
+   "stage": "reported",
+   "title_sha256": "9fc09ebf696ad2af25ba5002c0115a7cd1caf27e08d206a90b4293ead01ae836",
    "held": null,
    "note": null
   },
@@ -764,6 +806,20 @@
    "first_seen": "2026-12-22T22:12:48.686Z",
    "stage": "reported",
    "title_sha256": "455eedf7c38ccbdbd3fdc9b32961188078c91282661b1c8a39c7115cfd7217e2",
+   "held": null,
+   "note": null
+  },
+  {
+   "id": "2c254c5863688a80",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOX2pqdG9uYTA1aWcxNEV6UVhzS0lHbVVSOVVVQVRONGdNSUFZbnRaNmwyRXFPWU9HR3FlMXlybXhxdUdXejJVOVZTSElyUkFLNEpBOHhNVVVvWDh2a0xkUlBYM2hWemJyaVJfSGN0UVlndWpEWDRhYXJtemJUNkdtVzYwNVJObjJwZ0pEXzFrYXZqUC1PanEtbHEyZ2VhRFdzOHlSWGdZZlhxR3BV0gG0AUFVX3lxTE5SWFNBUV9JOTBZU1NLV2dpMFU4cG1BS3BoRWdIV1U2UVFtb2phOTVtR1p3RncyRnpvR2RFMFBHZ20zOElfNDhicC1WVGNqR1FhUXlHcFJFbWRJMmJUcWlQZGpGRm16ZW5xQ05HSmtHTVhFdXFyLXBfTjB0UmlqVHBXUXFrR1lKXzduOWZBYnduRFhMbDlFSFlrN3dScXlmOEZhSmE2dU8yVFE0QlV4a0FmcnhGTg?oc=5",
+   "source": "gnews-us",
+   "source_kind": "press",
+   "region": "United States",
+   "kind": "capsize",
+   "published": "2026-12-22T16:50:32.000Z",
+   "first_seen": "2026-12-24T11:44:31.818Z",
+   "stage": "reported",
+   "title_sha256": "9ad0383428583f0fa6ac3f548f3e1be33cebfb8ce7a2de40a3d57d18fbe91df0",
    "held": null,
    "note": null
   },
@@ -45300,6 +45356,40 @@
  ],
  "runs": [
   {
+   "at": "2026-12-24T11:44:31.818Z",
+   "sources": {
+    "rnli-news": {
+     "ok": false,
+     "error": "HTTP 403"
+    },
+    "uscg-d7-govdelivery": {
+     "ok": true,
+     "items": 100,
+     "matched": 29,
+     "added": 0
+    },
+    "gnews-us": {
+     "ok": true,
+     "items": 100,
+     "matched": 92,
+     "added": 3
+    },
+    "gnews-world": {
+     "ok": true,
+     "items": 100,
+     "matched": 95,
+     "added": 5
+    },
+    "bing-news": {
+     "ok": true,
+     "items": 4,
+     "matched": 3,
+     "added": 3
+    }
+   },
+   "added": 11
+  },
+  {
    "at": "2026-12-24T03:29:55.815Z",
    "sources": {
     "rnli-news": {
@@ -50968,40 +51058,6 @@
     }
    },
    "added": 4
-  },
-  {
-   "at": "2026-10-29T21:52:42.536Z",
-   "sources": {
-    "rnli-news": {
-     "ok": false,
-     "error": "HTTP 403"
-    },
-    "uscg-d7-govdelivery": {
-     "ok": true,
-     "items": 100,
-     "matched": 34,
-     "added": 1
-    },
-    "gnews-us": {
-     "ok": true,
-     "items": 100,
-     "matched": 91,
-     "added": 14
-    },
-    "gnews-world": {
-     "ok": true,
-     "items": 61,
-     "matched": 54,
-     "added": 0
-    },
-    "bing-news": {
-     "ok": true,
-     "items": 0,
-     "matched": 0,
-     "added": 0
-    }
-   },
-   "added": 15
   }
  ]
 }

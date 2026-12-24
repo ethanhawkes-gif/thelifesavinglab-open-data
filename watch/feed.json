@@ -1,9 +1,9 @@
 {
  "schema": "lifesavinglab.watch.feed.v1",
- "generated": "2026-12-24T03:29:55.815Z",
+ "generated": "2026-12-24T11:44:31.818Z",
  "note": "Reports found by the watch and not yet read by a person, newest first. A report is not a count. No headline text and no names are stored; follow the link to read it.",
  "counts": {
-  "reported": 3229,
+  "reported": 3233,
   "read": 0,
   "row-written": 0,
   "matched": 0,
@@ -19,6 +19,28 @@
   "bing-news": "ok"
  },
  "items": [
+  {
+   "id": "9026209ad85f2d6e",
+   "kind": "drowning-reported",
+   "source": "gnews-us",
+   "source_kind": "press",
+   "region": "United States",
+   "published": "2026-12-24T11:25:57.000Z",
+   "first_seen": "2026-12-24T11:44:31.818Z",
+   "stage": "reported",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPb044WERaLTBtTWpzaC04eC1CNE00RGJaQXExdm54d3BzMzhyeHZlSlRDNXJGMDJUTGlMUVQySGdrcTQzWEJlNDJRMU5maUFSbGVkdWRpVmc3OTNwYVJmMEZ4YzRTb0JDS3VXNjhVTE5HZDh6UmNTZl9BWmRYbGVUYV80ZmZmNEF3SmdjajBQTkFUVXdmZnp5S1BXNHVkUFhOY2prZDBZSEpZZkpWeFN6OWF1N2ZOQUhVaDd4b1pEcw?oc=5"
+  },
+  {
+   "id": "9f6c34f602471df6",
+   "kind": "drowning-reported",
+   "source": "bing-news",
+   "source_kind": "press",
+   "region": "World",
+   "published": "2026-12-24T03:44:00.000Z",
+   "first_seen": "2026-12-24T11:44:31.818Z",
+   "stage": "reported",
+   "link": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b2d05a7a2d3485b8ba1a4caa6a30f7c&url=https%3A%2F%2Fwww.jacarandafm.com%2Fnews%2Fnews%2Ftwo-children-drown-while-swimming-in-limpopo-river%2F&c=15783960689662916535&mkt=en-us"
+  },
   {
    "id": "f6bb1967ee8dc9ab",
    "kind": "drowning-reported",
@@ -216,6 +238,17 @@
    "first_seen": "2026-12-23T23:17:17.550Z",
    "stage": "reported",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWUhhSkZsd2dmZDlRNnN6Q1dFeGJieE5JcTZiMTAwaUtnTE40c1gxRTdaWjAyS1RlSUpDVERxaUJqMFZLWGtkY01tRGxGT09wbWtTTjVaWkFlUF91aEdrNjVYQmQ3RWlWNG5mYkZQS2RqdUVkYm9QXzRXVTB5S2dzVnBVc1F3WklzNVJjNFg3OTc2Y0c0bGxr?oc=5"
+  },
+  {
+   "id": "b61382cc61423e62",
+   "kind": "rescue",
+   "source": "bing-news",
+   "source_kind": "press",
+   "region": "World",
+   "published": "2026-12-23T17:41:00.000Z",
+   "first_seen": "2026-12-24T11:44:31.818Z",
+   "stage": "reported",
+   "link": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b2d05a7a2d3485b8ba1a4caa6a30f7c&url=https%3A%2F%2Fwww.cbsnews.com%2Fmiami%2Fnews%2Fvideo-florida-everglades-airboat-capsizes-boaters-rescued-broward%2F&c=11029484659171934337&mkt=en-us"
   },
   {
    "id": "c88c27688ce1a85c",
@@ -614,6 +647,17 @@
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdUxIOE83NFBDdE93Z09jWFZ2V3dMMnlyMEE5Zm45dU8zbHA2VVl1WlJWalYxSW14Qk91Wk05VzlqeEI4YzlLWkNBN1dyYVdpN1VtYVUtMHdXWU83Q0pOckFUQ2hleHRNdEg4SU1sQ0MwMGhxR3daOHZNMTJFY2FqbnFHeE05dm9mMGxjNjA1eDQwd3V1anJPTnhVVmtRTk4zZng2a1BMQnRBLTN5bzdGWTNRMA?oc=5"
   },
   {
+   "id": "2c254c5863688a80",
+   "kind": "capsize",
+   "source": "gnews-us",
+   "source_kind": "press",
+   "region": "United States",
+   "published": "2026-12-22T16:50:32.000Z",
+   "first_seen": "2026-12-24T11:44:31.818Z",
+   "stage": "reported",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOX2pqdG9uYTA1aWcxNEV6UVhzS0lHbVVSOVVVQVRONGdNSUFZbnRaNmwyRXFPWU9HR3FlMXlybXhxdUdXejJVOVZTSElyUkFLNEpBOHhNVVVvWDh2a0xkUlBYM2hWemJyaVJfSGN0UVlndWpEWDRhYXJtemJUNkdtVzYwNVJObjJwZ0pEXzFrYXZqUC1PanEtbHEyZ2VhRFdzOHlSWGdZZlhxR3BV0gG0AUFVX3lxTE5SWFNBUV9JOTBZU1NLV2dpMFU4cG1BS3BoRWdIV1U2UVFtb2phOTVtR1p3RncyRnpvR2RFMFBHZ20zOElfNDhicC1WVGNqR1FhUXlHcFJFbWRJMmJUcWlQZGpGRm16ZW5xQ05HSmtHTVhFdXFyLXBfTjB0UmlqVHBXUXFrR1lKXzduOWZBYnduRFhMbDlFSFlrN3dScXlmOEZhSmE2dU8yVFE0QlV4a0FmcnhGTg?oc=5"
+  },
+  {
    "id": "91a5742283f89029",
    "kind": "capsize",
    "source": "gnews-us",
@@ -634,50 +678,6 @@
    "first_seen": "2026-12-22T22:12:48.686Z",
    "stage": "reported",
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZjN0UURqQXpHeHVjR2ZLRlBjRDBwNkdQQjZYdkRpdlpmVlJZZ3hhT0NSSHR3cExEZnNqLTZpdGFKY0tvWl9YbDVoaklEQU82OXp2SEVnQ1BWbmRtSXRnUUVHR0lnZl9pVnEta1pLcE1HQVgwcUxKWDBuN1VVYXZxcFBtWFhITlQwSkNJ?oc=5"
-  },
-  {
-   "id": "44ef08cc2d61fd7a",
-   "kind": "capsize",
-   "source": "gnews-us",
-   "source_kind": "press",
-   "region": "United States",
-   "published": "2026-12-22T16:35:10.000Z",
-   "first_seen": "2026-12-22T16:59:31.857Z",
-   "stage": "reported",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNENBWEdZcEkyU0RrUHdYS0oyTHc4ZFdQZnJsSG5rcURNbkZnQ3pYejlPUjdTUUJrZE16OGNDVGdaeUtXVnJCTlhKNjlaWk5pUDRkMVFfd3RQc3lxbjB6TUwzSTNLSU9iMU5OUEFFd2lJOEpmNGptS3lraGl4NjJ0QU1LX0Y0S21Oa0d4bloxQW5wSDVFUDZQWjdWNTJ0dmlIcWZj?oc=5"
-  },
-  {
-   "id": "b018372997998abb",
-   "kind": "capsize",
-   "source": "gnews-us",
-   "source_kind": "press",
-   "region": "United States",
-   "published": "2026-12-22T16:28:37.000Z",
-   "first_seen": "2026-12-22T16:59:31.857Z",
-   "stage": "reported",
-   "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOci1CRTQ1U3RyU2l6V3BLamRxU3owRWRrVFNiekxnNnZHazhNWnVjOTQzR0VDbm1PV3hwVWdnMWdCeEZReDl5TnNiNzFXakEyV29QbXc3M2Fub29uWlo0eVNyZHdlTXNWZks1Y3pBeE4yOXFSMWNSZFBZMExyZFF1NXpxa21WanF5alI0eEJ1TXpkRl8xMzZ6eDRSdDkzMFBJMFRYc3UzNGprdVo2WVJDLTJLZTEyZldGbUV6Qk1oQ2VvbjFqQVdaRk1RRERFUzlwcElKTFZVUUk1c0JCNjBuRXdHWFdmbFJyLWtFSmw4bEx5QmxvSGRUYkp3NW1vNE45ekdhdzU1Ujl5SXFRWnZyaGFjQkkzU2d3N2QzYQ?oc=5"
-  },
-  {
-   "id": "19eaeba3326a904a",
-   "kind": "capsize",
-   "source": "gnews-us",
-   "source_kind": "press",
-   "region": "United States",
-   "published": "2026-12-22T16:27:27.000Z",
-   "first_seen": "2026-12-22T16:59:31.857Z",
-   "stage": "reported",
-   "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPOFl6a2FwaTFmTnJVX1R0S0RuUW00NVI4RnIyaHdseHMwclVERXZkR2F0MDZGWWRMQUl4V3JibGhkdEtLajhRa0xHMVp3R0trWWo5YU9FUDFSZkZnS29pRXhPUW9vRkx4UzFoR09TRE5BZ0NCaUtNeks4UXpoR2x0Mi1Jamwta3hxYjMtQXRaTmY3NHl2aG9Zd2pCeHB2Q1BLMU5UOFgtZ3pjTVBnSzRoc212YUJwMXBycDQ0TjNSLXJsZC15SjVJNlA5OEJ6UzY2QWRzdWZDT0ZSZWZDeVpZR2NiUjQ0LWJLeE80MVFvSkZRN1RrQUtLTWxfdlM5RmN0NWhkMnp1UUZMVXJYcTNoUnRrdmowWjdqVkE?oc=5"
-  },
-  {
-   "id": "76489341d3e0057e",
-   "kind": "capsize",
-   "source": "gnews-us",
-   "source_kind": "press",
-   "region": "United States",
-   "published": "2026-12-22T16:27:27.000Z",
-   "first_seen": "2026-12-22T16:59:31.857Z",
-   "stage": "reported",
-   "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPLTkzZ0I4d2FNckRnb0tTWUdZZVFBWDNleHk0NnBaRnJjUnhxNTJpbURxVVMycG81bkFWOHFLRFNiVTJ6MXFkd3lWMlRQMml0Q1BEMXMxQmRIam5jZkNGc0M2MVQyOTlLdHo3bi05REkxaFJiclVPSkhBWXl4OVJDSFdLNWxHRW9vR1Nfb2FDSy1ZSHNJLWZ1MFBxVlRUSk5wbGp6d1d1UVlBRVJRQWF2V1JacjQ3bkhxcndxYzJWdmdraFVyak9kWWxNVXFwemhDRmJITnNjU3ZkSWZURnRWTHh1ZGJJSFVuTkpYeERyUERfSFRQTmo5TEcwZks2Y0p5Rm9XZTRwWWpvN0dvMVdFSWJ5d1dVaXlXaHEzOQ?oc=5"
   }
  ]
 }
