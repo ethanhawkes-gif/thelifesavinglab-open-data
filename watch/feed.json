@@ -1,9 +1,9 @@
 {
  "schema": "lifesavinglab.watch.feed.v1",
- "generated": "2026-12-24T19:26:27.036Z",
+ "generated": "2026-12-24T20:26:46.570Z",
  "note": "Reports found by the watch and not yet read by a person, newest first. A report is not a count. No headline text and no names are stored; follow the link to read it.",
  "counts": {
-  "reported": 3240,
+  "reported": 3241,
   "read": 0,
   "row-written": 0,
   "matched": 0,
@@ -19,6 +19,17 @@
   "bing-news": "ok"
  },
  "items": [
+  {
+   "id": "e5f84636723e985d",
+   "kind": "drowning-reported",
+   "source": "gnews-us",
+   "source_kind": "press",
+   "region": "United States",
+   "published": "2026-12-24T20:23:22.000Z",
+   "first_seen": "2026-12-24T20:26:46.570Z",
+   "stage": "reported",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcDhobThmRDhiN0hHOWVYRjZUV3F3S005eWdhUmNYa0VYbE9WZ05pd2lfVWh6bnhfTFJyVkRMZ3ZjSTJrZk5SR3phX0ttUnREUUtDbWxIc1VhYkd3bzk3eFA2cW9HVEpaZ0N6b0E5NjdsaUh3aHBOc21ucUcwc2d1WHhDMW5mWno5YS12aWNOOWVURzhENWVJQmVGNWJZRFB2V25aTm1B?oc=5"
+  },
   {
    "id": "13ca35ba280e7624",
    "kind": "capsize",
@@ -667,17 +678,6 @@
    "first_seen": "2026-12-22T22:12:48.686Z",
    "stage": "reported",
    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE44cnpLSUJ0anVSOGFVUUt3TTNlZFFBQzZ4NHVpSXh5UHNzVUZzWmoxY0VVNHdaUnVaRWN2TmFnRG5Mc0dHejZFTmEwaDhqcjZjMzlJd3RlV1RRZWRIcXpnNWpzbmzSAWpBVV95cUxOUlhyMTVEblVWTGwyTTRUaHdpVkZjaTNFNmdycXRETDBVRG5fR0hBN1NWaWNjajREekpYaTl5T1ViVEhjc09jMTc4bERWd0h4TjkwVUdmVmhTd0VXODNKeDhJV0FCNFBubzRB?oc=5"
-  },
-  {
-   "id": "cdbfa5da92344e55",
-   "kind": "capsize",
-   "source": "gnews-us",
-   "source_kind": "press",
-   "region": "United States",
-   "published": "2026-12-22T17:24:22.000Z",
-   "first_seen": "2026-12-23T02:38:01.491Z",
-   "stage": "reported",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVlFidG1FbDg1RlpNZWJkblRGOFZZQmxiXzF4X1N6eV90UG95MmVnR0dzdF9JSjFyano5dmZ5eFRPaVQzUUlQMGVwUjV5RXVRUm5tZDJEUDV3RGloQjd3dzZ4OGtITlRmdFFyZDNTcjlXRHV4aFJKbVpxa2NoMnItQmpPbTQ2XzFDcWNZdGM4ekdkdw?oc=5"
   }
  ]
 }
