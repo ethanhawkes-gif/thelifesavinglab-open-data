@@ -1,9 +1,9 @@
 {
  "schema": "lifesavinglab.watch.feed.v1",
- "generated": "2026-12-25T14:26:41.357Z",
+ "generated": "2026-12-25T15:26:45.611Z",
  "note": "Reports found by the watch and not yet read by a person, newest first. A report is not a count. No headline text and no names are stored; follow the link to read it.",
  "counts": {
-  "reported": 3265,
+  "reported": 3267,
   "read": 0,
   "row-written": 0,
   "matched": 0,
@@ -19,6 +19,17 @@
   "bing-news": "ok"
  },
  "items": [
+  {
+   "id": "1a5855c40d3ef38f",
+   "kind": "drowning-reported",
+   "source": "gnews-us",
+   "source_kind": "press",
+   "region": "United States",
+   "published": "2026-12-25T15:09:37.000Z",
+   "first_seen": "2026-12-25T15:26:45.611Z",
+   "stage": "reported",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOME1SektZMWFxOUg1b0JkV1BsY2F4Q1pBNEtzeVJ2T0N4UF91cGxLWUNxYzZRMGE5WTlrSURySWZUNlc0YkZUVHB1dUlJUnRjTWt0bkVhWXA5YjlJMzl5VUM5YmdReFdUS2ZmNUhGRzY4RlpKdFNxVV9icmN3TFdmYVVRN01EYXhoWkpGRHJaTWJHeGJ0NkZVdVpQdENvZTQ?oc=5"
+  },
   {
    "id": "9b36744944779df7",
    "kind": "drowning-reported",
@@ -84,6 +95,17 @@
    "first_seen": "2026-12-25T10:26:49.688Z",
    "stage": "reported",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdW1QMmN4bmhRcnA1ckxwb0xja0JvM0xBTDVPUjRiZ09KRjFibkhJODh2NERVLV8wd0xlZ2pSTDN2T1Q2ejNBRVZGMU5UbDFjd2trcXNKRk1KbWp6R3l1OXJCV2trSDFNUktjaUdDX0RmcXZxNmIyY2p5OUlxTzVPdHdlaGZCMnB6Sm5SaWpEaEdtY3R1UmhrZktIWlUyUQ?oc=5"
+  },
+  {
+   "id": "cf4a24eb42eea3be",
+   "kind": "drowning-reported",
+   "source": "gnews-us",
+   "source_kind": "press",
+   "region": "United States",
+   "published": "2026-12-25T09:13:05.000Z",
+   "first_seen": "2026-12-25T15:26:45.611Z",
+   "stage": "reported",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMjVsbTBWX09qZ09oX1Fpa1FWbWtzTUxOa1Fhc0xzM3lUZ1pMbU1rTzZiaHlweGt1cjlZVzBWVk8wNWpNZHhhekt5elE1VlJRS0wxeFNPUklIeHR6OXo3dlB1cXpkV0dodkZ6OUlWeU54Y3Z5bXdBd0hrYjdJNE1TNjFxdU5nSjM1d2gtRVhsd3BmWnlkOWdhaERhQ2JKNndrSWE2RGVHNzZVTDFEUW9SYzcyZ0lGeEU?oc=5"
   },
   {
    "id": "18e0e3e418cede2c",
@@ -656,28 +678,6 @@
    "first_seen": "2026-12-23T17:59:08.651Z",
    "stage": "reported",
    "link": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b2c0bf41ddd428cb5c188fb0ac68699&url=https%3A%2F%2Fwww.news.com.au%2Fnational%2Fnsw-act%2Fnews%2Ftragedy-on-nsw-south-coast-as-43yearold-man-drowns-at-minnamurra-river%2Fnews-story%2F77cb52766ff32a93c88426b93dd34e86&c=13995010172700552382&mkt=en-us"
-  },
-  {
-   "id": "575e1598f27bbb83",
-   "kind": "capsize",
-   "source": "gnews-us",
-   "source_kind": "press",
-   "region": "United States",
-   "published": "2026-12-23T08:00:00.000Z",
-   "first_seen": "2026-12-25T04:29:27.240Z",
-   "stage": "reported",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdTh2ZWNYd2kwTHgxNWpxREd2MUl4SHBlR3pGRHptSG41dzhNMDlEN05RRlRjdGMtZ1BVT2NDTkFIRU1aeGFfVUVpLTRORUNYQ0lRTERxTjhQLWlsT3M2XzlKam1iejFEWjh6dHR5RjZTZ01IRGl4a2FHR19FUGpZUGtXSllsY0F0dFY5UVBqUWUxdkZWLThPUUd3eVJSUWszUkphbmVwWmF5a1JzY2c?oc=5"
-  },
-  {
-   "id": "a0be2fdb8996132b",
-   "kind": "drowning-reported",
-   "source": "gnews-us",
-   "source_kind": "press",
-   "region": "United States",
-   "published": "2026-12-23T04:32:40.000Z",
-   "first_seen": "2026-12-23T10:30:02.409Z",
-   "stage": "reported",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQaFZVV04yUWkwcTY0dVZEeG5RTENjYThyMUdrV05ERW5BZWY5cklfUU5DcXotUFJLYXk5X2Rrb3FhZkViLUlYMHFRMUlWN3VvcmNrVFdaYldxZ19OTXJnNS1jeVNNQ0xhZk00c3hNOWNpV3JqMnY0aWxpaTl4MVNVbGM1UHJoSklEdENJT1hBTjEtdmNWcWxPZg?oc=5"
   }
  ]
 }
