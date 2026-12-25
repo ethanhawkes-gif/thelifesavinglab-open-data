@@ -1,8 +1,8 @@
 {
  "schema": "lifesavinglab.watch.queue.v1",
- "generated": "2026-12-25T05:27:33.233Z",
+ "generated": "2026-12-25T06:35:28.672Z",
  "counts": {
-  "reported": 3254,
+  "reported": 3258,
   "read": 0,
   "row-written": 0,
   "matched": 0,
@@ -22,6 +22,20 @@
    "first_seen": "2026-12-25T05:27:33.233Z",
    "stage": "reported",
    "title_sha256": "49accc403431a22f59477b4a380c50b5c97d3305bd312ee7d180b2b8889b2847",
+   "held": null,
+   "note": null
+  },
+  {
+   "id": "3497f323c61bf532",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZEJwM05rejFOckJsMFgtX2RsellPMk53dXFwcDhBWjhpeFZ3Y2tvcTE1REVtM09NUEZ3eVJXeGxZX2Fxb1ZfSkpCNTRhNkNJSjFCNjRCQnZGeFp2TG9rVHFPWkdwcVN5WXZEejhhc041eE9fYm5aa1ZEa1l1a0UwT2dwSjVxMjFVN0tRM1ZuZHY2cGZIeEdPdE5CNTVUX2ozS0R4Ym95bw?oc=5",
+   "source": "gnews-us",
+   "source_kind": "press",
+   "region": "United States",
+   "kind": "drowning-reported",
+   "published": "2026-12-25T04:15:35.000Z",
+   "first_seen": "2026-12-25T06:35:28.672Z",
+   "stage": "reported",
+   "title_sha256": "f820a9a1610c46cd0d9fedd18ae2521e3bf9af87db56c54f8a3b4b2f080d055e",
    "held": null,
    "note": null
   },
@@ -68,6 +82,20 @@
    "note": null
   },
   {
+   "id": "10db645bbf872e93",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVUtjMXNWdnRScklZRnNXeDJtT3FidWtxci1tM2ZvbkdvUjZKd1hkYUFzTHo5cWM4TUxrdWY1NzNMaVlZVzQ0eG91OUJ2SjJDSURCTGE3bVdabjZsOVR4MzJnaEpsOEJGanlldTZaMnRVMUxRZlRKWFk4TF9idXViZHdadjlJdlQ2TlhTSDMza05mWEtFNXJydzlQb3NyRl9tbHA40gGrAUFVX3lxTE1POVJTcS05b0ZOZ0w0c0VxSmJUcUNzVHJvSzc1bDBRSWNBOFNRendvblVXS0ZkYUhHT1lMdXBkeDUxLXlNU1RNcnJMUkpEYmlKUDlzMEQyNElFVGYyejE4ZTh5WEhQQ1J2WFU3QkFoS25jRDJHdEZFal9QYXFIelFSREJWVDBCb0pHRkRzSmpGYkpwZVFhRXJWc2tub2w5Y1FrRXpNRV9lUGRBaw?oc=5",
+   "source": "gnews-us",
+   "source_kind": "press",
+   "region": "United States",
+   "kind": "drowning-reported",
+   "published": "2026-12-24T23:49:47.000Z",
+   "first_seen": "2026-12-25T06:35:28.672Z",
+   "stage": "reported",
+   "title_sha256": "192ebaa3a25016dd17b3e300ef99f8a279416e2f8df44f518acbf2953221035f",
+   "held": null,
+   "note": null
+  },
+  {
    "id": "32eafd6fb0bc0b53",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Gb19pN3F4TE9mNXNtcFM3YmJjS0FZRGdSb0JYRWg3UEFKS2NfWURWS2UwTDFKRzBWV0FrMmFndEY4ckdoQUhOM1JPa0F6RWs3MEhSd3JfeUlkYW5YUGQwaEZONnJLR0daWmY2b2hQX2JpenhsWXJlRkNtUFpYODQ?oc=5",
    "source": "gnews-us",
@@ -96,6 +124,20 @@
    "note": null
   },
   {
+   "id": "5246caa248fb1473",
+   "link": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b2e0eb779804443a5666f78cf691c90&url=https%3A%2F%2Fwww.smh.com.au%2Fnational%2Fthree-children-drown-off-tasmanian-coast-search-for-two-men-continues-20261224-p61opp.html&c=14434058267845609299&mkt=en-us",
+   "source": "bing-news",
+   "source_kind": "press",
+   "region": "World",
+   "kind": "capsize",
+   "published": "2026-12-24T22:34:00.000Z",
+   "first_seen": "2026-12-25T06:35:28.672Z",
+   "stage": "reported",
+   "title_sha256": "60960c56a23e2d986a8f31cd878acb260f49e5c800a814014dd435905fd7530c",
+   "held": null,
+   "note": null
+  },
+  {
    "id": "b360116708b1d279",
    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOOFpjNFpuVjI3RGlRdWQySWRDeW50ZlJLTldoT0xYM2U2ZFJWQnJLaGRsTkhzMWZ5WmN0eC1HaFl2YU9qMUNuUzNaSklKdGVFYjk0eDRyWVlDQXVSUmdYVnpEamdLRXc1aWxxNkszVzZXdDBBcTdpSmFwdTBrY2pFT3NDN2V1eDlkMVNhZW90a2V0ODR1dkdTNldMeWx5X25reHFyRVZNR2RSRldhTF9LMEtPQ0xQck1idERwY0RnT1hDV2lIVndGTTEwSzhSbFExeG9mTUdVdnU2bkpDWkHSAeMBQVVfeXFMT2s0ZGtTSlNPWXhhZ3JIOGM1ajRYTEJsNmhuTWhMeW9mcFdzMFlPSmZCcW85Vm0zaTF4eFNTZlk2dFVRRUQ0UFVHY0oyOEVCWHVFdzUxbzdDdWx0SXBKSnlBT1prV1BtZlVsRzRIYzdfVzlxbGgyc1BCYjlralJsUVNBWGV2TmFYWkNhU3A2MVlvU2ZaSUpWekozSUdPTUVQVUU1NHNCNTdqQ2xzRU5lemMtWFVLcW8xUHJidVNWWGtYOUdVT0hpUUpBNWZyQmtGMzRxLVV1UDZrbEdpMTFFd2ZRblk?oc=5",
    "source": "gnews-us",
@@ -106,6 +148,20 @@
    "first_seen": "2026-12-24T22:26:45.596Z",
    "stage": "reported",
    "title_sha256": "2755a94294a2288a0b8cc8320a9ccb26d87a6d68d9504a97d5a271f860839f59",
+   "held": null,
+   "note": null
+  },
+  {
+   "id": "23cd89a034895b86",
+   "link": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b2e0eb779804443a5666f78cf691c90&url=https%3A%2F%2Fwww.sbs.com.au%2Fnews%2Fpodcast-episode%2Fsad-end-to-search-for-missing-tasmanian-boaters-evening-news-bulletin-25-december-2026%2Fvvquk2fhf&c=6143761643050930952&mkt=en-us",
+   "source": "bing-news",
+   "source_kind": "press",
+   "region": "World",
+   "kind": "search-underway",
+   "published": "2026-12-24T21:25:00.000Z",
+   "first_seen": "2026-12-25T06:35:28.672Z",
+   "stage": "reported",
+   "title_sha256": "46c8b4afc111f4e8a44daac6b827675f3bd30b5f19ed21223bcfd040d55fadf3",
    "held": null,
    "note": null
   },
@@ -45650,6 +45706,40 @@
  ],
  "runs": [
   {
+   "at": "2026-12-25T06:35:28.672Z",
+   "sources": {
+    "rnli-news": {
+     "ok": false,
+     "error": "HTTP 403"
+    },
+    "uscg-d7-govdelivery": {
+     "ok": true,
+     "items": 100,
+     "matched": 29,
+     "added": 0
+    },
+    "gnews-us": {
+     "ok": true,
+     "items": 100,
+     "matched": 94,
+     "added": 5
+    },
+    "gnews-world": {
+     "ok": true,
+     "items": 100,
+     "matched": 94,
+     "added": 5
+    },
+    "bing-news": {
+     "ok": true,
+     "items": 5,
+     "matched": 4,
+     "added": 4
+    }
+   },
+   "added": 14
+  },
+  {
    "at": "2026-12-25T05:27:33.233Z",
    "sources": {
     "rnli-news": {
@@ -51314,40 +51404,6 @@
     }
    },
    "added": 3
-  },
-  {
-   "at": "2026-11-01T21:16:00.297Z",
-   "sources": {
-    "rnli-news": {
-     "ok": false,
-     "error": "HTTP 403"
-    },
-    "uscg-d7-govdelivery": {
-     "ok": true,
-     "items": 100,
-     "matched": 34,
-     "added": 0
-    },
-    "gnews-us": {
-     "ok": true,
-     "items": 100,
-     "matched": 88,
-     "added": 2
-    },
-    "gnews-world": {
-     "ok": true,
-     "items": 58,
-     "matched": 48,
-     "added": 0
-    },
-    "bing-news": {
-     "ok": true,
-     "items": 0,
-     "matched": 0,
-     "added": 0
-    }
-   },
-   "added": 2
   }
  ]
 }
