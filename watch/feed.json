@@ -1,9 +1,9 @@
 {
  "schema": "lifesavinglab.watch.feed.v1",
- "generated": "2026-12-25T22:27:01.402Z",
+ "generated": "2026-12-25T23:26:29.129Z",
  "note": "Reports found by the watch and not yet read by a person, newest first. A report is not a count. No headline text and no names are stored; follow the link to read it.",
  "counts": {
-  "reported": 3273,
+  "reported": 3275,
   "read": 0,
   "row-written": 0,
   "matched": 0,
@@ -75,6 +75,17 @@
    "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPZWN4T1VoS0djTDVPbzVBRzRUemgwSVVoYXo4Wk1OOFJZM01UblhWUjhDYTM4ZHU3enRiWFI1MzZ4aGFNZ01DdkJJZE04MHBvc3RraTdudDRzWHdiYjRRTkRzT253cTN0czhJd0hqTDRTeDA0VVhzbHNwbF93WTB3OFZHUlE1anRrZ2pZNXNSNWZoUWJ1MDdFSEwyX3NKTFFPMl9HLVd1UWp6bmNweVczOHh3R1hsZDdPUWVlRy1hOEVscUZoWmRkV19pa1VtS0FMTG9tQjZUMS16SVQ4MWxTQl82NFlnTW8yTVIxbVliRVdZRXN6QU5oYVRpTnhsejhReG10bA?oc=5"
   },
   {
+   "id": "ef70d7e40d0966c1",
+   "kind": "drowning-reported",
+   "source": "gnews-us",
+   "source_kind": "press",
+   "region": "United States",
+   "published": "2026-12-25T14:52:00.000Z",
+   "first_seen": "2026-12-25T23:26:29.129Z",
+   "stage": "reported",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOcmpUaUpkUXRWM2NoS3R2SHdUZWFjM0FzR3dMOXo3RnBWWklabGxGZTFTX1RxR0ZtNEJiNHV3VWRfQ2JCczQxSW15SXRXUVZpYVRZYmRpTVVScGRTZDQtZ3EtVkhHRzZVaUl4T2RyWXQ0VEQ0cEtNc3ZrLXMwajE5dFVOVDQyM0RwU2RKSFZtMENYLURGbmFzMlRHNkNFVTNXMDJCU0R5TXU5OWNIV2g2bDd1bkJMZjRycWfSAb8BQVVfeXFMUGF5TzNiUXlwSDlMYndSUHBKNk9kV01BZjJyWWk2ZlBNWkxFcjY2LW83WWFsZGZEM3FWVG1BaW9TaXZhcmQxd25ZQ2l0QmlTRWhOZ2cyR0VxLWZvdF9GOUFvaW0zQS05Mm5HZVY0ckY4aUJzbWFmdjEtb2FUdzRyZGlLQko5S0JMYVBmT21HOFhOTEZlVVNKLVF2N2RPZFI5ZXNIbHRMVnM2UEtoNVNZTmRwRWtjZXRMbk1sbGxfZDQ?oc=5"
+  },
+  {
    "id": "9b36744944779df7",
    "kind": "drowning-reported",
    "source": "gnews-us",
@@ -106,6 +117,17 @@
    "first_seen": "2026-12-25T12:31:05.537Z",
    "stage": "reported",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOeDY0eFVIODkwYmEwaHR1YWl0cUJDcGVOZ3JhUWlrWmdNR0VvSTBYUll0dURNbW5XT01mckc5MEhYY3ZxSWFEdVl6cWIyaHE4elpwZDNkdUtwYm9SMFYxMEE1Z3Btb1JzZVRxMHRpaFBqOU8ydGRCQUpISXU2NDhsQ2ln?oc=5"
+  },
+  {
+   "id": "68618c36803f380c",
+   "kind": "rescue",
+   "source": "bing-news",
+   "source_kind": "press",
+   "region": "World",
+   "published": "2026-12-25T10:20:00.000Z",
+   "first_seen": "2026-12-25T23:26:29.129Z",
+   "stage": "reported",
+   "link": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b2efbacc13b4d59a74346e6ab0be498&url=https%3A%2F%2Fpeople.com%2Ffather-dies-daughter-rescued-after-kayak-capsizes-christmas-eve-12415180&c=2301617301188420270&mkt=en-us"
   },
   {
    "id": "d40d23b5877d1abc",
@@ -656,28 +678,6 @@
    "first_seen": "2026-12-24T03:29:55.815Z",
    "stage": "reported",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVXJ4V0tXYXNjbWRjemhfTXZYckg4N1ZkMWdQNzE5NnhUU0pTZGJ6al9Xa19tb2V5WE5yMF9xaHZ2TURLSi1yY2pzYnRHWWM5ZVlma3Zlcm9IZzFOaVZTM3ZibFVDVGZLX2laZU5yYmlRWFFRRVVSRjBtVUgzYmlfU1dXTXpTbmlua0EyQ3RJNnNGQUs3QnBRbkRWYmoySEtrQno2MNIBrAFBVV95cUxPUW1MZG5rdVZaX0YzWGNkMWY3RFlEOTl1U2lIeE1pZjk0bUpkSGZTR21WNGdUbVZHQ3RCMjVqOUZvT0czdVVqOW5kX3B1bllzM2pmX1hjREZxZmt1d0szc3VWMWpraTRqaHRMaG4xaGRqSUMzdWVwM2cydXN6elVvT0JMdElkcGFJU2hVVF9TRTdpNUNCdkpwV0VsVVh0cWtaOTNPMmVDZWRYYnZF?oc=5"
-  },
-  {
-   "id": "918541e790f47c11",
-   "kind": "rescue",
-   "source": "gnews-us",
-   "source_kind": "press",
-   "region": "United States",
-   "published": "2026-12-23T13:45:16.000Z",
-   "first_seen": "2026-12-23T17:59:08.651Z",
-   "stage": "reported",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5rbDk3bmRKQ3l6N0Z1d1RPT2hMZkhyWm16el8wLWx5ZW82Y2NqX0JvT2Z1c1dwaVJFWTZuTXdGbW9MNHk4cjR3aE9GU0FTcklVWGtia3hlaVBMTjZuVUFpMW9pZ3Fadw?oc=5"
-  },
-  {
-   "id": "f846dd4562ae1cd1",
-   "kind": "rescue",
-   "source": "gnews-us",
-   "source_kind": "press",
-   "region": "United States",
-   "published": "2026-12-23T13:03:35.000Z",
-   "first_seen": "2026-12-23T17:59:08.651Z",
-   "stage": "reported",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZU91MlE5VWRwTXFIdkxncmZtYUlYdER5QVFzTVBxRENpRFVPRkdJaTVPc2U3UDR1eUdaYmtXX1kyZE9DRDVVWERpMlVUU1V6WDNYVFhjaUxUU19GQ3hvcVJqYUljeHJuSjZTQ0JnQllvQUNjY2ZPTDJDWHd6WlJPNldXdkVmUnNSMk1MSFhtazVpTVJzUlhqejBIZURrSk9HMTNDR01LUC04RlRSLW1Nb3ctdm0?oc=5"
   }
  ]
 }

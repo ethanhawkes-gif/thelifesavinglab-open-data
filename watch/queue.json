@@ -1,8 +1,8 @@
 {
  "schema": "lifesavinglab.watch.queue.v1",
- "generated": "2026-12-25T22:27:01.402Z",
+ "generated": "2026-12-25T23:26:29.129Z",
  "counts": {
-  "reported": 3273,
+  "reported": 3275,
   "read": 0,
   "row-written": 0,
   "matched": 0,
@@ -82,6 +82,20 @@
    "note": null
   },
   {
+   "id": "ef70d7e40d0966c1",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOcmpUaUpkUXRWM2NoS3R2SHdUZWFjM0FzR3dMOXo3RnBWWklabGxGZTFTX1RxR0ZtNEJiNHV3VWRfQ2JCczQxSW15SXRXUVZpYVRZYmRpTVVScGRTZDQtZ3EtVkhHRzZVaUl4T2RyWXQ0VEQ0cEtNc3ZrLXMwajE5dFVOVDQyM0RwU2RKSFZtMENYLURGbmFzMlRHNkNFVTNXMDJCU0R5TXU5OWNIV2g2bDd1bkJMZjRycWfSAb8BQVVfeXFMUGF5TzNiUXlwSDlMYndSUHBKNk9kV01BZjJyWWk2ZlBNWkxFcjY2LW83WWFsZGZEM3FWVG1BaW9TaXZhcmQxd25ZQ2l0QmlTRWhOZ2cyR0VxLWZvdF9GOUFvaW0zQS05Mm5HZVY0ckY4aUJzbWFmdjEtb2FUdzRyZGlLQko5S0JMYVBmT21HOFhOTEZlVVNKLVF2N2RPZFI5ZXNIbHRMVnM2UEtoNVNZTmRwRWtjZXRMbk1sbGxfZDQ?oc=5",
+   "source": "gnews-us",
+   "source_kind": "press",
+   "region": "United States",
+   "kind": "drowning-reported",
+   "published": "2026-12-25T14:52:00.000Z",
+   "first_seen": "2026-12-25T23:26:29.129Z",
+   "stage": "reported",
+   "title_sha256": "6a87a15dac269744eacc612fc7dc1b398aa5c999f74c54b07c752eba6a3f4363",
+   "held": null,
+   "note": null
+  },
+  {
    "id": "9b36744944779df7",
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE93VDI2YjdRV0RIVC11Y0tiaHdQMF9Jb3NNTTFjVUhjcFpMRHM2eXJWR2JCeGEyVzNRb0tseTN0WkN4SEdaTXUwTEk0V29uVXU0TkJPWE1oTnlZdjlzUWdDN0VQemhKSVc1R0ZUYXN3?oc=5",
    "source": "gnews-us",
@@ -120,6 +134,20 @@
    "first_seen": "2026-12-25T12:31:05.537Z",
    "stage": "reported",
    "title_sha256": "83c9dcf6b44d25857d9a57b137a3a63c858e1a5c52cf7a3744dfed56a694aac1",
+   "held": null,
+   "note": null
+  },
+  {
+   "id": "68618c36803f380c",
+   "link": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b2efbacc13b4d59a74346e6ab0be498&url=https%3A%2F%2Fpeople.com%2Ffather-dies-daughter-rescued-after-kayak-capsizes-christmas-eve-12415180&c=2301617301188420270&mkt=en-us",
+   "source": "bing-news",
+   "source_kind": "press",
+   "region": "World",
+   "kind": "rescue",
+   "published": "2026-12-25T10:20:00.000Z",
+   "first_seen": "2026-12-25T23:26:29.129Z",
+   "stage": "reported",
+   "title_sha256": "f1a6c41ef1ce9fee8f7599fb4976429b8b33d76145be17c410aa308837e5fb8e",
    "held": null,
    "note": null
   },
@@ -45916,6 +45944,40 @@
  ],
  "runs": [
   {
+   "at": "2026-12-25T23:26:29.129Z",
+   "sources": {
+    "rnli-news": {
+     "ok": false,
+     "error": "HTTP 403"
+    },
+    "uscg-d7-govdelivery": {
+     "ok": true,
+     "items": 100,
+     "matched": 29,
+     "added": 0
+    },
+    "gnews-us": {
+     "ok": true,
+     "items": 100,
+     "matched": 95,
+     "added": 2
+    },
+    "gnews-world": {
+     "ok": true,
+     "items": 100,
+     "matched": 94,
+     "added": 5
+    },
+    "bing-news": {
+     "ok": true,
+     "items": 3,
+     "matched": 2,
+     "added": 2
+    }
+   },
+   "added": 9
+  },
+  {
    "at": "2026-12-25T22:27:01.402Z",
    "sources": {
     "rnli-news": {
@@ -51580,40 +51642,6 @@
     }
    },
    "added": 8
-  },
-  {
-   "at": "2026-11-06T21:38:31.198Z",
-   "sources": {
-    "rnli-news": {
-     "ok": false,
-     "error": "HTTP 403"
-    },
-    "uscg-d7-govdelivery": {
-     "ok": true,
-     "items": 100,
-     "matched": 34,
-     "added": 0
-    },
-    "gnews-us": {
-     "ok": true,
-     "items": 100,
-     "matched": 86,
-     "added": 10
-    },
-    "gnews-world": {
-     "ok": true,
-     "items": 58,
-     "matched": 47,
-     "added": 0
-    },
-    "bing-news": {
-     "ok": true,
-     "items": 0,
-     "matched": 0,
-     "added": 0
-    }
-   },
-   "added": 10
   }
  ]
 }
