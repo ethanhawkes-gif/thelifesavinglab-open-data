@@ -1,9 +1,9 @@
 {
  "schema": "lifesavinglab.watch.feed.v1",
- "generated": "2026-12-26T02:29:34.547Z",
+ "generated": "2026-12-26T03:28:01.612Z",
  "note": "Reports found by the watch and not yet read by a person, newest first. A report is not a count. No headline text and no names are stored; follow the link to read it.",
  "counts": {
-  "reported": 3277,
+  "reported": 3278,
   "read": 0,
   "row-written": 0,
   "matched": 0,
@@ -14,11 +14,22 @@
  "sources": {
   "rnli-news": "failed",
   "uscg-d7-govdelivery": "ok",
-  "gnews-us": "failed",
-  "gnews-world": "failed",
+  "gnews-us": "ok",
+  "gnews-world": "ok",
   "bing-news": "ok"
  },
  "items": [
+  {
+   "id": "fc7e1952b287a261",
+   "kind": "drowning-reported",
+   "source": "gnews-us",
+   "source_kind": "press",
+   "region": "United States",
+   "published": "2026-12-26T01:57:30.000Z",
+   "first_seen": "2026-12-26T03:28:01.612Z",
+   "stage": "reported",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxORURlQWFoZ3hkMEQxbWdaOFlDZTF5ejdteUpYUXoxQzJ1c0p1NnhGajVzQmxCOUpvWFJiT1ZmUkhEdDZQRGUxZ3ZOOXJqM0IzREVLc2JfMld0UDVkZ2tzVTYtY0lKX0Q0a3FpMUpqeTBVallhM1g5X2VLbXNhMk1wNlhoejRYX21tY0pIXy1iZHRSaFdLdUQtSWxrVk85Z3FpNEcwOFhvMWoxWVhLalFkQ2ZMUHI3RTlIVUVlSlhiUDU?oc=5"
+  },
   {
    "id": "71ffdf32ef5766f9",
    "kind": "drowning-reported",
@@ -667,17 +678,6 @@
    "first_seen": "2026-12-24T11:44:31.818Z",
    "stage": "reported",
    "link": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b2d05a7a2d3485b8ba1a4caa6a30f7c&url=https%3A%2F%2Fwww.cbsnews.com%2Fmiami%2Fnews%2Fvideo-florida-everglades-airboat-capsizes-boaters-rescued-broward%2F&c=11029484659171934337&mkt=en-us"
-  },
-  {
-   "id": "c88c27688ce1a85c",
-   "kind": "search-underway",
-   "source": "gnews-us",
-   "source_kind": "press",
-   "region": "United States",
-   "published": "2026-12-23T17:26:48.000Z",
-   "first_seen": "2026-12-23T23:17:17.550Z",
-   "stage": "reported",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQcGFWaGx2eEFVNXBiWktxUlJldEc2YWIzVnU4enc0VUpkT0Fzb1dCQldKRlNveDdoRk16NlZxTW9kX3pVM1Y2VC1TaTY5dm5KWlNkbWlMUWVGYkV0TEluX0FOSGJoMFc3VXJmeGVfZVlPS0h5RXI2U0lqWHVjX09EWVUtVUg5ai1zZmJHY3liemEwRVV5R2ttMTlqQTlfaGpzN2oxM2VCYTdnTFd2S3JENVFoWHdXNGFpdFNGTXFXNA?oc=5"
   }
  ]
 }
