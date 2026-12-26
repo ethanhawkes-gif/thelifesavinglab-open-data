@@ -1,9 +1,9 @@
 {
  "schema": "lifesavinglab.watch.feed.v1",
- "generated": "2026-12-26T05:26:24.862Z",
+ "generated": "2026-12-26T06:34:05.368Z",
  "note": "Reports found by the watch and not yet read by a person, newest first. A report is not a count. No headline text and no names are stored; follow the link to read it.",
  "counts": {
-  "reported": 3280,
+  "reported": 3284,
   "read": 0,
   "row-written": 0,
   "matched": 0,
@@ -19,6 +19,39 @@
   "bing-news": "ok"
  },
  "items": [
+  {
+   "id": "c56a9886fdce4181",
+   "kind": "drowning-reported",
+   "source": "gnews-us",
+   "source_kind": "press",
+   "region": "United States",
+   "published": "2026-12-26T06:32:22.000Z",
+   "first_seen": "2026-12-26T06:34:05.368Z",
+   "stage": "reported",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONDAyWW1wNWRJbk00ZVR1Y3hXNUFvQ2VuNWpPSHNXdEZSVy1jbmZlU3VhRTlYNjNYU0dTMXRndDJmdUlyREhCZzFicDVCMlZFUmtZX3JUTUc3cGdBY2YyZE83ZlhOaUtkZzc2VFlhamhwYmtrVlMwa00tTUhiTmhFbFNBS3FxbG9iSFlOSUdOUFZvSnQ1eEJ0bkpwNkJrUDMyanBtc2oweGJLdUh5?oc=5"
+  },
+  {
+   "id": "e534d0cbacf57230",
+   "kind": "drowning-reported",
+   "source": "gnews-us",
+   "source_kind": "press",
+   "region": "United States",
+   "published": "2026-12-26T06:08:00.000Z",
+   "first_seen": "2026-12-26T06:34:05.368Z",
+   "stage": "reported",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdXlVQkpWX2gycF9PczRKV3lxWkwxbGhJbmxWWS1NR3lDVmYxU1ZpZFJtRkFhRndzVmNiWU5qd0FOR0Q1VHF1dU5ZR1RMcW9CM0psUnoxblV1bFJySll1a01Oa2tkRGpyMDhDZzhRYTdtM3RRbE9aa1VMSHBLd3RDZE1Hc05YODB2MVhhdDl5ejM4TGVLY0tpanBRN1oyamlHQmFtN19B?oc=5"
+  },
+  {
+   "id": "0eb57a3321287690",
+   "kind": "drowning-reported",
+   "source": "gnews-us",
+   "source_kind": "press",
+   "region": "United States",
+   "published": "2026-12-26T05:25:26.000Z",
+   "first_seen": "2026-12-26T06:34:05.368Z",
+   "stage": "reported",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOY0huVFlyTzVxVGd4dlFaVGJxVVBndHZzVU1BVENTR1ZmbjhXYlc5c2ZIaGJrcjZWUnlreUFRSy1NNFpHUHBmZ1EwdnNkT2V3NERCTXZwREg3c0JZSUt2ekNtTGhDUHd4U0dHcTUtTXBPSldrZE1GZnFQTmxhS20xMU1NMzRVa3ZWOERIQ0tKLVhvS2lVSkdJdVlwUQ?oc=5"
+  },
   {
    "id": "fc7e1952b287a261",
    "kind": "drowning-reported",
@@ -40,6 +73,17 @@
    "first_seen": "2026-12-26T01:26:27.467Z",
    "stage": "reported",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbjMtenlFQ2pfckdhN0lLeEE1TGZYWXpJaUFvbndEZUVlSWVQQXp5bXc3UExWbkx1VWc3eHZfcDY3bmpiT3dQWU5vUVQwZWoyX1FtbThvNkcwU1F5cDhtV2VUZjV2OXRoMmxKYnNoWmJRamd5V2N3ekR4WVZKMU9WZ0FTcjlFUnpUY19PU0ZmOUJKeldYXzJjWG90d2RMM28?oc=5"
+  },
+  {
+   "id": "e1c3cdb078ef4b88",
+   "kind": "drowning-reported",
+   "source": "bing-news",
+   "source_kind": "press",
+   "region": "World",
+   "published": "2026-12-25T22:06:00.000Z",
+   "first_seen": "2026-12-26T06:34:05.368Z",
+   "stage": "reported",
+   "link": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b2f5fe452754e0f916f6d948ea4e270&url=https%3A%2F%2Fwww.sbs.com.au%2Fnews%2Fpodcast-episode%2Fanother-christmas-beach-tragedy-morning-news-bulletin-26-december-2026%2Fscvdc3c8d&c=11029380777320590885&mkt=en-us"
   },
   {
    "id": "bd9bfc86886de9a8",
@@ -634,50 +678,6 @@
    "first_seen": "2026-12-23T23:17:17.550Z",
    "stage": "reported",
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbDZZb1c0MTZlWlV4ZDIwOE9Yd3NSV1dST2VDVDFhekwwWmJDd3c2YzNOTkNEcUNyS1VJcEhDb0VpQkgtS283S095S1dMS1RZM19uanFvQzc4UWdqeUJYcUNyRWQwdmdKZnRtMnM2N1JrQmtxcENpSlpxbkVremh5UV9oS1NDUHZCWXdkc2x5OXFrUGNKNHFrNUNza0VaMm9vNDRVR0dlZkxlSHFuUHVnUVpya29fWm5VaHZfOTVhMUxZQQ?oc=5"
-  },
-  {
-   "id": "919a9a148fdddb9c",
-   "kind": "drowning-reported",
-   "source": "gnews-us",
-   "source_kind": "press",
-   "region": "United States",
-   "published": "2026-12-23T19:10:30.000Z",
-   "first_seen": "2026-12-23T23:17:17.550Z",
-   "stage": "reported",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMnJlQVg3NFBfV3g1dUxKbHFsN0FGcld3cmlDdEJMb3N6bDZlN3NMbmlLRUw4OHNyLXhfSUtnVk16VTFaN0dXNDZlanlrREZOaFBfVkYtTlRBVjFHVkx1SG5kRUtkc3JNUk1GNmFkV21oT3hrR3BKRThNVG9pWWVjbXJvNE1TQWVOeTYwVFV1ZkNsZWhLUG9HMWY3eWYweG5vaWVLVmptRXZ5U1JBZzdfU1pZd9IByAFBVV95cUxNVjhKcDU1NkFfOW5tQ01WX2V6a0s4d1FkMW9PMzM3TlN6VDJmN3J0b0JrWHVKeHFmS0l2LUFJZEIzakpWZzZIbmlvZUFVQm9oTEgyMWZEekxWeVptTXdxXzFnMDk4UkpXNk56NHpYTVE4MEhKUkRPQlhvMzdWT1JSTGNvbGhYYnk4aEhGRWVESG5NaEU3b2VzcXM1YTY0c2JoeHladk9haVFqczd3alhIaGszcV9UT1hmem5qWWk3aGVrZkQ1MmlNQQ?oc=5"
-  },
-  {
-   "id": "726409d36638567c",
-   "kind": "drowning-reported",
-   "source": "gnews-us",
-   "source_kind": "press",
-   "region": "United States",
-   "published": "2026-12-23T18:41:07.000Z",
-   "first_seen": "2026-12-23T23:17:17.550Z",
-   "stage": "reported",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNMWN2TnhxejVjWEhtM1Y0MDZaYzNwMFpuTU9HQmxINGUyVzNkb2lTYzlkVGk1NHNqY0pfN0ZVZ1BEVGRyQUpvZ19pWmxKRlRqVFY2WXdveklTMTZmejdHOTB6SWtfV0YyWnktdUdEVXRkZzVjaC1MOC1xUmJsbU45a3Nnam9pcV9QV1dUT3hqaG1BM2RfTXEtS0h5RExvemJhd05xZk1CM2hidy1OQmhRN2lnWlNkSU10a2xUODhScTlwN2J60gHKAUFVX3lxTE5qYUM2MVk0djM1WURFMHIxMFRNZFoxWmdmSmF0aTQyRUJkRFZ0LTNzTGVvYXN3ckpucmhoaFhuY1Q3LUpNVHZHOXVpalc5Z3VEYzZ3UVZyTnJ5Rm01dTlKaS1Pc2FPU3NfbFZsdVJkR0E0SUdCNXZpODBVblVsTWxQRUdET2FrU3Y2RTBfekFZZXlwVFVjN2VNbUhUVGNZbmxHMXZLY1JGbEpWc21zTUl1czVZMDJLM0VsaFk0LS1tZVVMa0Q4ZDBpR2c?oc=5"
-  },
-  {
-   "id": "509baabd8877a912",
-   "kind": "drowning-reported",
-   "source": "gnews-us",
-   "source_kind": "press",
-   "region": "United States",
-   "published": "2026-12-23T18:30:32.000Z",
-   "first_seen": "2026-12-23T23:17:17.550Z",
-   "stage": "reported",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOa1Ytbm5DZmt1d0pXNGlZRTRsWm4xRmNnLVlzSjdRenhuWURBenFpc0otb1dGVGNSVTZGSTVKLUpUUXl0d1ZjYWlabGkyQW5VWjhQUXdpYm5kdzh5bUdLUkhKYWVWZzgtV3REaHlFc3dVa29NZzI2OTZyTHRBVkthRVJBMzNJX2hlcXlfUmdxc1dxcy1nSG02UjR0N3gtUmpjTjZNV05QZ3NHMEJnVkJhR3BaWQ?oc=5"
-  },
-  {
-   "id": "26632fae8ebe856f",
-   "kind": "capsize",
-   "source": "gnews-us",
-   "source_kind": "press",
-   "region": "United States",
-   "published": "2026-12-23T17:53:05.000Z",
-   "first_seen": "2026-12-23T17:59:08.651Z",
-   "stage": "reported",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORFlQckVWMDB6ZGJ4a2lNcVZqdXlRU0N3MGQ4a0U3Z2NTbXE4WHVXNlMxYUh2SnVsMVB2djdrUmQyejhSaHRKUjBXTFZ2OC1lQjRDaEJudmVTbHdXVTlUVHQ4UWlfaGh4QVM2ay1fU0k3MUY0UmFzN0NlVE9tbVBObWNlajZ5YkZHY1hJX0h4Mjl0SDQ?oc=5"
   }
  ]
 }
