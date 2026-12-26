@@ -1,9 +1,9 @@
 {
  "schema": "lifesavinglab.watch.feed.v1",
- "generated": "2026-12-26T03:28:01.612Z",
+ "generated": "2026-12-26T04:27:47.484Z",
  "note": "Reports found by the watch and not yet read by a person, newest first. A report is not a count. No headline text and no names are stored; follow the link to read it.",
  "counts": {
-  "reported": 3278,
+  "reported": 3279,
   "read": 0,
   "row-written": 0,
   "matched": 0,
@@ -339,6 +339,17 @@
    "link": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b2e0eb779804443a5666f78cf691c90&url=https%3A%2F%2Fwww.sbs.com.au%2Fnews%2Fpodcast-episode%2Fsad-end-to-search-for-missing-tasmanian-boaters-evening-news-bulletin-25-december-2026%2Fvvquk2fhf&c=6143761643050930952&mkt=en-us"
   },
   {
+   "id": "f898016d94c2dca2",
+   "kind": "drowning-reported",
+   "source": "gnews-us",
+   "source_kind": "press",
+   "region": "United States",
+   "published": "2026-12-24T20:31:21.000Z",
+   "first_seen": "2026-12-26T04:27:47.484Z",
+   "stage": "reported",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWHd2cHQtWXhhUzNZZWRyTHRPLWVKUDB3azdjTWVuWnpKSnVPMTBtZm8xYkNlVGNjU0szX1pkakZMSDVOTWFmU1dxMndTVWFmckRNQmVtS19qOGdLc2wzMGNZaDZiR2xBdXlaWEhvR3lsamFnOXZ3amNRUXhkRjB2aQ?oc=5"
+  },
+  {
    "id": "e5f84636723e985d",
    "kind": "drowning-reported",
    "source": "gnews-us",
@@ -667,17 +678,6 @@
    "first_seen": "2026-12-23T23:17:17.550Z",
    "stage": "reported",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWUhhSkZsd2dmZDlRNnN6Q1dFeGJieE5JcTZiMTAwaUtnTE40c1gxRTdaWjAyS1RlSUpDVERxaUJqMFZLWGtkY01tRGxGT09wbWtTTjVaWkFlUF91aEdrNjVYQmQ3RWlWNG5mYkZQS2RqdUVkYm9QXzRXVTB5S2dzVnBVc1F3WklzNVJjNFg3OTc2Y0c0bGxr?oc=5"
-  },
-  {
-   "id": "b61382cc61423e62",
-   "kind": "rescue",
-   "source": "bing-news",
-   "source_kind": "press",
-   "region": "World",
-   "published": "2026-12-23T17:41:00.000Z",
-   "first_seen": "2026-12-24T11:44:31.818Z",
-   "stage": "reported",
-   "link": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b2d05a7a2d3485b8ba1a4caa6a30f7c&url=https%3A%2F%2Fwww.cbsnews.com%2Fmiami%2Fnews%2Fvideo-florida-everglades-airboat-capsizes-boaters-rescued-broward%2F&c=11029484659171934337&mkt=en-us"
   }
  ]
 }
