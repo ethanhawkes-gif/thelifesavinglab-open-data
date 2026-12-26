@@ -1,9 +1,9 @@
 {
  "schema": "lifesavinglab.watch.feed.v1",
- "generated": "2026-12-26T09:26:43.145Z",
+ "generated": "2026-12-26T10:26:49.360Z",
  "note": "Reports found by the watch and not yet read by a person, newest first. A report is not a count. No headline text and no names are stored; follow the link to read it.",
  "counts": {
-  "reported": 3289,
+  "reported": 3292,
   "read": 0,
   "row-written": 0,
   "matched": 0,
@@ -40,6 +40,17 @@
    "first_seen": "2026-12-26T09:26:43.145Z",
    "stage": "reported",
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1SYW1FRGlOVU5wc3BkMXl2cnUtaGZtUVRaM0w5RWFFUmNPaXpGQWNvWXZmSlhWa3BkNWZvYlJrNjhWWWZUSm85dHVvbnoyZEhYVGxwT19kWTJ2Rlk3Xy15SHdraXdUTnFuWFJCTVE3c3RNUQ?oc=5"
+  },
+  {
+   "id": "ae7de9868823ff46",
+   "kind": "drowning-reported",
+   "source": "gnews-us",
+   "source_kind": "press",
+   "region": "United States",
+   "published": "2026-12-26T07:08:08.000Z",
+   "first_seen": "2026-12-26T10:26:49.360Z",
+   "stage": "reported",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOREVCMjlIZFpvczBwMUdxSXl1VU5hcXlTVkZJcDN5UkVHZWVLRUllUC1Yek1rWjRld1BnaENMNWhZdjNxX0FFOUNjRzR5aF8xNFgxTXJqZDE1d01xMkczTl9LRnNRMUVZNzFVU3BzRngtRGZPMXVaaDBTTk9hZmFFblBObW1PbzJfbHRkY1R5MHFXOUlqLXU4RENSUVZZalNRakFsWGVSajJmUFMtOGRyOFd4X2tQU1dFTWdQTGZDeFJrTEl4c3RKbUtTRUEwRTJC?oc=5"
   },
   {
    "id": "c56a9886fdce4181",
@@ -84,6 +95,17 @@
    "first_seen": "2026-12-26T07:26:22.096Z",
    "stage": "reported",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBmaWVWWW1Nd0NzR3BkcmFnLXY0Y3h5SlRTTzZkVVY2b0p4RF9YbDYwYVRRWTcxbGQydnF1THBNaHVLNWg2ZTY1X1RlSEpoc1htVmh3dTBEUHdXeVlXMWE3Q1ByTTVQWXZLcWVrMA?oc=5"
+  },
+  {
+   "id": "536421496ab8668a",
+   "kind": "search-underway",
+   "source": "gnews-us",
+   "source_kind": "press",
+   "region": "United States",
+   "published": "2026-12-26T03:15:00.000Z",
+   "first_seen": "2026-12-26T10:26:49.360Z",
+   "stage": "reported",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPd3g1dlNkQW12NnBtRlVFMVF4UlpGYm1JeUxsaHJlYjJGNTl4LVhnNmhnUkhLUHhtVDI4Q2VSYXZ4dFJONGtfRzJfWXZER0RFcU03YnNlY1RKRURFS2NBU0ZrSFN3aWUxNDNBMTNPaThUYXdQZmhOdTNERzZrc0hKeXVUZWQwcG1JRllPejczNEpyR2VzbXlVR1oxaWthZXFXQUgyRnF5aG5FTW9XTjdIR3M5cktSRmFOT3paeFJCOA?oc=5"
   },
   {
    "id": "fc7e1952b287a261",
@@ -656,28 +678,6 @@
    "first_seen": "2026-12-24T03:29:55.815Z",
    "stage": "reported",
    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB4ZHlTZVFTT0ZkTWc2eDloekVuelRtOHRUdnQ4TkplQjMzZjEwdF9PU2RSVGk5d0w3R0w2N0JEUHJmbGYwYzlNNHVqUWJZLTF5cG1EYkVRTk5UbWpEdk5vYjZuRV94V2xhVUtCYTB2eUpqbDJFam5aQTFLRGJqUQ?oc=5"
-  },
-  {
-   "id": "c7e9c5ef6658d041",
-   "kind": "drowning-reported",
-   "source": "gnews-us",
-   "source_kind": "press",
-   "region": "United States",
-   "published": "2026-12-23T21:37:35.000Z",
-   "first_seen": "2026-12-23T23:17:17.550Z",
-   "stage": "reported",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNRDZKTTk2NGVFZDhzbWJMM3lBSmdXSm9pWWVwWlozVmV1a09JLUhEcEZmRWVQNUJPYVE5N081SzRjQjNXRmJXanJZTklTRHRwc0FPSXBCbE01VEFlM2JGQTYtMW1EN09ZdVlfa08ta05IbGRXVW9KX0p4SlFHVFdJSUxCc3NGUHFZM3lqbHVHcHE5N2llVWZDcVN0QUxlSkQxT1BwZGF2VlYzdXdobU9sSUhmUlBOVUdjb29oSkJjSDZFdVVncTl6aFRTa1dfcDJzTm5qeUx4bk1tUmdQS2llYVVnUXJuQUtQRXM00gH_AUFVX3lxTE8xUTYwbGdVd1pJZWtueFpGUlZuaUJyODB4R1VDTWtZVEJlUEhWdGVnS2ZBMzdSUmZ1cm01TlFFcTVJeDJLRGJuNWNjVFhVU3JuZHZnQVBwanU4OTZnNXpuV0xoQlNxYXZUS2hic0RRRWk5cGZydXNKVzBGSDFJYTB0eHJUQkFkWWtPZnpqTUg4emN3NjBNUGZuc0NzQmxmalZpVlJ6QzVoUW1OX2NBRmZtQjhVYUlTVzJBSWhLci1ETzYzdmEzVEZUM1JmanppTFQzaWNEbWdlSnd5ZlRXT2x4dmpZVm5lUnptblYxSXdGMmZpenRzRjhoVmx3SldlNA?oc=5"
-  },
-  {
-   "id": "0332c7d2ad1c713c",
-   "kind": "drowning-reported",
-   "source": "gnews-us",
-   "source_kind": "press",
-   "region": "United States",
-   "published": "2026-12-23T21:37:35.000Z",
-   "first_seen": "2026-12-24T18:58:58.403Z",
-   "stage": "reported",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNLThlTm5kWENGbUV5amlWMkxlQllmeFJWalM1OVF4ZENYWFZpMUV5Tk1VcHIxSVQtdmx6cGxqYzA4aTJxX3M4V2JfcnlXSjRMYzltYlZraEJCeG8tUVhNdzlYVW1YT2lFOUMyR3VKLW1uMG9GaW5HTnhraXJNWEQ0Zk5aWEpBQl9Gd1dENnp2X3VQekd4N1Nveno2cTNiV0c0dnpJZk92NGtaRGc2NDd5MjQ4Vkhwc1lUNVJTazhjNUlhV0daaXVjeXUybXgzSFp3NWFVQ21aS0wyWWhtc1lV?oc=5"
   }
  ]
 }
