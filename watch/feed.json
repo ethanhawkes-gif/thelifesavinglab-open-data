@@ -1,9 +1,9 @@
 {
  "schema": "lifesavinglab.watch.feed.v1",
- "generated": "2026-12-26T17:26:39.605Z",
+ "generated": "2026-12-26T18:27:09.079Z",
  "note": "Reports found by the watch and not yet read by a person, newest first. A report is not a count. No headline text and no names are stored; follow the link to read it.",
  "counts": {
-  "reported": 3301,
+  "reported": 3302,
   "read": 0,
   "row-written": 0,
   "matched": 0,
@@ -51,6 +51,17 @@
    "first_seen": "2026-12-26T14:26:27.269Z",
    "stage": "reported",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbDlmRnRHZFBGOXVSTmVDSFNEOUkzdjV5WkxmT0xKaHVyaUJJTURnQXVhbExqZGNoRV9hc2hQNzc3cHdLWkZBcS1lQnJMd1UwTkptWHZjU2cwdEthallTQkpTREs3cWVFWk85X3NhR09sYzlVR3EtTmFTU2FpRmd4UndscV9jSHgwNFhXd3YxX1lBX3IxWFFsYmtURVJYVURqSFU5eg?oc=5"
+  },
+  {
+   "id": "38b9eb93bab787c4",
+   "kind": "drowning-reported",
+   "source": "gnews-us",
+   "source_kind": "press",
+   "region": "United States",
+   "published": "2026-12-26T12:20:00.000Z",
+   "first_seen": "2026-12-26T18:27:09.079Z",
+   "stage": "reported",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQOVEzUFpHaDJ3LW9JMjdnRDZGMjVaOFBxWkVkNFJKdUVXTlltS1VsTzd5ZXdhTlFBYWRfN21obHhiQ3BfWlpMa3B6YjM0djJQSUdHU3FKZjIzSWd4YUFyNU1BcUI5R0dMU0p0MHFqLXFXQzFielpGMlQ5aWJxZm94aVFtY2stZm96VGZXMDZrNmtINTlGc21jdTB0VVVUbzRpbnlTLUNCeTUwZWdEVWV1dVFib2ZxUzRBNUV1ZHc2dHZaN25ybExmVktuc3BrNGF2NVpnZ0l3czc1X1MtbkHSAd4BQVVfeXFMUEd1a2Jmd2RRSkEwUlp3UE44WXk3WFFFV0Ixd0NHWlM3blNCRW9Jdy1Nb2hIdHl4ZWJjOGZxRXlpd0I2QWZhQXhxNXl0dnlMT2ZTclA3UzhOczlaQUlJNzNOV3FBZFl2VV84Z1p6UmFjU0l4d2REekM4aV85Y2xiVDRDVFJQMklLeEpFYkdGb3hrZk5kbDF5RG82WUJuVWZPNnFMTGZQLVRQLU5BbDIwNDNVNFZvc2w0NGVOc1VFVVVYdkotSjBnMGxUMDZBbDBGZ1c1cjU2QWxXaDFGM2tB?oc=5"
   },
   {
    "id": "4eba62f9b7e462a7",
@@ -667,17 +678,6 @@
    "first_seen": "2026-12-24T11:44:31.818Z",
    "stage": "reported",
    "link": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b2d05a7a2d3485b8ba1a4caa6a30f7c&url=https%3A%2F%2Fwww.jacarandafm.com%2Fnews%2Fnews%2Ftwo-children-drown-while-swimming-in-limpopo-river%2F&c=15783960689662916535&mkt=en-us"
-  },
-  {
-   "id": "f6bb1967ee8dc9ab",
-   "kind": "drowning-reported",
-   "source": "gnews-us",
-   "source_kind": "press",
-   "region": "United States",
-   "published": "2026-12-24T02:39:16.000Z",
-   "first_seen": "2026-12-24T03:29:55.815Z",
-   "stage": "reported",
-   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNTFNZZDdNVUZLQlFfVHBYVkVNeG55dFlYT1hUNHkwQjUyM2QxZGdqRXFrSWJ2eFY0MUVzbG1pRzFDVDBEY1NqUTRvRWN0d2FSeEdMNXJOaGQ3Z1FWczRrUU4tVTlNaUpzVmQtLWpIeHdMblc4Znp1bS15cGhfM1ZDNGx6UHVHN19LbGZIUTAwV01EV2w5TDVVS21XUk9SSzBTUGRaTDNCMTdpcUppSDNETmdSUVJjVFZRYmpHWTF3SzhsV3Nycl9CcElINlNSYTFaSnRTaDFpOTgwZ0R3bGFnVk1Kak1kS0ZUMDVCZ1FNeDFUNHplS2RKcjlRVVpaZTNtanpqVWJsVdIBjAJBVV95cUxQSUkwTmxDaExDR3lkUDJ4b3hLUzVYVmdLTVlPdXRhZWZpdk9mWEVOUm5JbmxHYmFScVJMZEZBZmx1MTBkQk1CNDh4OXBzMmN1dEFadmRfdVl2MTVsT3JZM3pKcVRGRXpNb1BkaXY3R3JFZTBRd21TNXgtSjY0RTFpb2lrQ3I0V1kyZm1kZHJZQmJsQ1pkaGhMUEYzZWdfSkFFYlp3dXROS2xVNF9FT1dNSlRiak51cFQ5UERIUk9NZGFJX254M1hVZ1lyWWNkcGJySUtLcDFxS1dCbUFpVHlCS3lwS2JZZm16anQ5OVBtazc2WXFjLWZscmpfNzVKeGNpQmsxRThEdkRfUkJo?oc=5"
   }
  ]
 }
