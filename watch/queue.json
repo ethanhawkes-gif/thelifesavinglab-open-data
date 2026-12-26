@@ -1,8 +1,8 @@
 {
  "schema": "lifesavinglab.watch.queue.v1",
- "generated": "2026-12-25T23:26:29.129Z",
+ "generated": "2026-12-26T00:41:02.466Z",
  "counts": {
-  "reported": 3275,
+  "reported": 3276,
   "read": 0,
   "row-written": 0,
   "matched": 0,
@@ -22,6 +22,20 @@
    "first_seen": "2026-12-25T21:26:27.000Z",
    "stage": "reported",
    "title_sha256": "548a6eb44486131b4d64c2df7ddf2eca0bce68c12231bf8704d2e8102cee4c8f",
+   "held": null,
+   "note": null
+  },
+  {
+   "id": "37528200ecde9a41",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTTZxRXRVMDNKQlRVUEF5cV9vcG5LeGc4LTVoWlY0aERPNUhzVnNIeVRwU244YTVGTXgydE5RMUFkZThBRVpjRXJ6bFluaEtyTXNNaE1zVmV0MTdIQjhWQy0ya1dMc0V0OXJ6dWxDdlJPRnJlckwyelpNVExFajJFcjBRZ210b0h4V1lhQ1AyclFya3FwQWc?oc=5",
+   "source": "gnews-us",
+   "source_kind": "press",
+   "region": "United States",
+   "kind": "rescue",
+   "published": "2026-12-25T18:20:14.000Z",
+   "first_seen": "2026-12-26T00:41:02.466Z",
+   "stage": "reported",
+   "title_sha256": "642332f7fe70e0d32ea2a05a6d2aa4a8c30f00a16a108640bce8f99cdb57dccd",
    "held": null,
    "note": null
   },
@@ -45944,6 +45958,40 @@
  ],
  "runs": [
   {
+   "at": "2026-12-26T00:41:02.466Z",
+   "sources": {
+    "rnli-news": {
+     "ok": false,
+     "error": "HTTP 403"
+    },
+    "uscg-d7-govdelivery": {
+     "ok": true,
+     "items": 100,
+     "matched": 29,
+     "added": 0
+    },
+    "gnews-us": {
+     "ok": true,
+     "items": 100,
+     "matched": 96,
+     "added": 2
+    },
+    "gnews-world": {
+     "ok": true,
+     "items": 100,
+     "matched": 92,
+     "added": 6
+    },
+    "bing-news": {
+     "ok": true,
+     "items": 0,
+     "matched": 0,
+     "added": 0
+    }
+   },
+   "added": 8
+  },
+  {
    "at": "2026-12-25T23:26:29.129Z",
    "sources": {
     "rnli-news": {
@@ -51608,40 +51656,6 @@
     }
    },
    "added": 5
-  },
-  {
-   "at": "2026-11-07T02:02:14.519Z",
-   "sources": {
-    "rnli-news": {
-     "ok": false,
-     "error": "HTTP 403"
-    },
-    "uscg-d7-govdelivery": {
-     "ok": true,
-     "items": 100,
-     "matched": 34,
-     "added": 0
-    },
-    "gnews-us": {
-     "ok": true,
-     "items": 100,
-     "matched": 85,
-     "added": 8
-    },
-    "gnews-world": {
-     "ok": true,
-     "items": 58,
-     "matched": 47,
-     "added": 0
-    },
-    "bing-news": {
-     "ok": true,
-     "items": 0,
-     "matched": 0,
-     "added": 0
-    }
-   },
-   "added": 8
   }
  ]
 }
