@@ -1,9 +1,9 @@
 {
  "schema": "lifesavinglab.watch.feed.v1",
- "generated": "2026-12-27T19:26:41.227Z",
+ "generated": "2026-12-27T20:26:44.983Z",
  "note": "Reports found by the watch and not yet read by a person, newest first. A report is not a count. No headline text and no names are stored; follow the link to read it.",
  "counts": {
-  "reported": 3324,
+  "reported": 3325,
   "read": 0,
   "row-written": 0,
   "matched": 0,
@@ -19,6 +19,17 @@
   "bing-news": "ok"
  },
  "items": [
+  {
+   "id": "9d7918db95b9102a",
+   "kind": "drowning-reported",
+   "source": "gnews-us",
+   "source_kind": "press",
+   "region": "United States",
+   "published": "2026-12-27T20:10:48.000Z",
+   "first_seen": "2026-12-27T20:26:44.983Z",
+   "stage": "reported",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTnZNZVM0TnNEZUxCaTEzajdSUzkwR2FQWmRDWjlPYUtWc0FQdmFfR3NXOERyRDhWOWgzLWhyNUdsNzhHVjJIV0lsOUlleC1LN1B2YUgtVDVkWEpkQ2JXMTBUNG42RkptcXVQZHhPdUllZUhDRjRIVHRoa1dYQzhwNW9IalBTMjV2U0ZBNDhlTnlPYkk0Rl9zQWIyTDBEVTFR?oc=5"
+  },
   {
    "id": "1d04572184f5a826",
    "kind": "rescue",
@@ -667,17 +678,6 @@
    "first_seen": "2026-12-26T12:29:36.763Z",
    "stage": "reported",
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdGZKcUtQYTBMLURQM3FlRVQ0MXgyanhPNjFaWERPaUF5WGpFN0Z3OFZtZkd4N0hvUXloUHNicU9KYmpVUk9razBBS0x6WGFQM09JQUZRU2NUdmY2ZWs5ZEh5Qmd6cFdwaVp5UExsdFlRVTNoOGVSeExOWFJjRkZzQ2o5MW1WbUhndHVHSXFMbW1RcUpVTDVhbkYxUG0?oc=5"
-  },
-  {
-   "id": "56900c22870c783c",
-   "kind": "drowning-reported",
-   "source": "gnews-us",
-   "source_kind": "press",
-   "region": "United States",
-   "published": "2026-12-25T01:57:46.000Z",
-   "first_seen": "2026-12-25T03:29:53.103Z",
-   "stage": "reported",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSDBfNUdTdmFiUHQzZm1la01zVjVURUxDUXZzYU94T2xuM0Iyc0tOU3NkS2hjWXVBUG9JN0xnZVE2TkI5MlRGQmlMcmdxZFV4VFlFVU9LeFMxVmZHSHhuVjV0eHlQMS1pVktjZm0tX3NkdS1MbFZCeXBGLWZ0YUJOVjBXTmNEWjA3bUVUSkxoM3czbWZFMWNNcmNFUENpekRkMWFOU0tIZUFoRjRIUEHSAbMBQVVfeXFMUGxRc00tOWk4bFBfUlkxcU1aMmIxS21lZ05aT0EtQkF6RVQzLU42YjZjYkFKM3A1NmNpSFNaSWU0VlBzTGUzdFV0LVBVUUtwM3JlcTVVUnIxU1VDLWVmOG9DdEs4Z21EaGtRUXBueDRpeFM1bW1MckZ5S2pnNHh6a1ZEQkRfRmdGellQUmh0SFBCUWVIR3VNSHZ3UUNpZGVndk9EcEloaDdVWUhiVkdxY0tpdGs?oc=5"
   }
  ]
 }
