@@ -1,9 +1,9 @@
 {
  "schema": "lifesavinglab.watch.feed.v1",
- "generated": "2026-12-27T09:26:22.248Z",
+ "generated": "2026-12-27T10:26:33.664Z",
  "note": "Reports found by the watch and not yet read by a person, newest first. A report is not a count. No headline text and no names are stored; follow the link to read it.",
  "counts": {
-  "reported": 3313,
+  "reported": 3314,
   "read": 0,
   "row-written": 0,
   "matched": 0,
@@ -19,6 +19,17 @@
   "bing-news": "ok"
  },
  "items": [
+  {
+   "id": "34c0aea015d4283e",
+   "kind": "drowning-reported",
+   "source": "gnews-us",
+   "source_kind": "press",
+   "region": "United States",
+   "published": "2026-12-27T09:56:00.000Z",
+   "first_seen": "2026-12-27T10:26:33.664Z",
+   "stage": "reported",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVVVpYWd4WU0zTVVMd0lLUW1DYjZiNU1UTWFOR3gtNWotUWtpZ3RYanlVNXVraVRjRnhocGtKQ3NsMGJtSDJBZzlpQ0ctYXV0VVJPd19qNGJIZ1VlOFZIcE5TaExQak8xeXpyVEFxNk9kYnM1enFQekV6Uzh0UUM2VDVfdG5zb1VPRDVKLTBocXlRaGNJWXpOQnNKV0hrNi10azdWMy1MZ9IBrgFBVV95cUxNZTJqYk0wSzNpMXpfMHhNNUpQS2M3RmM1dTd1MzBPMEJPOWZTUnhmNmFUTG1sRDIzRGZ0RG9PQUw5WXZ5UGwtM3Q0RXB1RUR4cWJFOXRSSU9NT1l4YnBuZXlEVXlQLUdHZFhjQ290QUdHc2xPOWNRczdkU3dzLVEydlNBLUtCenpaTGRmQzRmNzAxUGtZWVNfOTFscTVGWG5MV1BPbjhZVG0wTFdtbUE?oc=5"
+  },
   {
    "id": "e5275f7a1371c6ff",
    "kind": "drowning-reported",
@@ -667,17 +678,6 @@
    "first_seen": "2026-12-25T06:35:28.672Z",
    "stage": "reported",
    "link": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b2e0eb779804443a5666f78cf691c90&url=https%3A%2F%2Fwww.sbs.com.au%2Fnews%2Fpodcast-episode%2Fsad-end-to-search-for-missing-tasmanian-boaters-evening-news-bulletin-25-december-2026%2Fvvquk2fhf&c=6143761643050930952&mkt=en-us"
-  },
-  {
-   "id": "f898016d94c2dca2",
-   "kind": "drowning-reported",
-   "source": "gnews-us",
-   "source_kind": "press",
-   "region": "United States",
-   "published": "2026-12-24T20:31:21.000Z",
-   "first_seen": "2026-12-26T04:27:47.484Z",
-   "stage": "reported",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWHd2cHQtWXhhUzNZZWRyTHRPLWVKUDB3azdjTWVuWnpKSnVPMTBtZm8xYkNlVGNjU0szX1pkakZMSDVOTWFmU1dxMndTVWFmckRNQmVtS19qOGdLc2wzMGNZaDZiR2xBdXlaWEhvR3lsamFnOXZ3amNRUXhkRjB2aQ?oc=5"
   }
  ]
 }
