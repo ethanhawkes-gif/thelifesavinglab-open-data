@@ -1,9 +1,9 @@
 {
  "schema": "lifesavinglab.watch.feed.v1",
- "generated": "2026-12-27T06:33:19.863Z",
+ "generated": "2026-12-27T07:26:43.543Z",
  "note": "Reports found by the watch and not yet read by a person, newest first. A report is not a count. No headline text and no names are stored; follow the link to read it.",
  "counts": {
-  "reported": 3306,
+  "reported": 3310,
   "read": 0,
   "row-written": 0,
   "matched": 0,
@@ -19,6 +19,50 @@
   "bing-news": "ok"
  },
  "items": [
+  {
+   "id": "e47a9a2c3043c9e0",
+   "kind": "drowning-reported",
+   "source": "gnews-us",
+   "source_kind": "press",
+   "region": "United States",
+   "published": "2026-12-27T07:20:02.000Z",
+   "first_seen": "2026-12-27T07:26:43.543Z",
+   "stage": "reported",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMEIzZVA5Uy1wNDQ2UHlneTdYT2l5UEZTaHlVZUxMUk9HVHdBVjVKUUM2eVVnamZhLTcwNW03WEhuTlh2S3dEYUN2ODI5bndLWkNHLWtlYU15OEhlM3QtZWdnTnZGM3B0b1Rsd1NodDBuel9pTDhIZ2QySkZfQ1FEOW9PRkdDOGlqWVNZOTRkSWt5NFNrWUVuS3RUd0NCM3FPRlRBUnZUQTNGTXp5c1J4ZW930gG3AUFVX3lxTE9vVDhKekVwYUdxOGtMc1BtSGQydVd4QmFqeHNJUTl2ZWp2U3FTTENVMTBVSzJXZVJ0LVpPa1REcm8zUFdCVzdpQlhkSmNFdzFEMGNBRFpRMW5rVWlfM3hqSEZiWGJ6WWFiZXo1NDN4UnJuZENZb1oxMUlMOF9nbU5QR2I0MVJRRWUwV1l3Sms1UzNGV0R6cUstZC1aMnJkNUR2NFI5X1RKdzdnMGNXWDVYUW4yQ3EtOA?oc=5"
+  },
+  {
+   "id": "6c1831f54f5e1276",
+   "kind": "drowning-reported",
+   "source": "gnews-us",
+   "source_kind": "press",
+   "region": "United States",
+   "published": "2026-12-27T07:17:17.000Z",
+   "first_seen": "2026-12-27T07:26:43.543Z",
+   "stage": "reported",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVTktUmNtYU15aXJ1SWlkdF9LZFlJTmo0TkhFSVBwQ2ozVWh2M0FJS1g1N2V6MlpCQjhOZzg3dU5qUGVzZ2RzeHlwUm5FYzZ2UjgyYTdiOGpNbVhQdDZxcDFUNll0ZkNTcVhRVkVib3YyY0Q0MXVYZnhqbV9CU0FVRzRVS2d5NE9vYVpYYjk1RQ?oc=5"
+  },
+  {
+   "id": "e9a7e45523b16acd",
+   "kind": "drowning-reported",
+   "source": "gnews-us",
+   "source_kind": "press",
+   "region": "United States",
+   "published": "2026-12-27T06:43:00.000Z",
+   "first_seen": "2026-12-27T07:26:43.543Z",
+   "stage": "reported",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTEVjbGFlUzljSFR1QXhaYjJTOWU5YmNnalFpb0JzX25oLXJhMmtFazZjdk5HNGpxbTdEd2Nub1NyMmljWmdGTloxRTh6TnZXWk9sT2M3ci1Ba1BUbGNZYzNKNUdYdi1pMlJpY1I4UlBkWGt5QnNzQWpKUVdKd1dQazFZdHZaWmZPMmVReTlQMGhFZ1Z4bk02UVZ3?oc=5"
+  },
+  {
+   "id": "7cb695aa176bacf2",
+   "kind": "drowning-reported",
+   "source": "gnews-us",
+   "source_kind": "press",
+   "region": "United States",
+   "published": "2026-12-27T06:08:57.000Z",
+   "first_seen": "2026-12-27T07:26:43.543Z",
+   "stage": "reported",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPU1RwMmt3bWQxWVNZSmFIa1RweThKUF9TYWUteThrVzl0THhnRzJSX0wtMmYxN0RiUmxfYlpmM3NCc0t5SVZLU1RQcnBCVWlyb2kzLVJGaVprcjRnLUdsNGJKaUFEVHd2cjZidHczMlFOQjdaTktVMkNUWlhzVEdITVp0Zy04NEtfSktLV3hLTXJYMzdfandDV3lFc1FRamZ1ZldyVGVRb3dYS3dIcUdVR214eUlGR1hQbHFkcXo5bkc0eVEz0gHKAUFVX3lxTFBDeHhTejJlcDVvWmR0YmI0ZmtfeFIyR2xjZ0xnTTg5c1lHMG5KcHppaDJ0LWtlVHZKUHd0LWhrYUxrenZKcnJudXdlbElIYzQ1MGNhV3FPdmRwcnVTN1czQUd1czJRWmlCVFY4bjVFVE9RdjRSeUNVYVNHNWxFOTFGM3pOejVRc2p3UG5BV2lxLS03Zi1XSGJ5dFB4RGsyQUJ2Z1dhY3ZpQ1lwbTQwSmVHNXRaY2xINmQxbTJtUUJVaVdNVUJCdjBncWc?oc=5"
+  },
   {
    "id": "82feb73d39bf61d0",
    "kind": "drowning-reported",
@@ -634,50 +678,6 @@
    "first_seen": "2026-12-24T18:58:58.403Z",
    "stage": "reported",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQzRDVFBSNGZaYWFURWtZejhVLTdoRlQ0NlVpZzZpeHV6SVN2OEdaR3dDaUZ2NGI4SExxdXdOYVZjMFFQakZVcGxFUDJ2cXF4dC1TWUt3a056dFhjTlR2YUo2ZDRTdU4zZzJoNVdIYkI3ZU1pam1semtETG1PdldhbHZ2TVM5OXFBWHJlZXdJSzU4TThtS0tSd0Z3bHJ5SnZLY3N1UQ?oc=5"
-  },
-  {
-   "id": "97d85dfc0ffdb94e",
-   "kind": "drowning-reported",
-   "source": "gnews-us",
-   "source_kind": "press",
-   "region": "United States",
-   "published": "2026-12-24T17:22:49.000Z",
-   "first_seen": "2026-12-24T18:58:58.403Z",
-   "stage": "reported",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE54R2RPZi1Ja01WUll2V1duWktxQy12S1FjaERsZVdaVmdGeERvSnRKV0FuZzNjY1JoTDZNbUJ6R3h6TEtlVjVWNUhNVDhieDQ?oc=5"
-  },
-  {
-   "id": "ebbcd2f3a5e0b1af",
-   "kind": "capsize",
-   "source": "gnews-us",
-   "source_kind": "press",
-   "region": "United States",
-   "published": "2026-12-24T16:38:15.000Z",
-   "first_seen": "2026-12-24T18:58:58.403Z",
-   "stage": "reported",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMFp5Wkg3QWl1VWkwNUpPR0xBOC1VNzU2UHAxdU9GMzBPUjNacFg2dUdKQm82YWx1TDdEU2JucW1lN29GODJQQjVsN3BiWC1ENEIzSUp6OXdnRWtqbHVVbURocFV1cnNWOEpQb0tSUVRuRlpIUUk2YWMwNGkwMEl0akRJM2VQcFQwcThSeEZGZERNRXhuSHpGZnJ4TGxDTG03UmE0a3c1cy03SkRtVG9uVzRwaGcxN1B0ZUdhcWdHU2hfZWl1VjNJUmlQdGE?oc=5"
-  },
-  {
-   "id": "c4d7995064c119db",
-   "kind": "drowning-reported",
-   "source": "gnews-us",
-   "source_kind": "press",
-   "region": "United States",
-   "published": "2026-12-24T16:02:23.000Z",
-   "first_seen": "2026-12-24T18:58:58.403Z",
-   "stage": "reported",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObkktZjRCWTQxVUY2WDdzYkpiV2o2U0xqLVV3R25NczVoYW5felVyYjBjU05MT3UwekN6cEE2Q3EwV0c4a08welB3VmlxNjh3RTR2ZDIybkxqbzZ6dHhOWEZOelA3dlJkT3dpNWFubUVBQ3RkemhTdFRLUFkxMGtnZ0s2bGdjTUVVYzVrZlltOHRLbUJzdWNEaUdMQU1hcXQtQlE?oc=5"
-  },
-  {
-   "id": "254abaf0fbda1845",
-   "kind": "flood",
-   "source": "bing-news",
-   "source_kind": "press",
-   "region": "World",
-   "published": "2026-12-24T13:51:00.000Z",
-   "first_seen": "2026-12-24T22:26:45.596Z",
-   "stage": "reported",
-   "link": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b2d9c2d1737489fb1da567e90baf2c6&url=https%3A%2F%2Fwww.reuters.com%2Fworld%2Fafrica%2Ffloods-kill-115-congos-capital-this-week-health-ministry-report-shows-2026-12-24%2F&c=5746474044668114967&mkt=en-us"
   }
  ]
 }
