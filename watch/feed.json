@@ -1,9 +1,9 @@
 {
  "schema": "lifesavinglab.watch.feed.v1",
- "generated": "2026-12-27T14:26:22.706Z",
+ "generated": "2026-12-27T15:26:30.232Z",
  "note": "Reports found by the watch and not yet read by a person, newest first. A report is not a count. No headline text and no names are stored; follow the link to read it.",
  "counts": {
-  "reported": 3317,
+  "reported": 3318,
   "read": 0,
   "row-written": 0,
   "matched": 0,
@@ -19,6 +19,17 @@
   "bing-news": "ok"
  },
  "items": [
+  {
+   "id": "93bc0de059136c5e",
+   "kind": "drowning-reported",
+   "source": "gnews-us",
+   "source_kind": "press",
+   "region": "United States",
+   "published": "2026-12-27T14:52:48.000Z",
+   "first_seen": "2026-12-27T15:26:30.232Z",
+   "stage": "reported",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQTTJCc3EtQW0tNXdqcFJVaEMxUmd3M0ZILUwxODZDeEY3YjNzZjBjMl8tWWpYaEtGY1duMVg0RmJDT2RtckhWZVNZeG9JMUZ2TlJ5ZTZvcWNkSUlWS2tRemhKM1Z3R180VnQwNlZISVQxa3Rzend4NEV0ck9wbHFDeEc3QUtfZnA2Wm9vUVVPbnJnUlowZDZHUXl6ZGM5cXdjaS1JY3c3RVR1dVYycTBldjBpV2NzOHgzZjVqMWpTbnZlRDR2cXIxUEpqcWw3S3M?oc=5"
+  },
   {
    "id": "1f22ce1a76a51d47",
    "kind": "drowning-reported",
@@ -667,17 +678,6 @@
    "first_seen": "2026-12-25T05:27:33.233Z",
    "stage": "reported",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9yMzFDYjgyUkNZWG02eUJoLTdmbzY3NnBFazZxZXVuNS1mZmdCZVZaamZtQWRsa1NBUS1td0pKV2JjeWJrQ0hjM1ZQWXQyeGZhVGtJUlZ4djRvWnNfZ3VNZUFYcThuNk1FN2pCZ1pkdGczLVRVMGhGM3RfLXQza3M?oc=5"
-  },
-  {
-   "id": "5246caa248fb1473",
-   "kind": "capsize",
-   "source": "bing-news",
-   "source_kind": "press",
-   "region": "World",
-   "published": "2026-12-24T22:34:00.000Z",
-   "first_seen": "2026-12-25T06:35:28.672Z",
-   "stage": "reported",
-   "link": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b2e0eb779804443a5666f78cf691c90&url=https%3A%2F%2Fwww.smh.com.au%2Fnational%2Fthree-children-drown-off-tasmanian-coast-search-for-two-men-continues-20261224-p61opp.html&c=14434058267845609299&mkt=en-us"
   }
  ]
 }
