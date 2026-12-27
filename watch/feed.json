@@ -1,9 +1,9 @@
 {
  "schema": "lifesavinglab.watch.feed.v1",
- "generated": "2026-12-27T18:27:26.921Z",
+ "generated": "2026-12-27T19:26:41.227Z",
  "note": "Reports found by the watch and not yet read by a person, newest first. A report is not a count. No headline text and no names are stored; follow the link to read it.",
  "counts": {
-  "reported": 3323,
+  "reported": 3324,
   "read": 0,
   "row-written": 0,
   "matched": 0,
@@ -19,6 +19,17 @@
   "bing-news": "ok"
  },
  "items": [
+  {
+   "id": "1d04572184f5a826",
+   "kind": "rescue",
+   "source": "gnews-us",
+   "source_kind": "press",
+   "region": "United States",
+   "published": "2026-12-27T19:11:24.000Z",
+   "first_seen": "2026-12-27T19:26:41.227Z",
+   "stage": "reported",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPM0NWTWZtMHdBU2xTZGxmekdtblprY19qZnc3WGV0SUtzQXQtVUYwc005dVlTYnlfcW1TN2VjLVp2UFRDNGxmdWNEM2lWVGw2WmJ3QjUxZWFDbHp1eE1JenFVM2ZtdkZYdy1QNVRaaWpYN1VMOTlhN0xIVkVWOFpGN3Q5YVdmUUhseHpaZzMtZHI?oc=5"
+  },
   {
    "id": "17d5e0e483e1751a",
    "kind": "drowning-reported",
@@ -667,17 +678,6 @@
    "first_seen": "2026-12-25T03:29:53.103Z",
    "stage": "reported",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSDBfNUdTdmFiUHQzZm1la01zVjVURUxDUXZzYU94T2xuM0Iyc0tOU3NkS2hjWXVBUG9JN0xnZVE2TkI5MlRGQmlMcmdxZFV4VFlFVU9LeFMxVmZHSHhuVjV0eHlQMS1pVktjZm0tX3NkdS1MbFZCeXBGLWZ0YUJOVjBXTmNEWjA3bUVUSkxoM3czbWZFMWNNcmNFUENpekRkMWFOU0tIZUFoRjRIUEHSAbMBQVVfeXFMUGxRc00tOWk4bFBfUlkxcU1aMmIxS21lZ05aT0EtQkF6RVQzLU42YjZjYkFKM3A1NmNpSFNaSWU0VlBzTGUzdFV0LVBVUUtwM3JlcTVVUnIxU1VDLWVmOG9DdEs4Z21EaGtRUXBueDRpeFM1bW1MckZ5S2pnNHh6a1ZEQkRfRmdGellQUmh0SFBCUWVIR3VNSHZ3UUNpZGVndk9EcEloaDdVWUhiVkdxY0tpdGs?oc=5"
-  },
-  {
-   "id": "a7390d332fb04a63",
-   "kind": "drowning-reported",
-   "source": "gnews-us",
-   "source_kind": "press",
-   "region": "United States",
-   "published": "2026-12-25T01:13:03.000Z",
-   "first_seen": "2026-12-25T01:26:40.860Z",
-   "stage": "reported",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4yWkVBTEN2OU1HMTY1cGZ1M3c2RV9SeWxPWHBvbnlTdjIzZTBjZGRfVkNmUm9QR3NMdkd5WDNjZS1adjlGRFJJR2xhWThaZw?oc=5"
   }
  ]
 }
