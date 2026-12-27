@@ -1,9 +1,9 @@
 {
  "schema": "lifesavinglab.watch.feed.v1",
- "generated": "2026-12-27T03:29:54.139Z",
+ "generated": "2026-12-27T04:28:14.102Z",
  "note": "Reports found by the watch and not yet read by a person, newest first. A report is not a count. No headline text and no names are stored; follow the link to read it.",
  "counts": {
-  "reported": 3304,
+  "reported": 3305,
   "read": 0,
   "row-written": 0,
   "matched": 0,
@@ -19,6 +19,17 @@
   "bing-news": "ok"
  },
  "items": [
+  {
+   "id": "e5171c092e0938e5",
+   "kind": "drowning-reported",
+   "source": "gnews-us",
+   "source_kind": "press",
+   "region": "United States",
+   "published": "2026-12-27T03:21:52.000Z",
+   "first_seen": "2026-12-27T04:28:14.102Z",
+   "stage": "reported",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNT0cyUy1OWTNqY29URjc0N2RrYnlibGRYTVlIZ2ZQb3RseGc1Nkp6emFkUnBod0FBYU05ZHBqc0FGV29IRUNpalJlcWJHUzdVa1o0ZkprdmwyQjl4WUV0MXNxeXdkeWdDUzlCVnlHWHpyVjlsTk8tUTBOdFpaX3dhc3JxZkphZHNsZWRSeHVYZkN0MEk?oc=5"
+  },
   {
    "id": "ac140fc8d2ddf295",
    "kind": "drowning-reported",
@@ -667,17 +678,6 @@
    "first_seen": "2026-12-24T22:26:45.596Z",
    "stage": "reported",
    "link": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b2d9c2d1737489fb1da567e90baf2c6&url=https%3A%2F%2Fwww.cbsnews.com%2Fmiami%2Fnews%2Fbroward-hollywood-swimming-pool-death-christmas-eve-investigation%2F&c=4274693582278645243&mkt=en-us"
-  },
-  {
-   "id": "3a7eb7ee2c2918c3",
-   "kind": "drowning-reported",
-   "source": "gnews-us",
-   "source_kind": "press",
-   "region": "United States",
-   "published": "2026-12-24T12:11:46.000Z",
-   "first_seen": "2026-12-24T18:58:58.403Z",
-   "stage": "reported",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOOVhvMWZxaVF0Tjd5NTFiNVgyQ1lMMUFJOEotYUU3R2lCU2FWQm9RRWZaalRNR21tdEZLaHo5ZjZWem5YaDFCSlZNeWZXQ1Bnd3o4enh5cTdPUjFJdHk2OTBqX0dsYVdMU1BnSFlGamdRdXdUTi1MOERiN0ppUXdTSnhTODhQQ3N4bU01Q1l6dGpjSzVQNUJ2WnU5R1dHN1JZdUFnRVZoczNmbmwtUFhFWNIBtgFBVV95cUxObllBUFRPUUljNFJISEtwcU45RG1YY3licWlDYm9VWmVNVFV1eUlMUHhlaTE5QjYyREYtXzFxSG14WVhPWlZjb2hhWExQREJLc3JSQ0dNcGZnVDBNM0ROeUxGa193TURjSEFXYXduc0YxVVNTWERUb0ZkTDlWWklVRTZscHljTjR5QUw3Yjd1YUtzUDFJNXYwQ0tNNU53QllDX3lTbGtTaEdlRUdleE5yUkh4MV9CQQ?oc=5"
   }
  ]
 }
