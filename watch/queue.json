@@ -1,8 +1,8 @@
 {
  "schema": "lifesavinglab.watch.queue.v1",
- "generated": "2026-12-27T20:26:44.983Z",
+ "generated": "2026-12-27T21:26:34.336Z",
  "counts": {
-  "reported": 3325,
+  "reported": 3328,
   "read": 0,
   "row-written": 0,
   "matched": 0,
@@ -68,6 +68,20 @@
    "note": null
   },
   {
+   "id": "184d0bd6982ac3c0",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNalctMXh2bThpN2l5Sk9CekFrUldrYjFYaGszYzd2THBYTUp3cTdnVmo3QUc2MTUxSXpkNmxGSHh1TXlCLXg0UmN0TXVLN1lSUUpQdWFUWTdlUGNiOGZvelZkY3ZjdXZpUE95Z2RRaWMtS09WYld3YW1XNkFtM2pOUzZOeEJ3MVRBV18zclRqdUczY0luWUlKU29KRURrYTAzMlRCaw?oc=5",
+   "source": "gnews-us",
+   "source_kind": "press",
+   "region": "United States",
+   "kind": "drowning-reported",
+   "published": "2026-12-27T17:54:00.000Z",
+   "first_seen": "2026-12-27T21:26:34.336Z",
+   "stage": "reported",
+   "title_sha256": "1858c26d91365330d89cce838439b04ea92f6bf1312cb602621e31ca290594c1",
+   "held": null,
+   "note": null
+  },
+  {
    "id": "93bc0de059136c5e",
    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQTTJCc3EtQW0tNXdqcFJVaEMxUmd3M0ZILUwxODZDeEY3YjNzZjBjMl8tWWpYaEtGY1duMVg0RmJDT2RtckhWZVNZeG9JMUZ2TlJ5ZTZvcWNkSUlWS2tRemhKM1Z3R180VnQwNlZISVQxa3Rzend4NEV0ck9wbHFDeEc3QUtfZnA2Wm9vUVVPbnJnUlowZDZHUXl6ZGM5cXdjaS1JY3c3RVR1dVYycTBldjBpV2NzOHgzZjVqMWpTbnZlRDR2cXIxUEpqcWw3S3M?oc=5",
    "source": "gnews-us",
@@ -96,6 +110,20 @@
    "note": null
   },
   {
+   "id": "00cf8012230f61e9",
+   "link": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b318291c21b4e50bf27060a8faec73b&url=https%3A%2F%2Fwww.yahoo.com%2Fnews%2Fworld%2Farticles%2Fleast-6-people-dead-3-202422429.html&c=15443085436598067462&mkt=en-us",
+   "source": "bing-news",
+   "source_kind": "press",
+   "region": "World",
+   "kind": "capsize",
+   "published": "2026-12-27T12:24:00.000Z",
+   "first_seen": "2026-12-27T21:26:34.336Z",
+   "stage": "reported",
+   "title_sha256": "73d7c0a6b684d6335f77f438b6890bc0da3f4d4d7be109e4e8bbfe0c616ca8e3",
+   "held": null,
+   "note": null
+  },
+  {
    "id": "69273fb30ab887e8",
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeWFWRVNLWW9lQzNLYk5PYTBLeDJEVEc4M0pBcGhDY25kYVJhTFAxQy1wN3hsaU9CNVc3VzA2bmJHQ243blZpUFJnOXVzRmxLdHF6ck9PUHI4WmkzMG44d1pZWjRnU0lvVmg3OTNubkl1T3JHS0IzcGZ1SGN3dEZmM1EtN3NQZFk3OEIyUDZUUldlNDJUYVd2NUN6QnQ?oc=5",
    "source": "gnews-us",
@@ -120,6 +148,20 @@
    "first_seen": "2026-12-27T10:26:33.664Z",
    "stage": "reported",
    "title_sha256": "a47491c0c1ba0e9107f741e9b2d9aa627809d2fe393e1ba45904641f07b77fdb",
+   "held": null,
+   "note": null
+  },
+  {
+   "id": "f0cd7b919f85b1d5",
+   "link": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b318291c21b4e50bf27060a8faec73b&url=https%3A%2F%2Fpeople.com%2Fbrothers-who-died-in-christmas-boating-incident-identified-12416775&c=9178766306975726849&mkt=en-us",
+   "source": "bing-news",
+   "source_kind": "press",
+   "region": "World",
+   "kind": "capsize",
+   "published": "2026-12-27T09:36:00.000Z",
+   "first_seen": "2026-12-27T21:26:34.336Z",
+   "stage": "reported",
+   "title_sha256": "a0b0a3833b2efbb349514061fcfa2b884a6ab3a8b03468db7bf9f756cd39a8a5",
    "held": null,
    "note": null
   },
@@ -46644,6 +46686,40 @@
  ],
  "runs": [
   {
+   "at": "2026-12-27T21:26:34.336Z",
+   "sources": {
+    "rnli-news": {
+     "ok": false,
+     "error": "HTTP 403"
+    },
+    "uscg-d7-govdelivery": {
+     "ok": true,
+     "items": 100,
+     "matched": 29,
+     "added": 0
+    },
+    "gnews-us": {
+     "ok": true,
+     "items": 100,
+     "matched": 95,
+     "added": 4
+    },
+    "gnews-world": {
+     "ok": true,
+     "items": 100,
+     "matched": 95,
+     "added": 5
+    },
+    "bing-news": {
+     "ok": true,
+     "items": 4,
+     "matched": 3,
+     "added": 3
+    }
+   },
+   "added": 12
+  },
+  {
    "at": "2026-12-27T20:26:44.983Z",
    "sources": {
     "rnli-news": {
@@ -52306,40 +52382,6 @@
     }
    },
    "added": 24
-  },
-  {
-   "at": "2026-11-19T22:17:46.862Z",
-   "sources": {
-    "rnli-news": {
-     "ok": false,
-     "error": "HTTP 403"
-    },
-    "uscg-d7-govdelivery": {
-     "ok": true,
-     "items": 100,
-     "matched": 31,
-     "added": 0
-    },
-    "gnews-us": {
-     "ok": true,
-     "items": 94,
-     "matched": 87,
-     "added": 67
-    },
-    "gnews-world": {
-     "ok": true,
-     "items": 44,
-     "matched": 43,
-     "added": 0
-    },
-    "bing-news": {
-     "ok": true,
-     "items": 0,
-     "matched": 0,
-     "added": 0
-    }
-   },
-   "added": 67
   }
  ]
 }
