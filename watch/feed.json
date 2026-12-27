@@ -1,9 +1,9 @@
 {
  "schema": "lifesavinglab.watch.feed.v1",
- "generated": "2026-12-27T04:28:14.102Z",
+ "generated": "2026-12-27T05:26:31.753Z",
  "note": "Reports found by the watch and not yet read by a person, newest first. A report is not a count. No headline text and no names are stored; follow the link to read it.",
  "counts": {
-  "reported": 3305,
+  "reported": 3306,
   "read": 0,
   "row-written": 0,
   "matched": 0,
@@ -19,6 +19,17 @@
   "bing-news": "ok"
  },
  "items": [
+  {
+   "id": "82feb73d39bf61d0",
+   "kind": "drowning-reported",
+   "source": "gnews-us",
+   "source_kind": "press",
+   "region": "United States",
+   "published": "2026-12-27T04:54:57.000Z",
+   "first_seen": "2026-12-27T05:26:31.753Z",
+   "stage": "reported",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB2bnJvTkt1eG9FVnh5dDJ2eW51QUk2bUJiQ3JELWhOd29zby1DT0R3cnJxUllQVW1ZRHFPYWs0R2p2dWJrd3p4MGdUUjVLQzRYSmsyN2dsaF9zelg3R1gzbEcyUTZtZm5HU1FuZThoc0JyRGo0LXRLcExHQ3Q4Zm8?oc=5"
+  },
   {
    "id": "e5171c092e0938e5",
    "kind": "drowning-reported",
@@ -667,17 +678,6 @@
    "first_seen": "2026-12-24T22:26:45.596Z",
    "stage": "reported",
    "link": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b2d9c2d1737489fb1da567e90baf2c6&url=https%3A%2F%2Fwww.reuters.com%2Fworld%2Fafrica%2Ffloods-kill-115-congos-capital-this-week-health-ministry-report-shows-2026-12-24%2F&c=5746474044668114967&mkt=en-us"
-  },
-  {
-   "id": "70a373f12c7fdf33",
-   "kind": "rescue",
-   "source": "bing-news",
-   "source_kind": "press",
-   "region": "World",
-   "published": "2026-12-24T13:29:00.000Z",
-   "first_seen": "2026-12-24T22:26:45.596Z",
-   "stage": "reported",
-   "link": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b2d9c2d1737489fb1da567e90baf2c6&url=https%3A%2F%2Fwww.cbsnews.com%2Fmiami%2Fnews%2Fbroward-hollywood-swimming-pool-death-christmas-eve-investigation%2F&c=4274693582278645243&mkt=en-us"
   }
  ]
 }
