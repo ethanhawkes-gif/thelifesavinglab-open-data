@@ -1,9 +1,9 @@
 {
  "schema": "lifesavinglab.watch.feed.v1",
- "generated": "2026-12-28T01:26:37.595Z",
+ "generated": "2026-12-28T02:30:20.120Z",
  "note": "Reports found by the watch and not yet read by a person, newest first. A report is not a count. No headline text and no names are stored; follow the link to read it.",
  "counts": {
-  "reported": 3334,
+  "reported": 3335,
   "read": 0,
   "row-written": 0,
   "matched": 0,
@@ -19,6 +19,17 @@
   "bing-news": "ok"
  },
  "items": [
+  {
+   "id": "9b6a1064aec97156",
+   "kind": "drowning-reported",
+   "source": "gnews-us",
+   "source_kind": "press",
+   "region": "United States",
+   "published": "2026-12-28T02:01:30.000Z",
+   "first_seen": "2026-12-28T02:30:20.120Z",
+   "stage": "reported",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMk92cDNOb1dobnQtNVJzbmw4aVRGQkNfek1jbDVfMzVWUEFKeVNYQnB6a0VGcm5kckxJRTJMTU5rUFRHenU4ZDl3Rk1lVDUxdVZEczZ5WGlicy1HNWFiLVlyX0VQbzFLZmxPM1ZrdjA2TmF3N2M3SS1Xems3NFp5ZVdFNFR2VWtPNHQ3N0VPQWltMTB6YVlDa3JuYmRac192c3FnS1lqWG45SG0zb0VkaTNkLVdpbDA1MDMyeTE0Z0RCc1BOTGJmZDFNSHlxMlBrMzBv0gHYAUFVX3lxTFBTOEk2QnJDREd2UzJoUUVQb3F6SG93RjQyaU04ZGt5LVhlZTRwYXJ3Y3FqcFNRNnJaa25SajhvYzd0UGxhUmItTWxaSFRjM3k3bjdkQzhfV2FyR1NUNXc3VjJlWTJ5bExyZ19jb1ZHendqLW9HZkdmRFlFcFMxQ19tX2JXOGNvc3RDUHNfUHpMVVktVEV5bm8yM0dTY0lNLWNzeFVURjAySThBSG9pSkxJcHU5QjNmMkRIVm50OHpRQkhYYWp6SWxyTUdjT3REQ0pPSDAxMW9BMw?oc=5"
+  },
   {
    "id": "35520c66f321463a",
    "kind": "drowning-reported",
@@ -667,17 +678,6 @@
    "first_seen": "2026-12-25T12:31:05.537Z",
    "stage": "reported",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOeDY0eFVIODkwYmEwaHR1YWl0cUJDcGVOZ3JhUWlrWmdNR0VvSTBYUll0dURNbW5XT01mckc5MEhYY3ZxSWFEdVl6cWIyaHE4elpwZDNkdUtwYm9SMFYxMEE1Z3Btb1JzZVRxMHRpaFBqOU8ydGRCQUpISXU2NDhsQ2ln?oc=5"
-  },
-  {
-   "id": "68618c36803f380c",
-   "kind": "rescue",
-   "source": "bing-news",
-   "source_kind": "press",
-   "region": "World",
-   "published": "2026-12-25T10:20:00.000Z",
-   "first_seen": "2026-12-25T23:26:29.129Z",
-   "stage": "reported",
-   "link": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b2efbacc13b4d59a74346e6ab0be498&url=https%3A%2F%2Fpeople.com%2Ffather-dies-daughter-rescued-after-kayak-capsizes-christmas-eve-12415180&c=2301617301188420270&mkt=en-us"
   }
  ]
 }
