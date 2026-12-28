@@ -1,9 +1,9 @@
 {
  "schema": "lifesavinglab.watch.feed.v1",
- "generated": "2026-12-27T23:26:47.040Z",
+ "generated": "2026-12-28T00:45:01.048Z",
  "note": "Reports found by the watch and not yet read by a person, newest first. A report is not a count. No headline text and no names are stored; follow the link to read it.",
  "counts": {
-  "reported": 3331,
+  "reported": 3333,
   "read": 0,
   "row-written": 0,
   "matched": 0,
@@ -19,6 +19,17 @@
   "bing-news": "ok"
  },
  "items": [
+  {
+   "id": "35520c66f321463a",
+   "kind": "drowning-reported",
+   "source": "gnews-us",
+   "source_kind": "press",
+   "region": "United States",
+   "published": "2026-12-28T00:39:34.000Z",
+   "first_seen": "2026-12-28T00:45:01.048Z",
+   "stage": "reported",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1kMzVEQmg4ZUJ3bjdvNVJzd2ZPUkFZRURCYWJFVUp3QkZiRFdSc0VXdkJ2bTR3dEllOVRZbnRwTnZwOWJ0MnE4emNvSng1b013WU9PaTlXd1FlZjdGUUVidll5WUpZNWxjOFhwUXFKRG1pVE1hbFVpTlc5WFhCREk?oc=5"
+  },
   {
    "id": "66a75b3152a73dff",
    "kind": "drowning-reported",
@@ -117,6 +128,17 @@
    "first_seen": "2026-12-27T15:26:30.232Z",
    "stage": "reported",
    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQTTJCc3EtQW0tNXdqcFJVaEMxUmd3M0ZILUwxODZDeEY3YjNzZjBjMl8tWWpYaEtGY1duMVg0RmJDT2RtckhWZVNZeG9JMUZ2TlJ5ZTZvcWNkSUlWS2tRemhKM1Z3R180VnQwNlZISVQxa3Rzend4NEV0ck9wbHFDeEc3QUtfZnA2Wm9vUVVPbnJnUlowZDZHUXl6ZGM5cXdjaS1JY3c3RVR1dVYycTBldjBpV2NzOHgzZjVqMWpTbnZlRDR2cXIxUEpqcWw3S3M?oc=5"
+  },
+  {
+   "id": "f888399adc049531",
+   "kind": "drowning-reported",
+   "source": "gnews-us",
+   "source_kind": "press",
+   "region": "United States",
+   "published": "2026-12-27T13:45:32.000Z",
+   "first_seen": "2026-12-28T00:45:01.048Z",
+   "stage": "reported",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaFM5aXZpQV9HTzlJSktyNDlXQlRRMEFfbmQzdlNTVTZpd3NyWlBVRnRxZ2dZUjE2VnJ0YVpDczUwWDc0SVMwYks3RHdvU3ZaQVFfbXJ2REVqMnA4NDZHYThFckhtVUFXc0huRGk5Nk9PQjhmcW84b3RnaFZjakZnbVhrdmpZc0JtQWVGdFNqcEx2a0t2VUhsNkdOdGVvMnJueWRhZF8tZk5YSi1iZ3FyMXVaNTVtSE94MWdTNGN6SmdxbkNHY0HSAcsBQVVfeXFMTnl3WFViVkVlNUNYa3JuX19GdzBIVW1NUXoxRXJZb3J4TklPamxqcGx2Nk43LVdkajE0bWEySEIxMUJ1UkhJMGFCbWZCUUdJbnEwU0N5V1ppeUtPZVVWLVpUMnRfSjRqdm1BMlI5cGgzTmxWdlRoOUVnb3VPUTA0ckpwMG9DYWxrQUI1WGtzaTIxYjVNZ2R0MkgxTGVOcG9wbkxFVmxYUzQ3U2RLN3pOM2p0SFQzLTAwa1daeFZsTGplOTRTU3BsQVJyMUE?oc=5"
   },
   {
    "id": "1f22ce1a76a51d47",
@@ -656,28 +678,6 @@
    "first_seen": "2026-12-25T23:26:29.129Z",
    "stage": "reported",
    "link": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b2efbacc13b4d59a74346e6ab0be498&url=https%3A%2F%2Fpeople.com%2Ffather-dies-daughter-rescued-after-kayak-capsizes-christmas-eve-12415180&c=2301617301188420270&mkt=en-us"
-  },
-  {
-   "id": "d40d23b5877d1abc",
-   "kind": "drowning-reported",
-   "source": "gnews-us",
-   "source_kind": "press",
-   "region": "United States",
-   "published": "2026-12-25T10:13:13.000Z",
-   "first_seen": "2026-12-25T10:26:49.688Z",
-   "stage": "reported",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQLUtOMFhEYUJhWW5oQ1lad0t5V3ptVHUxUS0xTEhHVWY2MUNTQVNKbDJXMF9URkhPUGsyU0g0OEplM2NGeWtIY1RsalhfdDEwdktkR1NsUkRIaG5USzZ4RTROMWdjdkI2UG9CSExJamw5NDNodURLRHYzUlhjd2xacjZVV0VHT0R6Y3B5U1hSRS1leWlNcU5TcE1VSTI?oc=5"
-  },
-  {
-   "id": "bdea00761db18458",
-   "kind": "search-underway",
-   "source": "gnews-us",
-   "source_kind": "press",
-   "region": "United States",
-   "published": "2026-12-25T09:56:31.000Z",
-   "first_seen": "2026-12-25T10:26:49.688Z",
-   "stage": "reported",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQ09iVFJvdGpmMksyekVXTkxCWjVoWGxFV0NJb29QVXN3Q3owOF9XYU9XblNUdDNDbEROOVlGMmpnNkNJRVJ1ZUFYSjhrNjZQSkt5Qm14U3BQRTJOVlNncUtSaHZtWVpRaUdFeVdXeXJWRVU3eFVERnF6aDdTcDFpaUZsZk9fWnhPSjdNVXA3QQ?oc=5"
   }
  ]
 }

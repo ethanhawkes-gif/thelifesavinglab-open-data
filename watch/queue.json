@@ -1,8 +1,8 @@
 {
  "schema": "lifesavinglab.watch.queue.v1",
- "generated": "2026-12-27T23:26:47.040Z",
+ "generated": "2026-12-28T00:45:01.048Z",
  "counts": {
-  "reported": 3331,
+  "reported": 3333,
   "read": 0,
   "row-written": 0,
   "matched": 0,
@@ -11,6 +11,20 @@
   "held": 40
  },
  "items": [
+  {
+   "id": "35520c66f321463a",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1kMzVEQmg4ZUJ3bjdvNVJzd2ZPUkFZRURCYWJFVUp3QkZiRFdSc0VXdkJ2bTR3dEllOVRZbnRwTnZwOWJ0MnE4emNvSng1b013WU9PaTlXd1FlZjdGUUVidll5WUpZNWxjOFhwUXFKRG1pVE1hbFVpTlc5WFhCREk?oc=5",
+   "source": "gnews-us",
+   "source_kind": "press",
+   "region": "United States",
+   "kind": "drowning-reported",
+   "published": "2026-12-28T00:39:34.000Z",
+   "first_seen": "2026-12-28T00:45:01.048Z",
+   "stage": "reported",
+   "title_sha256": "115bc1cecce8a7bc5c244d8d4a60645902b050e4a990e22ca8bd4d3e4d49c2a5",
+   "held": null,
+   "note": null
+  },
   {
    "id": "66a75b3152a73dff",
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWmYxN190NDNia2NpY1BJcEJ3REJWUXRZU1lqQmlwcWR3SkJJYURqelZsX056QVNwVkZPbU5RY0FxaDZnUXdLYVEtNk4wdWtfWVNWajh6dkVtZENhX3MyN2huNmFhUDBfeVRQZHplOW5XaXVFN092R3hxUm56YnRPWm5hWlM5anRZdHpXOTBmVXF6WUxSY3pyS1FqUmVscTV5T1FZUHJXMW91TEZXYWotc21mTnVlb2JnNW9fVnVwNmM4d9IBxgFBVV95cUxOYVZjWDdUcU1WVnpKU0NIX3RQS3c4d2FNUjFNaHowalVYUGtrdzduQ1BlNkhZN2tOMkhaeUdvT3ZxLWR6Q2p5YXYyZGVQMVRiTFVXcDhpZ1FIQkwyWXBnLUx1X2hydEV2emNfeTNlZUZzWVZDODYzdVcwT1dXWFpqUHRwb1FiSFdvMUhsWFRjZ21idDQyMkgxbXdJMUF6ZDF4WTBmaGdIclJpaTBqWThIRHFrNFpvVzBPNjBmMUFkel9PREJoZ0E?oc=5",
@@ -134,6 +148,20 @@
    "first_seen": "2026-12-27T15:26:30.232Z",
    "stage": "reported",
    "title_sha256": "36957c91e6ae3f8fd723ad3bd0426efd650cf06e6c393dc64c1cf282dd87a5c7",
+   "held": null,
+   "note": null
+  },
+  {
+   "id": "f888399adc049531",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaFM5aXZpQV9HTzlJSktyNDlXQlRRMEFfbmQzdlNTVTZpd3NyWlBVRnRxZ2dZUjE2VnJ0YVpDczUwWDc0SVMwYks3RHdvU3ZaQVFfbXJ2REVqMnA4NDZHYThFckhtVUFXc0huRGk5Nk9PQjhmcW84b3RnaFZjakZnbVhrdmpZc0JtQWVGdFNqcEx2a0t2VUhsNkdOdGVvMnJueWRhZF8tZk5YSi1iZ3FyMXVaNTVtSE94MWdTNGN6SmdxbkNHY0HSAcsBQVVfeXFMTnl3WFViVkVlNUNYa3JuX19GdzBIVW1NUXoxRXJZb3J4TklPamxqcGx2Nk43LVdkajE0bWEySEIxMUJ1UkhJMGFCbWZCUUdJbnEwU0N5V1ppeUtPZVVWLVpUMnRfSjRqdm1BMlI5cGgzTmxWdlRoOUVnb3VPUTA0ckpwMG9DYWxrQUI1WGtzaTIxYjVNZ2R0MkgxTGVOcG9wbkxFVmxYUzQ3U2RLN3pOM2p0SFQzLTAwa1daeFZsTGplOTRTU3BsQVJyMUE?oc=5",
+   "source": "gnews-us",
+   "source_kind": "press",
+   "region": "United States",
+   "kind": "drowning-reported",
+   "published": "2026-12-27T13:45:32.000Z",
+   "first_seen": "2026-12-28T00:45:01.048Z",
+   "stage": "reported",
+   "title_sha256": "1787236c98b7340543c942e36dc30427c8824d152480bda64cb7386b73d99fdd",
    "held": null,
    "note": null
   },
@@ -46728,6 +46756,40 @@
  ],
  "runs": [
   {
+   "at": "2026-12-28T00:45:01.048Z",
+   "sources": {
+    "rnli-news": {
+     "ok": false,
+     "error": "HTTP 403"
+    },
+    "uscg-d7-govdelivery": {
+     "ok": true,
+     "items": 100,
+     "matched": 29,
+     "added": 0
+    },
+    "gnews-us": {
+     "ok": true,
+     "items": 100,
+     "matched": 94,
+     "added": 4
+    },
+    "gnews-world": {
+     "ok": true,
+     "items": 100,
+     "matched": 95,
+     "added": 5
+    },
+    "bing-news": {
+     "ok": true,
+     "items": 0,
+     "matched": 0,
+     "added": 0
+    }
+   },
+   "added": 9
+  },
+  {
    "at": "2026-12-27T23:26:47.040Z",
    "sources": {
     "rnli-news": {
@@ -52390,40 +52452,6 @@
     }
    },
    "added": 18
-  },
-  {
-   "at": "2026-11-20T21:19:23.249Z",
-   "sources": {
-    "rnli-news": {
-     "ok": false,
-     "error": "HTTP 403"
-    },
-    "uscg-d7-govdelivery": {
-     "ok": true,
-     "items": 100,
-     "matched": 31,
-     "added": 0
-    },
-    "gnews-us": {
-     "ok": true,
-     "items": 100,
-     "matched": 91,
-     "added": 23
-    },
-    "gnews-world": {
-     "ok": true,
-     "items": 43,
-     "matched": 42,
-     "added": 0
-    },
-    "bing-news": {
-     "ok": true,
-     "items": 0,
-     "matched": 0,
-     "added": 0
-    }
-   },
-   "added": 23
   }
  ]
 }
