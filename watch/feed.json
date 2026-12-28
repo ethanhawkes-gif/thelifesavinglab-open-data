@@ -1,9 +1,9 @@
 {
  "schema": "lifesavinglab.watch.feed.v1",
- "generated": "2026-12-28T10:26:38.832Z",
+ "generated": "2026-12-28T11:26:22.922Z",
  "note": "Reports found by the watch and not yet read by a person, newest first. A report is not a count. No headline text and no names are stored; follow the link to read it.",
  "counts": {
-  "reported": 3352,
+  "reported": 3353,
   "read": 0,
   "row-written": 0,
   "matched": 0,
@@ -14,7 +14,7 @@
  "sources": {
   "rnli-news": "failed",
   "uscg-d7-govdelivery": "ok",
-  "gnews-us": "ok",
+  "gnews-us": "failed",
   "gnews-world": "ok",
   "bing-news": "ok"
  },
@@ -172,6 +172,17 @@
    "first_seen": "2026-12-28T10:26:38.832Z",
    "stage": "reported",
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMWFwNm9zSXAtUGJ3bWotcGJ0dEJId2JXTlNCRzE4R1dKblNzMTl5amNuNy02aEI1YUFnMElUb0NqZzBKUzIzNXVFYWdtZTdSTnctQVRtZThtS256aFpqOHM5LU91UnJ5X2paekdORklIQnVEMWkyZFUzbTFWMFZPZjJlckFST3RqTERHMmQ5STlsQThGN0JReE13blFWa3BXQjY3OTdZUEo0SUZjSFVwZjc5YTRrbG9iMmxpVzhDRQ?oc=5"
+  },
+  {
+   "id": "97c732d42f837689",
+   "kind": "capsize",
+   "source": "bing-news",
+   "source_kind": "press",
+   "region": "World",
+   "published": "2026-12-28T03:09:00.000Z",
+   "first_seen": "2026-12-28T11:26:22.922Z",
+   "stage": "reported",
+   "link": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b324766c95449fc8b3d5d8b8ad99cd8&url=https%3A%2F%2Fthepeninsulaqatar.com%2Farticle%2F28%2F12%2F2026%2Fsix-dead-after-boat-capsizes-off-coast-of-ecuador&c=8821820327802790316&mkt=en-us"
   },
   {
    "id": "e8ad9d7bf65cc3ee",
@@ -667,17 +678,6 @@
    "first_seen": "2026-12-26T06:34:05.368Z",
    "stage": "reported",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONDAyWW1wNWRJbk00ZVR1Y3hXNUFvQ2VuNWpPSHNXdEZSVy1jbmZlU3VhRTlYNjNYU0dTMXRndDJmdUlyREhCZzFicDVCMlZFUmtZX3JUTUc3cGdBY2YyZE83ZlhOaUtkZzc2VFlhamhwYmtrVlMwa00tTUhiTmhFbFNBS3FxbG9iSFlOSUdOUFZvSnQ1eEJ0bkpwNkJrUDMyanBtc2oweGJLdUh5?oc=5"
-  },
-  {
-   "id": "e534d0cbacf57230",
-   "kind": "drowning-reported",
-   "source": "gnews-us",
-   "source_kind": "press",
-   "region": "United States",
-   "published": "2026-12-26T06:08:00.000Z",
-   "first_seen": "2026-12-26T06:34:05.368Z",
-   "stage": "reported",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdXlVQkpWX2gycF9PczRKV3lxWkwxbGhJbmxWWS1NR3lDVmYxU1ZpZFJtRkFhRndzVmNiWU5qd0FOR0Q1VHF1dU5ZR1RMcW9CM0psUnoxblV1bFJySll1a01Oa2tkRGpyMDhDZzhRYTdtM3RRbE9aa1VMSHBLd3RDZE1Hc05YODB2MVhhdDl5ejM4TGVLY0tpanBRN1oyamlHQmFtN19B?oc=5"
   }
  ]
 }
