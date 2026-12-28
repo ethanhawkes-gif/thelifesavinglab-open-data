@@ -1,9 +1,9 @@
 {
  "schema": "lifesavinglab.watch.feed.v1",
- "generated": "2026-12-28T18:29:17.649Z",
+ "generated": "2026-12-28T19:26:42.510Z",
  "note": "Reports found by the watch and not yet read by a person, newest first. A report is not a count. No headline text and no names are stored; follow the link to read it.",
  "counts": {
-  "reported": 3363,
+  "reported": 3365,
   "read": 0,
   "row-written": 0,
   "matched": 0,
@@ -51,6 +51,17 @@
    "first_seen": "2026-12-28T12:32:31.336Z",
    "stage": "reported",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNekR1QXc1OGlSRXg4NkxqeHFMTi0zRlVDNkhJYkdoTzBRUGxrVFVFalVGUlFydEZvT21GamxhLXVON211V2F5bldrVGdkSV9JeTNheU1QZ1BPbmo2YmZSb2tRS3Z0NTNGZldwNmZKRTFZaFB1N21TOWVvYkhqd1lPYjVvQTA4bDJncVR6QXAxSndEakNF0gGaAUFVX3lxTE81M2RkYnR5SG1MaUx2QmF4OFdaOUNKUlBYelV0OHdmYmZqdlp3bTBuRGY0MnBsMC1ENkFmdmswa2d1TmJMS0NLSFJFX2dib1pGU3FOZlJGSm1sdVpQeEliSGJhUmJPRGNOMm51RXV1Y3k1aWpHdVR1MTZqaUNqdF92czhJWklNNlhSQVNLdzVfVTJHLXMzSktVc1E?oc=5"
+  },
+  {
+   "id": "3d3bd389890d6285",
+   "kind": "capsize",
+   "source": "bing-news",
+   "source_kind": "press",
+   "region": "World",
+   "published": "2026-12-28T10:44:00.000Z",
+   "first_seen": "2026-12-28T19:26:42.510Z",
+   "stage": "reported",
+   "link": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b32b7fa709c49bfa27be56a35ab04a6&url=https%3A%2F%2Fwww.news.com.au%2Fsport%2Fafl%2Fafl-star-feared-missing-after-boat-horror-in-murray-river%2Fnews-story%2Fe240e476cf9df49168b6383ec22bdf77&c=2689035295109620747&mkt=en-us"
   },
   {
    "id": "d9c2176b754b9243",
@@ -216,6 +227,17 @@
    "first_seen": "2026-12-28T04:32:46.467Z",
    "stage": "reported",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZHdHeV83ZGFJSVpsOTRBbUlZWklTSV9tdU9wR1p4d0xoRm5HRVpFbzVsLVNGSzFLZVBrR2VxdjA3M1FpWnBOS3M4QTU2b0R0QTZ0WDRnYzFoaFEzaGN2QXJxMWI3b3l5RlpvTXExXzgyUmtmWUtkZFhqVmJMY1RydHgySVdLaVlxbkhFU2pTVjQxS28xUUlCNGExQ0xYaThQSXpabVBCRkRVQQ?oc=5"
+  },
+  {
+   "id": "2596c8d15fe1c5e9",
+   "kind": "capsize",
+   "source": "bing-news",
+   "source_kind": "press",
+   "region": "World",
+   "published": "2026-12-28T04:05:00.000Z",
+   "first_seen": "2026-12-28T19:26:42.510Z",
+   "stage": "reported",
+   "link": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b32b7fa709c49bfa27be56a35ab04a6&url=https%3A%2F%2Fsports.yahoo.com%2Fgeneral%2Farticles%2Fafl-star-believed-missing-feared-120510317.html&c=15079118650773765757&mkt=en-us"
   },
   {
    "id": "26d18b81d80e91f2",
@@ -656,28 +678,6 @@
    "first_seen": "2026-12-26T14:26:27.269Z",
    "stage": "reported",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbDlmRnRHZFBGOXVSTmVDSFNEOUkzdjV5WkxmT0xKaHVyaUJJTURnQXVhbExqZGNoRV9hc2hQNzc3cHdLWkZBcS1lQnJMd1UwTkptWHZjU2cwdEthallTQkpTREs3cWVFWk85X3NhR09sYzlVR3EtTmFTU2FpRmd4UndscV9jSHgwNFhXd3YxX1lBX3IxWFFsYmtURVJYVURqSFU5eg?oc=5"
-  },
-  {
-   "id": "38b9eb93bab787c4",
-   "kind": "drowning-reported",
-   "source": "gnews-us",
-   "source_kind": "press",
-   "region": "United States",
-   "published": "2026-12-26T12:20:00.000Z",
-   "first_seen": "2026-12-26T18:27:09.079Z",
-   "stage": "reported",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQOVEzUFpHaDJ3LW9JMjdnRDZGMjVaOFBxWkVkNFJKdUVXTlltS1VsTzd5ZXdhTlFBYWRfN21obHhiQ3BfWlpMa3B6YjM0djJQSUdHU3FKZjIzSWd4YUFyNU1BcUI5R0dMU0p0MHFqLXFXQzFielpGMlQ5aWJxZm94aVFtY2stZm96VGZXMDZrNmtINTlGc21jdTB0VVVUbzRpbnlTLUNCeTUwZWdEVWV1dVFib2ZxUzRBNUV1ZHc2dHZaN25ybExmVktuc3BrNGF2NVpnZ0l3czc1X1MtbkHSAd4BQVVfeXFMUEd1a2Jmd2RRSkEwUlp3UE44WXk3WFFFV0Ixd0NHWlM3blNCRW9Jdy1Nb2hIdHl4ZWJjOGZxRXlpd0I2QWZhQXhxNXl0dnlMT2ZTclA3UzhOczlaQUlJNzNOV3FBZFl2VV84Z1p6UmFjU0l4d2REekM4aV85Y2xiVDRDVFJQMklLeEpFYkdGb3hrZk5kbDF5RG82WUJuVWZPNnFMTGZQLVRQLU5BbDIwNDNVNFZvc2w0NGVOc1VFVVVYdkotSjBnMGxUMDZBbDBGZ1c1cjU2QWxXaDFGM2tB?oc=5"
-  },
-  {
-   "id": "4eba62f9b7e462a7",
-   "kind": "drowning-reported",
-   "source": "gnews-us",
-   "source_kind": "press",
-   "region": "United States",
-   "published": "2026-12-26T12:06:02.000Z",
-   "first_seen": "2026-12-26T12:29:36.763Z",
-   "stage": "reported",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMndkemlENzhOM3ZKLXpHNEF0Z0JZeVBsUXpPazNkMUxaZEp1YWw1TkstRzM5dkFubnZCNHVraE9mampZYVpnbW1KLUNqbWdmYVplcXROYlgta2QxdnJ2RzZwZ3F0cTJDQmJLM3dLbUYtZXc5QWctblN4cXNlUmxFLVN1ZVpyVWVwRDJZ?oc=5"
   }
  ]
 }
