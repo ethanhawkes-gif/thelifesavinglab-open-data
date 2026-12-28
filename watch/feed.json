@@ -1,9 +1,9 @@
 {
  "schema": "lifesavinglab.watch.feed.v1",
- "generated": "2026-12-28T07:30:00.542Z",
+ "generated": "2026-12-28T08:31:10.677Z",
  "note": "Reports found by the watch and not yet read by a person, newest first. A report is not a count. No headline text and no names are stored; follow the link to read it.",
  "counts": {
-  "reported": 3349,
+  "reported": 3350,
   "read": 0,
   "row-written": 0,
   "matched": 0,
@@ -15,10 +15,21 @@
   "rnli-news": "failed",
   "uscg-d7-govdelivery": "ok",
   "gnews-us": "ok",
-  "gnews-world": "ok",
+  "gnews-world": "failed",
   "bing-news": "ok"
  },
  "items": [
+  {
+   "id": "302c32a8f9b19644",
+   "kind": "rescue",
+   "source": "gnews-us",
+   "source_kind": "press",
+   "region": "United States",
+   "published": "2026-12-28T08:00:00.000Z",
+   "first_seen": "2026-12-28T08:31:10.677Z",
+   "stage": "reported",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQVRtaGphOG1hLXRJMUc2X09WN3BzOUZWOWM5X0Rib2M3dmNrcVpBenJid2h4RThzeGxQNndHOWhkMUlfeDRiYlE2cGZjR1l1S3NYVkdVNE94MExtUUV2WVBYOXVvYTRFR2ZYS3lEMEdQTVlMSXpSTWc5MEppTi1yT1Bsd01FNTNna0pSYWs5UlRBY2Y1Rmg2TmlqWQ?oc=5"
+  },
   {
    "id": "271e21e9bd6cb708",
    "kind": "drowning-reported",
@@ -667,17 +678,6 @@
    "first_seen": "2026-12-26T07:26:22.096Z",
    "stage": "reported",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBmaWVWWW1Nd0NzR3BkcmFnLXY0Y3h5SlRTTzZkVVY2b0p4RF9YbDYwYVRRWTcxbGQydnF1THBNaHVLNWg2ZTY1X1RlSEpoc1htVmh3dTBEUHdXeVlXMWE3Q1ByTTVQWXZLcWVrMA?oc=5"
-  },
-  {
-   "id": "536421496ab8668a",
-   "kind": "search-underway",
-   "source": "gnews-us",
-   "source_kind": "press",
-   "region": "United States",
-   "published": "2026-12-26T03:15:00.000Z",
-   "first_seen": "2026-12-26T10:26:49.360Z",
-   "stage": "reported",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPd3g1dlNkQW12NnBtRlVFMVF4UlpGYm1JeUxsaHJlYjJGNTl4LVhnNmhnUkhLUHhtVDI4Q2VSYXZ4dFJONGtfRzJfWXZER0RFcU03YnNlY1RKRURFS2NBU0ZrSFN3aWUxNDNBMTNPaThUYXdQZmhOdTNERzZrc0hKeXVUZWQwcG1JRllPejczNEpyR2VzbXlVR1oxaWthZXFXQUgyRnF5aG5FTW9XTjdIR3M5cktSRmFOT3paeFJCOA?oc=5"
   }
  ]
 }
