@@ -1,8 +1,8 @@
 {
  "schema": "lifesavinglab.watch.queue.v1",
- "generated": "2026-12-28T14:28:10.623Z",
+ "generated": "2026-12-28T15:26:50.819Z",
  "counts": {
-  "reported": 3360,
+  "reported": 3361,
   "read": 0,
   "row-written": 0,
   "matched": 0,
@@ -11,6 +11,20 @@
   "held": 40
  },
  "items": [
+  {
+   "id": "4ef590b1651c2e89",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQS01KRFRIeDVvS1cyQTRvRU4wMXZjbXpxdlVxREJJMEFUaEdJUndWaG1QcmVPYTFneE9WOVQ3M2VUZGc3V0U3ZGJVVmZ1VTNiSVh4Y0g1ZTItQ0ZSdGJQZzNHYVhXYnAxMU5XRlh6S0dtcVJwVmd2cTd2Q3REV2NvM3BwNWU5RzdpZlFSSWhueEYwbnN1ajBYYW96aWpqM04xU0t4cHhpZGhkdzFaZ0lTYjFMMkt0V3lwQ3MxU1dkS3REdjdqdkh3ZkxnNWJuRFFDQlZDejdYYw?oc=5",
+   "source": "gnews-us",
+   "source_kind": "press",
+   "region": "United States",
+   "kind": "drowning-reported",
+   "published": "2026-12-28T15:03:54.000Z",
+   "first_seen": "2026-12-28T15:26:50.819Z",
+   "stage": "reported",
+   "title_sha256": "f0adbd105b20f7804395c3f7f0b1c8c4605dc43b067c85057ac0c01f184bf82d",
+   "held": null,
+   "note": null
+  },
   {
    "id": "d438036736589d96",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQOXRPdTJmY0RXQm9OaW9WX21WWmtxZm9UN1dra2k4V04wY0NKeVJLSWc2dGJ4aFBTLWphTXFGNGhvUk5TZVJoQ2hDSHhNbi1IS0dhYXdPcm5HMzBuWVktUWpIM2tCRXRRMjk5endhQ0hIWWZ0d3RkckRZN3FWdDdEcHh3?oc=5",
@@ -47134,6 +47148,40 @@
  ],
  "runs": [
   {
+   "at": "2026-12-28T15:26:50.819Z",
+   "sources": {
+    "rnli-news": {
+     "ok": false,
+     "error": "HTTP 403"
+    },
+    "uscg-d7-govdelivery": {
+     "ok": true,
+     "items": 100,
+     "matched": 29,
+     "added": 0
+    },
+    "gnews-us": {
+     "ok": true,
+     "items": 100,
+     "matched": 91,
+     "added": 4
+    },
+    "gnews-world": {
+     "ok": true,
+     "items": 100,
+     "matched": 97,
+     "added": 5
+    },
+    "bing-news": {
+     "ok": true,
+     "items": 0,
+     "matched": 0,
+     "added": 0
+    }
+   },
+   "added": 9
+  },
+  {
    "at": "2026-12-28T14:28:10.623Z",
    "sources": {
     "rnli-news": {
@@ -52790,40 +52838,6 @@
     }
    },
    "added": 16
-  },
-  {
-   "at": "2026-11-26T01:51:53.815Z",
-   "sources": {
-    "rnli-news": {
-     "ok": false,
-     "error": "HTTP 403"
-    },
-    "uscg-d7-govdelivery": {
-     "ok": true,
-     "items": 100,
-     "matched": 31,
-     "added": 0
-    },
-    "gnews-us": {
-     "ok": true,
-     "items": 100,
-     "matched": 93,
-     "added": 12
-    },
-    "gnews-world": {
-     "ok": true,
-     "items": 100,
-     "matched": 91,
-     "added": 5
-    },
-    "bing-news": {
-     "ok": true,
-     "items": 0,
-     "matched": 0,
-     "added": 0
-    }
-   },
-   "added": 17
   }
  ]
 }
