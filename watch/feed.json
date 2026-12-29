@@ -1,9 +1,9 @@
 {
  "schema": "lifesavinglab.watch.feed.v1",
- "generated": "2026-12-29T01:38:01.050Z",
+ "generated": "2026-12-29T02:41:26.905Z",
  "note": "Reports found by the watch and not yet read by a person, newest first. A report is not a count. No headline text and no names are stored; follow the link to read it.",
  "counts": {
-  "reported": 3383,
+  "reported": 3384,
   "read": 0,
   "row-written": 0,
   "matched": 0,
@@ -19,6 +19,17 @@
   "bing-news": "ok"
  },
  "items": [
+  {
+   "id": "3033030e5096725a",
+   "kind": "capsize",
+   "source": "gnews-us",
+   "source_kind": "press",
+   "region": "United States",
+   "published": "2026-12-29T01:01:00.000Z",
+   "first_seen": "2026-12-29T02:41:26.905Z",
+   "stage": "reported",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBidkI4NTJJMDJmUVY4WV9OYmpmN2NUcm5OeTFaZjhubVVzUDBQbVVRclJjTXNmQTZheVFvTTJka3lMcWFtNVM0V25PR3VXeGFRUmlFS2FHMnloQXBNRmlSaE9SeUM2bUhwT2RSMEV5dXpia2RrOVJoMHdR?oc=5"
+  },
   {
    "id": "1a4177e82bee1d66",
    "kind": "drowning-reported",
@@ -667,17 +678,6 @@
    "first_seen": "2026-12-27T21:26:34.336Z",
    "stage": "reported",
    "link": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b318291c21b4e50bf27060a8faec73b&url=https%3A%2F%2Fpeople.com%2Fbrothers-who-died-in-christmas-boating-incident-identified-12416775&c=9178766306975726849&mkt=en-us"
-  },
-  {
-   "id": "e5275f7a1371c6ff",
-   "kind": "drowning-reported",
-   "source": "gnews-us",
-   "source_kind": "press",
-   "region": "United States",
-   "published": "2026-12-27T09:11:18.000Z",
-   "first_seen": "2026-12-27T09:26:22.248Z",
-   "stage": "reported",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUnNfSnZKSkM3cEtENmhBMi1XdjhqT1kzY2FRaUdFaGxGMTltRFNhNWowUVZBY3VlVS1ZUWdCajVmX3hxZDQtLVNVQWZNdVdZcnVMbmtGTGJvNmZhanFrQTI0bnI4SE5oX25mLWFOZ0xEcWZzMWVJNFI4R29hNWdzVlBzMGw1WDRtNXowZnVvUUQzMzJCY2Y2eDhJeGFIbFktNUUzTU50aVRkd21HeEJyQUllQ0QxUlpHX0E?oc=5"
   }
  ]
 }
