@@ -1,9 +1,9 @@
 {
  "schema": "lifesavinglab.watch.feed.v1",
- "generated": "2026-12-29T02:41:26.905Z",
+ "generated": "2026-12-29T03:36:24.072Z",
  "note": "Reports found by the watch and not yet read by a person, newest first. A report is not a count. No headline text and no names are stored; follow the link to read it.",
  "counts": {
-  "reported": 3384,
+  "reported": 3385,
   "read": 0,
   "row-written": 0,
   "matched": 0,
@@ -249,6 +249,17 @@
    "first_seen": "2026-12-28T12:32:31.336Z",
    "stage": "reported",
    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTXNESnhndUFxblBUSEJOS2t0UkVOMnYtSWMwZ2s4QUNORnl6dDZWYVIycnRmbnROZFp1M2wtSGhGQ1M1N3Uxb3ZOblJsU3hDM1RpVkpDUjRlUmpTUlAzZ1pmZVlzWnloZDNWbVFCaGw1ZkhHQlVzSFhfeTA1TmNleWlmTUZadElhY2Z1YUl4V2NFX19EbG5mVk0zN0pBR1czV0JxQUI4alRrN0xmdFMtX1Z0cVhUemF0b3MyU2dzcFgxM1J4T0840gHMAUFVX3lxTE5UNDdxNUpaajFmY3g3XzB6RUxFVE10cFl0NFIxMk9OUUpEYWJUUDZZZlU5QW5VaHQ4NHhVUmc4aUVEb2w4QnhFMWk4cDNoZHlENldtSEx1R0tOZGcyMVNNMEJheWhUQUNMbkMzTG9hTGY4enhiQVVMT2R5MkhuMEE4cjZHQmd3MUYzQUdMMXNiRzlKcUZZOWI3eGJKem9BZjl5cF9pMDE1VXViXzVhVmFTQ0VUT1Q5ZTBOWkZvNk5FdUpDVXpZZ2cySS0xdg?oc=5"
+  },
+  {
+   "id": "6bd8fd628abe6b8d",
+   "kind": "drowning-reported",
+   "source": "gnews-us",
+   "source_kind": "press",
+   "region": "United States",
+   "published": "2026-12-28T09:09:00.000Z",
+   "first_seen": "2026-12-29T03:36:24.072Z",
+   "stage": "reported",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQLTdQNmZSS1RoMlhOSlRCaS1kTnU2OXhnTnI2MnI2Q3Z3Znd1aWRMSG1pZFU5cHJJTkpyQUNZTmxSb1h4dE1GWURkNjBHQnhVc2Y1MnJqSnRZUzZ4LXlLYndkendQa1V0Nm91TWIyZzFhc3Jlc2plYS1iUG9OZGtGYXZsZHNCYjNJTnRrVHZlaTk0dVFTQVN5Vk5DSVptNWM1M2VxTURoNmc4QQ?oc=5"
   },
   {
    "id": "7cf016f10dacf8db",
@@ -667,17 +678,6 @@
    "first_seen": "2026-12-27T10:26:33.664Z",
    "stage": "reported",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVVVpYWd4WU0zTVVMd0lLUW1DYjZiNU1UTWFOR3gtNWotUWtpZ3RYanlVNXVraVRjRnhocGtKQ3NsMGJtSDJBZzlpQ0ctYXV0VVJPd19qNGJIZ1VlOFZIcE5TaExQak8xeXpyVEFxNk9kYnM1enFQekV6Uzh0UUM2VDVfdG5zb1VPRDVKLTBocXlRaGNJWXpOQnNKV0hrNi10azdWMy1MZ9IBrgFBVV95cUxNZTJqYk0wSzNpMXpfMHhNNUpQS2M3RmM1dTd1MzBPMEJPOWZTUnhmNmFUTG1sRDIzRGZ0RG9PQUw5WXZ5UGwtM3Q0RXB1RUR4cWJFOXRSSU9NT1l4YnBuZXlEVXlQLUdHZFhjQ290QUdHc2xPOWNRczdkU3dzLVEydlNBLUtCenpaTGRmQzRmNzAxUGtZWVNfOTFscTVGWG5MV1BPbjhZVG0wTFdtbUE?oc=5"
-  },
-  {
-   "id": "f0cd7b919f85b1d5",
-   "kind": "capsize",
-   "source": "bing-news",
-   "source_kind": "press",
-   "region": "World",
-   "published": "2026-12-27T09:36:00.000Z",
-   "first_seen": "2026-12-27T21:26:34.336Z",
-   "stage": "reported",
-   "link": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b318291c21b4e50bf27060a8faec73b&url=https%3A%2F%2Fpeople.com%2Fbrothers-who-died-in-christmas-boating-incident-identified-12416775&c=9178766306975726849&mkt=en-us"
   }
  ]
 }
