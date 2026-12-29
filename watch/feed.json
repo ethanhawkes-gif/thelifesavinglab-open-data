@@ -1,9 +1,9 @@
 {
  "schema": "lifesavinglab.watch.feed.v1",
- "generated": "2026-12-29T08:29:48.167Z",
+ "generated": "2026-12-29T09:27:46.104Z",
  "note": "Reports found by the watch and not yet read by a person, newest first. A report is not a count. No headline text and no names are stored; follow the link to read it.",
  "counts": {
-  "reported": 3397,
+  "reported": 3398,
   "read": 0,
   "row-written": 0,
   "matched": 0,
@@ -19,6 +19,17 @@
   "bing-news": "ok"
  },
  "items": [
+  {
+   "id": "f7c54de17b0681b0",
+   "kind": "drowning-reported",
+   "source": "gnews-us",
+   "source_kind": "press",
+   "region": "United States",
+   "published": "2026-12-29T09:00:00.000Z",
+   "first_seen": "2026-12-29T09:27:46.104Z",
+   "stage": "reported",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdkJ3RkUwdm5tVVhjSUtTVlNaRTF0d1dsUFVpMEV1bFFtbllhNnNMSFk2bUwza18zOWdhSjgwVTl5Y1lwanY3TklJek95ZVc0LWl2cHJreDJrRDVMUnBhcy05Zl82aUFqbTJYTGl2X0JuLWVTUFlteDZkeTlWS25ZdlAwU2w2YVI0Um5XalpjU2tnQVFOMzVNbk15Um9udFJOeWRFbEZsWW9hVVkxQ21YRDRmZ2FZNnVOZE1CMzdKUi1Od1Z0VU5z0gHMAUFVX3lxTE9LRE9NbmVoTFZGV3NGaTd2d3FqX2ZGejdNSEhmMmc5U3U3TVQ0RW9PV2FCMlZyT2ctQnJ1MVpjMVdHRGtJTDhfa1VFLUMtalJxSk9rY2FhLWtKeVVRcHRHdDZWb05wT2FZejdMMEZzNUY5VWk5S0tCYllGSkc4bVJNelZVaVZLaXhPT0JqQUVTWXFjREN0NlVPUUtrbFp2bUZHbW5Nb3d1akdKQnotdm0zcDdXWTIxcEdfY1dnNEQ5SFZoVERkNzRQRVM1UQ?oc=5"
+  },
   {
    "id": "98905334c81f0a6c",
    "kind": "capsize",
@@ -667,17 +678,6 @@
    "first_seen": "2026-12-27T20:26:44.983Z",
    "stage": "reported",
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTnZNZVM0TnNEZUxCaTEzajdSUzkwR2FQWmRDWjlPYUtWc0FQdmFfR3NXOERyRDhWOWgzLWhyNUdsNzhHVjJIV0lsOUlleC1LN1B2YUgtVDVkWEpkQ2JXMTBUNG42RkptcXVQZHhPdUllZUhDRjRIVHRoa1dYQzhwNW9IalBTMjV2U0ZBNDhlTnlPYkk0Rl9zQWIyTDBEVTFR?oc=5"
-  },
-  {
-   "id": "1d04572184f5a826",
-   "kind": "rescue",
-   "source": "gnews-us",
-   "source_kind": "press",
-   "region": "United States",
-   "published": "2026-12-27T19:11:24.000Z",
-   "first_seen": "2026-12-27T19:26:41.227Z",
-   "stage": "reported",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPM0NWTWZtMHdBU2xTZGxmekdtblprY19qZnc3WGV0SUtzQXQtVUYwc005dVlTYnlfcW1TN2VjLVp2UFRDNGxmdWNEM2lWVGw2WmJ3QjUxZWFDbHp1eE1JenFVM2ZtdkZYdy1QNVRaaWpYN1VMOTlhN0xIVkVWOFpGN3Q5YVdmUUhseHpaZzMtZHI?oc=5"
   }
  ]
 }
