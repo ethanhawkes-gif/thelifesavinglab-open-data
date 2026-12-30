@@ -1,9 +1,9 @@
 {
  "schema": "lifesavinglab.watch.feed.v1",
- "generated": "2026-12-30T06:36:15.426Z",
+ "generated": "2026-12-30T07:27:07.606Z",
  "note": "Reports found by the watch and not yet read by a person, newest first. A report is not a count. No headline text and no names are stored; follow the link to read it.",
  "counts": {
-  "reported": 3441,
+  "reported": 3442,
   "read": 0,
   "row-written": 0,
   "matched": 0,
@@ -19,6 +19,17 @@
   "bing-news": "ok"
  },
  "items": [
+  {
+   "id": "8dca3d9a538694c8",
+   "kind": "drowning-reported",
+   "source": "gnews-us",
+   "source_kind": "press",
+   "region": "United States",
+   "published": "2026-12-30T06:30:00.000Z",
+   "first_seen": "2026-12-30T07:27:07.606Z",
+   "stage": "reported",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNX3I5eG5qTDhjZllsLXBKOTE4VkhzWFBkVEx3ZUNTQk85a3ZldThueF9HenNMRXhrWlBlMjBqdWdRUHJ0SmUyaTZOelNITzM0U1ZmOGltN3JJT0NhYm5LS3dKbmRYNDlaQ3phQ2xWTkdsNHBOQlhEaHJrUm1uT2JDTEhnN0txbnlYMlBpN2FkOUZ5UlhGNGt5VzVmZXU5SGdzcG14b082SkJMZ3FWVGtKSWpPWlZwRlpKQzgyTUZRMUIyRTFrbVJiSEdn0gHPAUFVX3lxTE9pRE5SRG5GdkJDSjE0M1g4TGREaE1POElSbVlvYWV6UEJzcXFKc1NlaEFNaWZSZzRINmp0MHl4VlpESklNcXNBbkRNVkJmUWhDTnQ2UnNHeFpXOUh0U1hKc2RDdC0wbkZYSUtpU2lPREdTRC1rUkRlMml2dnJXZDd3R1ZaemdpV192b29qT0lSV0pPd1VycTlpSmxLbTIwWEJxQWpNX0pQaXJqaktaRFJLSUl3a2g4anBVM293VEk1OEhjalUtdlo4cXZJeWo3QQ?oc=5"
+  },
   {
    "id": "558bd8ee0f733e18",
    "kind": "drowning-reported",
@@ -667,17 +678,6 @@
    "first_seen": "2026-12-28T20:26:44.731Z",
    "stage": "reported",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1CbGJMVmlEamVaaHpsTVRyZVNYc2dwbUtTTnI1cnB1V3daN3RSRUljR2ZJOHZycWdoaTQ2ejZxalR0dkNSWlRFVVFNQXNucS1VQldGdE9UQU1DcThfS3owWEJlX3JfV0xnSmk2ZFBacWI2eDdQT0dFdmFlX0tPaUk?oc=5"
-  },
-  {
-   "id": "89d958ea00c9d012",
-   "kind": "drowning-reported",
-   "source": "gnews-us",
-   "source_kind": "press",
-   "region": "United States",
-   "published": "2026-12-28T20:07:00.000Z",
-   "first_seen": "2026-12-29T00:51:54.965Z",
-   "stage": "reported",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1CbGJMVmlEamVaaHpsTVRyZVNYc2dwbUtTTnI1cnB1V3daN3RSRUljR2ZJOHZycWdoaTQ2ejZxalR0dkNSWlRFVVFNQXNucS1VQldGdE9UQU1DcThfS3owWEJlX3JfV0xnSmk2ZFBacWI2eDdQT0dFdmFlX0tPaUnSAZMBQVVfeXFMTmdZWmU4ZklKNnVYZmVHbjQtRzZIRWZhLUpaMWdNV1MtZUtZb1VRbkZXQlhtMG85TWxZX1JoeGJQZHM3TnJZWjhuamJ6ekpySmtjc29WOTR6TVowU1c3VElJQXdjSGZTUWFJaGhRR0Y2OG81cU5Jd0dDaTdpdFZHTWs2MUJFdnlJZzBQcUdrVWl0eEI4?oc=5"
   }
  ]
 }
