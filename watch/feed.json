@@ -1,9 +1,9 @@
 {
  "schema": "lifesavinglab.watch.feed.v1",
- "generated": "2026-12-30T00:41:59.554Z",
+ "generated": "2026-12-30T01:26:20.864Z",
  "note": "Reports found by the watch and not yet read by a person, newest first. A report is not a count. No headline text and no names are stored; follow the link to read it.",
  "counts": {
-  "reported": 3432,
+  "reported": 3433,
   "read": 0,
   "row-written": 0,
   "matched": 0,
@@ -19,6 +19,17 @@
   "bing-news": "ok"
  },
  "items": [
+  {
+   "id": "58f29e6eec4ab73f",
+   "kind": "drowning-reported",
+   "source": "gnews-us",
+   "source_kind": "press",
+   "region": "United States",
+   "published": "2026-12-30T01:01:48.000Z",
+   "first_seen": "2026-12-30T01:26:20.864Z",
+   "stage": "reported",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPSTY5TFZkZ25vaV9IOExiXzBWODQwc0g1TlplYURQVlpTNlhRVE5NUGxhMk1sbUQ4enBJRWJKQmp5Ny1yY0xZUUxNV2JBWF9Vd2xtNS1mY1lVd0o0Sy1DRkxMLUhWd1JrXzkyMDNHb3lWRGpNeExLRXpMU1ZqX2hSSHN2dDBUTDJ4SEJkekk1b0F3YlBZallna21NZkhiRHZRbS1IcEpfd0tBXzladS1qTk5rSDBsNzRjSk9NNnZ0RC05bHJVY3hteUxSN3BhT0ozUnVVRkNIOFVHd2swOUxUVVRBTjk?oc=5"
+  },
   {
    "id": "0ffdd8310d83b587",
    "kind": "drowning-reported",
@@ -667,17 +678,6 @@
    "first_seen": "2026-12-28T12:32:31.336Z",
    "stage": "reported",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNekR1QXc1OGlSRXg4NkxqeHFMTi0zRlVDNkhJYkdoTzBRUGxrVFVFalVGUlFydEZvT21GamxhLXVON211V2F5bldrVGdkSV9JeTNheU1QZ1BPbmo2YmZSb2tRS3Z0NTNGZldwNmZKRTFZaFB1N21TOWVvYkhqd1lPYjVvQTA4bDJncVR6QXAxSndEakNF0gGaAUFVX3lxTE81M2RkYnR5SG1MaUx2QmF4OFdaOUNKUlBYelV0OHdmYmZqdlp3bTBuRGY0MnBsMC1ENkFmdmswa2d1TmJMS0NLSFJFX2dib1pGU3FOZlJGSm1sdVpQeEliSGJhUmJPRGNOMm51RXV1Y3k1aWpHdVR1MTZqaUNqdF92czhJWklNNlhSQVNLdzVfVTJHLXMzSktVc1E?oc=5"
-  },
-  {
-   "id": "3d3bd389890d6285",
-   "kind": "capsize",
-   "source": "bing-news",
-   "source_kind": "press",
-   "region": "World",
-   "published": "2026-12-28T10:44:00.000Z",
-   "first_seen": "2026-12-28T19:26:42.510Z",
-   "stage": "reported",
-   "link": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b32b7fa709c49bfa27be56a35ab04a6&url=https%3A%2F%2Fwww.news.com.au%2Fsport%2Fafl%2Fafl-star-feared-missing-after-boat-horror-in-murray-river%2Fnews-story%2Fe240e476cf9df49168b6383ec22bdf77&c=2689035295109620747&mkt=en-us"
   }
  ]
 }
