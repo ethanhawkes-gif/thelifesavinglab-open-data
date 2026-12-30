@@ -1,9 +1,9 @@
 {
  "schema": "lifesavinglab.watch.feed.v1",
- "generated": "2026-12-30T20:26:17.608Z",
+ "generated": "2026-12-30T21:26:42.228Z",
  "note": "Reports found by the watch and not yet read by a person, newest first. A report is not a count. No headline text and no names are stored; follow the link to read it.",
  "counts": {
-  "reported": 3480,
+  "reported": 3481,
   "read": 0,
   "row-written": 0,
   "matched": 0,
@@ -19,6 +19,17 @@
   "bing-news": "ok"
  },
  "items": [
+  {
+   "id": "81bf00fff57bcfd2",
+   "kind": "drowning-reported",
+   "source": "gnews-us",
+   "source_kind": "press",
+   "region": "United States",
+   "published": "2026-12-30T20:58:00.000Z",
+   "first_seen": "2026-12-30T21:26:42.228Z",
+   "stage": "reported",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPTXAtUWtBcm9Cak96V1ZPN0UyVmU0enJ2VXlYSmJmcjNZSnQyMm1rOEJkSzFrWlBOV20wWUpINnNpM0ZXX1NaSmhqMzJ5WS1jRmUwTjhSM291RWh1MHZvOXRMNllrXzNYcV9fUUJ1TktocFYyak5aYlRnR0M0X2RHdjNYYWplWFZYU1hyZU1laVdUY2lqTzN5a2EzQl8zV2laMVhWaE93NkxFVWdhcjJvSXh3QThzSUpiSHY0akZtWlM5UGZFdjZLd1FxMm1tUQ?oc=5"
+  },
   {
    "id": "20b799bca3f7be49",
    "kind": "drowning-reported",
@@ -667,17 +678,6 @@
    "first_seen": "2026-12-29T18:30:54.967Z",
    "stage": "reported",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNUxwOXBmTXc3WE9YMi1nSlRyTldoUllLV2NIOVlCd2JtOHhKS3VBeGxwbEFlUDBDUElmcEtvYkhHTmVhQmhGU1VVS1dENF8tVEM0dGdhalBHOFVDaUswMDNJcldlbjh1d0ttZWYxMjRZeVdlWE1icC1oc1VxSHRkYVJLWFBXNFZJN1hKbGs2Q3N0UjN6OTNGMFdR?oc=5"
-  },
-  {
-   "id": "dd741493c91fc442",
-   "kind": "drowning-reported",
-   "source": "gnews-us",
-   "source_kind": "press",
-   "region": "United States",
-   "published": "2026-12-29T17:42:21.000Z",
-   "first_seen": "2026-12-29T18:30:54.967Z",
-   "stage": "reported",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSnhrV1dWTmhYMHdHRHNjZUNrSHFqci1sLU9IcW1EbXA5WWdPcWw0QVowNmFnWDNtLURmblN5eWxPWmprN0RNQS1RNml3V0ZqbzFJanlqT05UOGNBQWR1a1BibTV2T1JOR3pzM2cxVDZaNkRCdmJaMExmYmxMNnM1aDgzTEN3Z2RLM3VUN2lDLTE5NnR4Snl1ZlBhUlBmRzZDalJaQjBteUFRTF9GbU9KZHNCR3docGJCOUVPcVFNV2JQM2pPVFJYV05tcEo?oc=5"
   }
  ]
 }
