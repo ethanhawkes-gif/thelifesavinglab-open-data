@@ -1,9 +1,9 @@
 {
  "schema": "lifesavinglab.watch.feed.v1",
- "generated": "2026-12-29T23:26:15.528Z",
+ "generated": "2026-12-30T00:41:59.554Z",
  "note": "Reports found by the watch and not yet read by a person, newest first. A report is not a count. No headline text and no names are stored; follow the link to read it.",
  "counts": {
-  "reported": 3430,
+  "reported": 3432,
   "read": 0,
   "row-written": 0,
   "matched": 0,
@@ -19,6 +19,17 @@
   "bing-news": "ok"
  },
  "items": [
+  {
+   "id": "0ffdd8310d83b587",
+   "kind": "drowning-reported",
+   "source": "gnews-us",
+   "source_kind": "press",
+   "region": "United States",
+   "published": "2026-12-30T00:12:23.000Z",
+   "first_seen": "2026-12-30T00:41:59.554Z",
+   "stage": "reported",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNOWxsdTh1czVtWDJDSGtUZkZ0ak1QSG1YUDRmMnNRaTg1V09vV2VQcXFQNXpJY21kMDQxQnRkR1BaS05aUFo2NGtHTjQ4aFdMajEtZlA0UDV5NzE5NG9OUjZUalVoQzR3Y1JLWjF0eENiQlNwdmFHM3BBR2czRFNlS1l0VUxjVXl6bWlEYUR3VlBCOXl6aXVJejlSdWVDbno4WFFxMDIzSUg4RkQtNXU3bzBIVUlOV29lZk9EVFc5WUVaaTBwemdWTk41QlFndnpRRDVKbmxkUGJrajgwQmxZSndiNnpoUkZpRVZZ?oc=5"
+  },
   {
    "id": "cfe5b94e4ed5eb99",
    "kind": "drowning-reported",
@@ -460,6 +471,17 @@
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSUJITnVSM3lUdUdZWHpmUTBwamdrb01zbGdGUmo2aTJ1b3VnYXR4YWZUM2dwNFo1Y2pHdTdRbHRmdFFrcVUtODJNV3RXdDdmSUZnVF9Td1BDMjBscVRGaDBUNTBJUndkYmt1OVlCTGppdnEyV3ZoaXBTOTFrYjlFRnEtR0pqZ3pmQjl0SXV2MHJkekltVVE?oc=5"
   },
   {
+   "id": "0f2b3b6b508b8ef5",
+   "kind": "drowning-reported",
+   "source": "gnews-us",
+   "source_kind": "press",
+   "region": "United States",
+   "published": "2026-12-28T22:55:57.000Z",
+   "first_seen": "2026-12-30T00:41:59.554Z",
+   "stage": "reported",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaFJPdDlEWkFuN2l2Z1V2ajJ1ZndXSm9JN2VrQUtaYUxlRlRuOVlfQmNSTzBTQTRYN1cwclZ3VTNHdzFKX0RJdEdkdjRiN3Y1c2RjSUJGVHNPbW9nUG1LVUVHZU81SlNRYXlfRFJIdzhoa0Izcmswam9jUnkteWtaVThZWDZCTFdMTkZkd0JGUzhlcFlUZFZ5dUhjVDczV1VETWdESXVSb19NM2U5XzlOS0hjNDlZdmstQmJEYXZ30gHDAUFVX3lxTFB2WGc3THFLZU1XZkxLeEl5YWVDWkhWS2xDTnRDbnIzN1JjdUt2X2N6VHlCc1Z5Tld1M0tiRlBCR0lpbnRKTURLcUdkSElNUmNrcnZBY2l0ZGlrWlRVLUtLZ1NpWWFhZVFyUU1YWDJLd3MxRU52MER2ODVCenpIUmM5allSWUNHTEtXMS04dXo3OUtZU001VHd4TmdraFUwcl9qRjJNcnNUb2VIOWF6bEphUGc5VjRnMUNFNFdkTDRRVnJibw?oc=5"
+  },
+  {
    "id": "dccbf1239b375212",
    "kind": "capsize",
    "source": "gnews-us",
@@ -656,28 +678,6 @@
    "first_seen": "2026-12-28T19:26:42.510Z",
    "stage": "reported",
    "link": "http://www.bing.com/news/apiclick.aspx?aid=&tid=6b32b7fa709c49bfa27be56a35ab04a6&url=https%3A%2F%2Fwww.news.com.au%2Fsport%2Fafl%2Fafl-star-feared-missing-after-boat-horror-in-murray-river%2Fnews-story%2Fe240e476cf9df49168b6383ec22bdf77&c=2689035295109620747&mkt=en-us"
-  },
-  {
-   "id": "d9c2176b754b9243",
-   "kind": "drowning-reported",
-   "source": "gnews-us",
-   "source_kind": "press",
-   "region": "United States",
-   "published": "2026-12-28T10:11:06.000Z",
-   "first_seen": "2026-12-28T12:32:31.336Z",
-   "stage": "reported",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNY09tbFVtR1V4a2FqeDJ6dWVSY3FrUFA2TDBiblVoY2NFeXdzWE83VElGSzBZYmlmWTk0bWhJYjVuQlo3SFR0ZFYzcjRTWkpsZGdxM2Q2YUtHaWxDc0NTRVZuWk5wd0cya1JyVXY2eXJWazc5N0Q2ejRSb0luZzFCdHZvckVrbWhZYVE4em0tYjB6WmhvLUliYUN5X1ZqVXdqclVOSEl1RlRaTzllS296WkdjWnFHUkJCZHlkYk83OFBSaG8zMS1mdw?oc=5"
-  },
-  {
-   "id": "426a38278cd7d845",
-   "kind": "drowning-reported",
-   "source": "gnews-us",
-   "source_kind": "press",
-   "region": "United States",
-   "published": "2026-12-28T09:42:05.000Z",
-   "first_seen": "2026-12-28T12:32:31.336Z",
-   "stage": "reported",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTXNESnhndUFxblBUSEJOS2t0UkVOMnYtSWMwZ2s4QUNORnl6dDZWYVIycnRmbnROZFp1M2wtSGhGQ1M1N3Uxb3ZOblJsU3hDM1RpVkpDUjRlUmpTUlAzZ1pmZVlzWnloZDNWbVFCaGw1ZkhHQlVzSFhfeTA1TmNleWlmTUZadElhY2Z1YUl4V2NFX19EbG5mVk0zN0pBR1czV0JxQUI4alRrN0xmdFMtX1Z0cVhUemF0b3MyU2dzcFgxM1J4T0840gHMAUFVX3lxTE5UNDdxNUpaajFmY3g3XzB6RUxFVE10cFl0NFIxMk9OUUpEYWJUUDZZZlU5QW5VaHQ4NHhVUmc4aUVEb2w4QnhFMWk4cDNoZHlENldtSEx1R0tOZGcyMVNNMEJheWhUQUNMbkMzTG9hTGY4enhiQVVMT2R5MkhuMEE4cjZHQmd3MUYzQUdMMXNiRzlKcUZZOWI3eGJKem9BZjl5cF9pMDE1VXViXzVhVmFTQ0VUT1Q5ZTBOWkZvNk5FdUpDVXpZZ2cySS0xdg?oc=5"
   }
  ]
 }
