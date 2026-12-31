@@ -1,8 +1,8 @@
 {
  "schema": "lifesavinglab.watch.queue.v1",
- "generated": "2026-12-31T11:26:37.687Z",
+ "generated": "2026-12-31T12:31:41.303Z",
  "counts": {
-  "reported": 3499,
+  "reported": 3500,
   "read": 0,
   "row-written": 0,
   "matched": 0,
@@ -456,6 +456,20 @@
    "first_seen": "2026-12-30T15:27:42.227Z",
    "stage": "reported",
    "title_sha256": "5dc58b2f1ced7b149a52f27c8036284c3b97cd21d05e3361c66fa27f9aaabd6d",
+   "held": null,
+   "note": null
+  },
+  {
+   "id": "84217d08f533fe11",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMjhndlBKWmF2VEttdXl1NWpqY0JQN2Q2eWNxVXE0YkV4ZTJDRE95eTZBYk9NT0ZXTmtGS2U4eV9jRWlwdjBiQUR1dmhtSXI1WGwybUdlTXJyWGk3a2dmRzh0Z0tfQkpQWTQzX2F4TDBpZzJERjR5a0J3ZkNmRGFzc01GRXFvcVZNY3lhV25UYw?oc=5",
+   "source": "gnews-us",
+   "source_kind": "press",
+   "region": "United States",
+   "kind": "drowning-reported",
+   "published": "2026-12-30T15:10:20.000Z",
+   "first_seen": "2026-12-31T12:31:41.303Z",
+   "stage": "reported",
+   "title_sha256": "0bf664f24d7fc12b269b4c4fb63a26d34303e15e4ab828f7372f9f6e674e5e40",
    "held": null,
    "note": null
   },
@@ -49080,6 +49094,40 @@
  ],
  "runs": [
   {
+   "at": "2026-12-31T12:31:41.303Z",
+   "sources": {
+    "rnli-news": {
+     "ok": false,
+     "error": "HTTP 403"
+    },
+    "uscg-d7-govdelivery": {
+     "ok": true,
+     "items": 100,
+     "matched": 29,
+     "added": 0
+    },
+    "gnews-us": {
+     "ok": true,
+     "items": 100,
+     "matched": 88,
+     "added": 6
+    },
+    "gnews-world": {
+     "ok": true,
+     "items": 100,
+     "matched": 96,
+     "added": 4
+    },
+    "bing-news": {
+     "ok": true,
+     "items": 0,
+     "matched": 0,
+     "added": 0
+    }
+   },
+   "added": 10
+  },
+  {
    "at": "2026-12-31T11:26:37.687Z",
    "sources": {
     "rnli-news": {
@@ -54734,40 +54782,6 @@
     }
    },
    "added": 20
-  },
-  {
-   "at": "2026-12-23T02:38:01.491Z",
-   "sources": {
-    "rnli-news": {
-     "ok": false,
-     "error": "HTTP 403"
-    },
-    "uscg-d7-govdelivery": {
-     "ok": true,
-     "items": 100,
-     "matched": 29,
-     "added": 0
-    },
-    "gnews-us": {
-     "ok": true,
-     "items": 100,
-     "matched": 93,
-     "added": 13
-    },
-    "gnews-world": {
-     "ok": true,
-     "items": 100,
-     "matched": 96,
-     "added": 5
-    },
-    "bing-news": {
-     "ok": true,
-     "items": 0,
-     "matched": 0,
-     "added": 0
-    }
-   },
-   "added": 18
   }
  ]
 }
