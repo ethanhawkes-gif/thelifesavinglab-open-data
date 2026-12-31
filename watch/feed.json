@@ -1,9 +1,9 @@
 {
  "schema": "lifesavinglab.watch.feed.v1",
- "generated": "2026-12-31T21:26:26.836Z",
+ "generated": "2026-12-31T22:26:12.430Z",
  "note": "Reports found by the watch and not yet read by a person, newest first. A report is not a count. No headline text and no names are stored; follow the link to read it.",
  "counts": {
-  "reported": 3515,
+  "reported": 3516,
   "read": 0,
   "row-written": 0,
   "matched": 0,
@@ -19,6 +19,17 @@
   "bing-news": "ok"
  },
  "items": [
+  {
+   "id": "8ebe59344b7e5087",
+   "kind": "drowning-reported",
+   "source": "gnews-us",
+   "source_kind": "press",
+   "region": "United States",
+   "published": "2026-12-31T21:26:28.000Z",
+   "first_seen": "2026-12-31T22:26:12.430Z",
+   "stage": "reported",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQLXk0aXZhWm9ra0VXNnA1UjdicnhTZlRIS25YQzdCUXIybWNvbEs4SFhndGRFeXBfLVFUTFlHdFhET0gtWEF3ZzR2WG96V3Mwd21MRWU5RWVhcmFfWVBPVkcyS1ZoYS1oSmxHdzJkcWFWelMxWWE4WVpkaHlrVmtYNzFWV19aVW55NHFic2JXNjM0R2gwcDFfcVZzSmVRamlCb3lGLVY3Vjc5eWl2Ym9VNTR2SGN6ZUpGTW1MRXNyZ0J4TEVMajlVRW5TUEdSTDA?oc=5"
+  },
   {
    "id": "62fd4dd72baad9ec",
    "kind": "drowning-reported",
@@ -667,17 +678,6 @@
    "first_seen": "2026-12-30T13:27:23.630Z",
    "stage": "reported",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZkFMZE5OVy1pSUNOYTRPbG5lMXZkWERKUnRLRVF6a0RGcnhRVmdZaVdPaFBMOXhpYmZRSVdWTER3TXFsbTVaWmZlQkZtbTMtN1N1MG5IaEYtaVd2eFRicHhFWUdtRWxMT3dCZk9RaWE2OHY3aXQ3cWJaMVZ6Q1J5X2t3cDlHQ1MwRlpRdmVR?oc=5"
-  },
-  {
-   "id": "a828725b54b6854f",
-   "kind": "drowning-reported",
-   "source": "gnews-us",
-   "source_kind": "press",
-   "region": "United States",
-   "published": "2026-12-30T11:30:21.000Z",
-   "first_seen": "2026-12-30T12:32:21.218Z",
-   "stage": "reported",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPclo3b0JRRHR1N2otbEd5WEJXLW5BTS1fTG9RdnpBQWFncGgxVDZuUWI5QVpMcHhNNUxGTFlYSG1yOG1KYlNXakNwWnN1b18xQUpBYVBfZ2U0cVo5aUN5TTY0WTJoVHNfVUNneG5GZHBoSHl6MGplUXFGakpWRnNyOXBBdFIyX1NBX25KamJJODY0cUhldFBGd3FlczdLRlFGSWVLd29JZDlLN1BjaXNCZQ?oc=5"
   }
  ]
 }
