@@ -1,8 +1,8 @@
 {
  "schema": "lifesavinglab.watch.queue.v1",
- "generated": "2026-12-31T09:27:23.966Z",
+ "generated": "2026-12-31T10:26:44.291Z",
  "counts": {
-  "reported": 3497,
+  "reported": 3498,
   "read": 0,
   "row-written": 0,
   "matched": 0,
@@ -11,6 +11,20 @@
   "held": 40
  },
  "items": [
+  {
+   "id": "4b48b1f817f72db3",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOUWh4TFo1UmdyTW51T2xFWUhSNVQwU1R6U0R5VWxORTlvVTlHdHF1WFlrVndUNXhHZldEcnYweGRKSi1fWjNuXy1TbXhqVUQxeS0zVjUyRTMtX1BSNXA5anFkd0ttTlMxZlU2RUZiQlZUNVBLUF9OdXBXSGM1UEpNRGdrRGp4T0dQVVJnU3pvUmpRUE93UHdudkFIZzZtd3VBYzFTNHgzY1hMbkdWbEZQTkVxTHpJRGxKNHJrZUxGbFdPWWRKMWRqQmJJejZYV3QzZ3RUU0NWS1AtbFRnWnBN0gHkAUFVX3lxTE0xaGlscnFVRUU3VjBfQ012bEN6R2l3T281ZVVyNkQxTS16X3NNNGR3WTlueWlwU2ktVFNSd2dqTlNDN0hoQ2Njb2ExMWVOeFBvcHZsWU02ZFJzVGFsb181cGtSa3ZNSy1jbXREOERscFB3b3JxbUVfSzlGV3I0VXc5ekFlQTlhOVNPdlRJN0tJSEtMRVNCcUNGdWVuUDVIM1dKQW9YUUZna1BtN09iMW1CRFI4QmhBMXhPY1lzV19CUEdSeUhDU21QQjlxR2Ezblh5VjRJY1ZuZ1hHb2ExTTdlTFhwMA?oc=5",
+   "source": "gnews-us",
+   "source_kind": "press",
+   "region": "United States",
+   "kind": "rescue",
+   "published": "2026-12-31T09:33:46.000Z",
+   "first_seen": "2026-12-31T10:26:44.291Z",
+   "stage": "reported",
+   "title_sha256": "a0b253b8750b34add55fde0ee9ec4ebc3ad0c8c29871ed1e7ce39b7ec4b093b4",
+   "held": null,
+   "note": null
+  },
   {
    "id": "09cf67755f058bfe",
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVjlXMDhSbFZYQWVkaDNYb1FFVDNMWnpzWXZvWG1mbzlRdExkWE5RX09RMV9oZlgwSUFrdFBEV0JCaHo0RUpYOEJaVUQwLWwyRmY2bndSR2N0aEstRDh3b2hBaF9kYURXM0pRUjZoY2hyQU0xRHVpUDRRZDB3N25iaEUtY1g2ODlVbkJCaElOSF9aTHdGR2lWTHFlTVZ1dnZjWU1qWmdjb0ZQMFZ1eFdCbjdvcy1iQU9ZdkNxLQ?oc=5",
@@ -49052,6 +49066,40 @@
  ],
  "runs": [
   {
+   "at": "2026-12-31T10:26:44.291Z",
+   "sources": {
+    "rnli-news": {
+     "ok": false,
+     "error": "HTTP 403"
+    },
+    "uscg-d7-govdelivery": {
+     "ok": true,
+     "items": 100,
+     "matched": 29,
+     "added": 0
+    },
+    "gnews-us": {
+     "ok": true,
+     "items": 100,
+     "matched": 87,
+     "added": 7
+    },
+    "gnews-world": {
+     "ok": true,
+     "items": 100,
+     "matched": 96,
+     "added": 4
+    },
+    "bing-news": {
+     "ok": true,
+     "items": 0,
+     "matched": 0,
+     "added": 0
+    }
+   },
+   "added": 11
+  },
+  {
    "at": "2026-12-31T09:27:23.966Z",
    "sources": {
     "rnli-news": {
@@ -54706,40 +54754,6 @@
     }
    },
    "added": 37
-  },
-  {
-   "at": "2026-12-22T16:59:31.857Z",
-   "sources": {
-    "rnli-news": {
-     "ok": false,
-     "error": "HTTP 403"
-    },
-    "uscg-d7-govdelivery": {
-     "ok": true,
-     "items": 100,
-     "matched": 29,
-     "added": 0
-    },
-    "gnews-us": {
-     "ok": true,
-     "items": 100,
-     "matched": 94,
-     "added": 24
-    },
-    "gnews-world": {
-     "ok": true,
-     "items": 100,
-     "matched": 95,
-     "added": 5
-    },
-    "bing-news": {
-     "ok": true,
-     "items": 3,
-     "matched": 2,
-     "added": 2
-    }
-   },
-   "added": 31
   }
  ]
 }
