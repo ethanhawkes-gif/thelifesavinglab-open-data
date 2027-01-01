@@ -1,9 +1,9 @@
 {
  "schema": "lifesavinglab.watch.feed.v1",
- "generated": "2027-01-01T16:26:41.318Z",
+ "generated": "2027-01-01T17:26:31.127Z",
  "note": "Reports found by the watch and not yet read by a person, newest first. A report is not a count. No headline text and no names are stored; follow the link to read it.",
  "counts": {
-  "reported": 3549,
+  "reported": 3550,
   "read": 0,
   "row-written": 0,
   "matched": 0,
@@ -19,6 +19,17 @@
   "bing-news": "ok"
  },
  "items": [
+  {
+   "id": "0446c6f87aaae24e",
+   "kind": "drowning-reported",
+   "source": "gnews-us",
+   "source_kind": "press",
+   "region": "United States",
+   "published": "2027-01-01T17:02:40.000Z",
+   "first_seen": "2027-01-01T17:26:31.127Z",
+   "stage": "reported",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPcnI5ZnEwOVNCcXRVWnFpN1h3RVFQaGVqb3RQMzBabUprSU5XZVRHWWZIbnVnem1IRlNsLWY0Rzg5Tnh2UjhuMHBfTi03ZXZiOE83cmN0LXZWQXI1blNZTVZFYThtTks0cnNBdTlFQVlqdXR3eVBSckt5djY2RnpTbkpuM25adno0RExjSE8ycTFfSkE2dnZPMHMxczEyZmhIOGxWLUFYdHduMlhJZVBXcnB2aGRXNF9Xa0xtWHFwSlZMQzhybUFYZ1JJemZLRnVfa2hGYjY5Zw?oc=5"
+  },
   {
    "id": "5d1bdd8f2be292e2",
    "kind": "drowning-reported",
@@ -667,17 +678,6 @@
    "first_seen": "2026-12-31T00:40:05.364Z",
    "stage": "reported",
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOR1VIcUJ6b1QxNjVvVm1sWmVOTGpRb0N1UlVFUHlDVmpTU28wWF9Ua2hvZnF5NDBmcGhFX2FaM210UzlRZEw4RVNsa0F4bVFlQjBvNlFQWmVHTnl4bEdyZG5zSlJvNHBCODZjanZ2OE1zb0EwYV8yRy1taExTVm44VW1pSWdjUGhNWmYzbW1UYmxqZUl3QXF2M09JNno?oc=5"
-  },
-  {
-   "id": "441a2ac145a4c456",
-   "kind": "drowning-reported",
-   "source": "gnews-us",
-   "source_kind": "press",
-   "region": "United States",
-   "published": "2026-12-30T23:58:00.000Z",
-   "first_seen": "2026-12-31T00:40:05.364Z",
-   "stage": "reported",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUU5ySEl1Z3k5empGYUptZnFVREVfSl9QVm02dXFQMkFfZndfX0ZsN0xYTWpEamJhM0NHMHlqSlQ2M3pfZmRRXzVEbDM5MklMWHNHbnJQdEhtZm1hc2h5Ym1ldkN6OTlmTXBjUFBvcnRzc3RjdV9xNzhDU3Naem5yOUduNl9lV2swaXFwRDN5SGIxM25HSGc?oc=5"
   }
  ]
 }
