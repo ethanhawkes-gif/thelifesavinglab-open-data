@@ -1,9 +1,9 @@
 {
  "schema": "lifesavinglab.watch.feed.v1",
- "generated": "2027-01-01T08:29:33.070Z",
+ "generated": "2027-01-01T09:27:38.898Z",
  "note": "Reports found by the watch and not yet read by a person, newest first. A report is not a count. No headline text and no names are stored; follow the link to read it.",
  "counts": {
-  "reported": 3532,
+  "reported": 3534,
   "read": 0,
   "row-written": 0,
   "matched": 0,
@@ -19,6 +19,17 @@
   "bing-news": "ok"
  },
  "items": [
+  {
+   "id": "13baa4576b9640e4",
+   "kind": "drowning-reported",
+   "source": "gnews-us",
+   "source_kind": "press",
+   "region": "United States",
+   "published": "2027-01-01T08:17:30.000Z",
+   "first_seen": "2027-01-01T09:27:38.898Z",
+   "stage": "reported",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOOWMyV25xcFRCNUsxSkpIWGttdnpBTWRZVHJjZmYtLUd6bEJ3OFZjRWNPek02TXZQRXBSTS1ZZ2hnLXdxSGdVZmQ1ZU9uS3FYc2ZkcjNodld0X0ZhZHBneWNNemZpVVBUSXI3YVNtZWR6VldoUHgwR3lNYXprc0hnWlpOTFdyajk1N1h6M051d0pTTUx0MDM1WlZKcHJxcm13Sk04cDVFakhwM0ZTX0RJajIyeEdtbUlaSjVVRGpjdy1QTjVXbTRFZlc1SmV5MGlnOXlxNV9HeV85QUc4dHlNOG5n0gHnAUFVX3lxTFBhSHRUVHJrd01ORHRKY3NvbVlVbGNlQzRuNUdLcnlqXzhYSFpfemJsQmhKQmJBQkItajRTc3pNQS10ajdDc19iN3h1YWNHaFJqXzZ3QUdZRU5YVDNSTG5QSThkeV9FV1BjdFBWM2RfTGVDTmh5VHVqdFhfNXF1cEMzdTVaMDA1c2gxUTJWdHZ3M0pUbTJZbjFfSW9Bc2V5bEEyQUhWTm1qMzdKTmtZVUxSZFVvZDN2Nk5CbnVqMzFILTdRalJSSUk5UFRHclgzem9Ecy1reGFtdjBMQnZWa0VYWkE2amRRdw?oc=5"
+  },
   {
    "id": "82f4949dac5fea8a",
    "kind": "drowning-reported",
@@ -117,6 +128,17 @@
    "first_seen": "2027-01-01T03:31:55.477Z",
    "stage": "reported",
    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPbUFFeHdET29MT21aN1RscWdiWjVIcERmSURzN2NkdEJiT2pvNHVBQ3FIY2NXSWZsaWVhcGxpcnkxTEpDQVA4NmZIc3UzLVNYb042ZE45dS1WVFFRaGh4aVJKVHhSUXRnLTlTWXlMS2o1Um5sVF9pa0FrMXBtMnhSNTlQRDNxRnlVMWNVM1hpT21qU0ZhRWRydXJaejgwRjBkMGxfa2hPeXdvV2Z0WnF5WEtZN1pGNUVBcGhaeGVDOGo4TmZLUnNtRllZSEdqenhyd0J0RFBiMmxIeVdBYXNyMW13?oc=5"
+  },
+  {
+   "id": "e42ae69f729376a2",
+   "kind": "drowning-reported",
+   "source": "gnews-us",
+   "source_kind": "press",
+   "region": "United States",
+   "published": "2027-01-01T02:30:00.000Z",
+   "first_seen": "2027-01-01T09:27:38.898Z",
+   "stage": "reported",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNLUgzV2RLcURaNnphWjA1RUUzYjhRWmtfMG8xMjBoM0t2VWgzNWxyNDRjcTJMRHFNeGFYTVZ3ZldyRkFmcFdyOUREN2RQcWxEQUpEVi10TmtJc1J5ZW9ZMnV5WHp2MmFBNXhhd2dBZ3B5WW00S2VwS3VzTWUyeC1OUGFIODAteGJvTlloN1NJQ2kxcTlCdExkVTFkTFVBd0pGLUVRWm40VmhvUE15cXBaa1VMVUJCZ2NEa2JfcXJXNVJFaVNaZEpqT2NiUXZTbzZucGQyTW5GNXJEcEV0bHA4NU9xS0xtQQ?oc=5"
   },
   {
    "id": "e72a0167e6e34bc0",
@@ -656,28 +678,6 @@
    "first_seen": "2026-12-30T17:26:34.490Z",
    "stage": "reported",
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBhNTRGdFNUdFJDamhOVE9aMDFTM2xyQUdBWWx5d3ZPRTVvQkNkcHAxcnBBdy1EUjFEOEVacjI3clJReURvaXBTb2xQWDNwQjdzaVJhRVB3Qi1RNG5MR2xhbtIBZkFVX3lxTE9MNEp3UFpXazZmUDJJSzJhVTNQOUl2UmlKaFBtYjczU2JQLWlpTjlGZDFpYWhRZ1RLUFNfRVY1aG0zUFVwSmYtb0xrSkNPeXduQUFLZ3YzdVVPS3lTZDFkZXpQbHl5UQ?oc=5"
-  },
-  {
-   "id": "3d1c13025a37ee6f",
-   "kind": "drowning-reported",
-   "source": "gnews-us",
-   "source_kind": "press",
-   "region": "United States",
-   "published": "2026-12-30T16:24:00.000Z",
-   "first_seen": "2026-12-30T17:26:34.490Z",
-   "stage": "reported",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWUJMbmtvU01kZkxoTEZKYXRxdk9jX19TVzdILTc4OXJQUDIybGJXM1Rrdjd1RXNmYUw1clpHaWRON016eDBkQTdSSEZvOWhacTRNcmF0OWoxTF9TTXdvMHpZNkxKMFFPcTFwU1lBdEY0LUJFbHRVR0t4SGxkSUhJNEhsMExyemNackFyTk01SVhVN0Q1b0ZJ?oc=5"
-  },
-  {
-   "id": "1cb33e858ee0956e",
-   "kind": "drowning-reported",
-   "source": "gnews-us",
-   "source_kind": "press",
-   "region": "United States",
-   "published": "2026-12-30T16:15:00.000Z",
-   "first_seen": "2026-12-30T16:26:22.805Z",
-   "stage": "reported",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOaktQSUtSZzlTV3dpajN3UjdFZzdpU0ZBYm5UMHJwejdYSmdORzFqMkYzWVB6b0VuaHl1dllvVHlZOHk0YldLR2hCOHRvOWtkNVBFWXlVekc1Qnpzb3cwY0VTaU11dE1nQlMwM1I4a3RrSDZnREtlVUdyWUl1SlNOM09kSWpBc0ZWV0Qwa3VvNmdMcEdaRDVjS2hqUHFBMjNCQWMw0gG3AUFVX3lxTE5naGFRc2RfaFpibzNnZmFCS0ZYTUswUjZxYjBwdERjWU5FU3hoQmZ0Mm9GUUdkTzRMV2s2bUw5N09NRWFhUExiUThEMG52RUp2NHlnUUI3RUVnWWVnSFdQNmV5VkNMa2JVWXMwT3JhQW03OHlPSWNScEEtZUhnTHhrS2haLUFzZkIzUTdfWkJ5cnp3c0ZodDltTUxMVldzMm8wMF81R2c1eVNYRzRtNTRTdEUyaWNsbw?oc=5"
   }
  ]
 }
